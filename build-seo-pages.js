@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { policy, passportName, guides, popular } = require('./data.js');
+const { seoArticles } = require('./guides-content.js');
 
 const root = __dirname;
 const origin = 'https://mychinagokit.com';
@@ -73,6 +74,7 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo' }) {
     '<a class="wordmark" href="' + base + '"><img src="' + base + 'favicon.svg" width="36" height="36" alt="">ChinaGoKit</a>',
     '<nav aria-label="Main navigation"><a href="' + base + '#visa">Travel tools</a>',
     '<a href="' + base + 'visa-free/">Visa guides</a>',
+    '<a href="' + base + 'guides/">Guides</a>',
     '<a class="nav-accent" href="#essentials">Trip essentials ↗</a></nav>',
     '</div></header>',
     '<main class="wrap" id="main">',
@@ -209,6 +211,69 @@ function replaceBlock(html, name, content) {
   return html.slice(0, html.indexOf(start) + start.length) + '\n' + content + '\n  ' + html.slice(html.indexOf(end));
 }
 
+function articleCard(article, prefix) {
+  return '<a class="guide-card" href="' + prefix + article.slug + '/">' +
+    '<div><p class="eyebrow">' + escape(article.category) + ' · ' + escape(article.readTime) + '</p>' +
+    '<h3>' + escape(article.title) + '</h3>' +
+    '<p>' + escape(article.heroSummary) + '</p></div>' +
+    '<span class="card-more">Read guide ↗</span></a>';
+}
+
+function guideArticlePage(article) {
+  const url = '/guides/' + article.slug + '/';
+  urls.push(url);
+  const primaryAttr = article.ctaPrimary.affKey ? ' data-aff-link="' + escape(article.ctaPrimary.affKey) + '"' : '';
+  const secondaryAttr = article.ctaSecondary.affKey ? ' data-aff-link="' + escape(article.ctaSecondary.affKey) + '"' : '';
+  const tocItems = article.toc.map(([href, label]) => '<li><a href="' + href + '">' + escape(label) + '</a></li>').join('');
+  const sourceItems = article.sources.map(([label, href]) => '<li><a href="' + href + '">' + escape(label) + '</a></li>').join('');
+  const related = seoArticles
+    .filter(item => item.slug !== article.slug)
+    .map(item => articleCard(item, '../'))
+    .join('\n');
+  const body = [
+    '<section class="guide-hero">',
+    '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../">Guides</a> / ' + escape(article.category) + '</nav>',
+    '<h1>' + article.heroHeadline + '</h1>',
+    '<p>' + escape(article.heroSummary) + '</p>',
+    '<div class="meta-row"><span>Updated <time datetime="' + policy.reviewed + '">' + checked + '</time></span><span>' + escape(article.readTime) + '</span><span>ChinaGoKit Editorial</span></div>',
+    '<div class="button-row">',
+    '<a class="button primary"' + primaryAttr + ' href="' + article.ctaPrimary.href + '">' + escape(article.ctaPrimary.label) + '</a>',
+    '<a class="button secondary"' + secondaryAttr + ' href="' + article.ctaSecondary.href + '">' + escape(article.ctaSecondary.label) + '</a>',
+    '</div></section>',
+    '<div class="guide-body">',
+    article.articleHtml.trim(),
+    '<aside><h3>In this guide</h3><ol class="toc-list">' + tocItems + '</ol>' +
+      '<h3>Official sources &amp; tools</h3><ul class="source-list">' + sourceItems + '</ul>' +
+      '<p class="fineprint">Checked <time datetime="' + policy.reviewed + '">' + checked + '</time>. Confirm airline and border rules before travel.</p></aside>',
+    '</div>',
+    '<section class="content-section"><div class="section-heading"><h2>More China travel guides</h2><a class="text-link" href="../">All guides ↗</a></div>',
+    '<div class="guide-cards-grid">' + related + '</div></section>'
+  ].join('\n');
+
+  writePage('guides/' + article.slug + '/index.html', page({
+    title: article.metaTitle,
+    description: article.description,
+    url, base: '../../', body, faqs: article.faqs, esim: article.esim
+  }));
+}
+
+const guidesHubFaq = [
+  ['Are these China travel guides updated for 2026 and 2027?', 'Yes. All visa, transit and payment guides are updated against December 2026 official announcements, including the unilateral 30-day visa-free extension through December 31, 2028 and the 240-hour transit rules across 65 ports.'],
+  ['Which guide should I read first before booking flights to China?', 'Start with the US 240-Hour Visa-Free Transit Guide (or the interactive Visa Checker on the homepage) before buying plane tickets so your route satisfies A → China → B if you need transit entry.'],
+  ['Can I use Google, WhatsApp and Alipay together in China?', 'Yes. Set up Alipay and WeChat Pay with a foreign card before flying, and install an international roaming eSIM so your Western apps and Chinese payment apps work side by side without juggling a separate VPN.']
+];
+
+const guidesHubBody = [
+  '<section class="guide-hero">',
+  '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a> / Guides</nav>',
+  '<h1>China travel <em>deep-dive guides.</em></h1>',
+  '<p>Practical, insider-tested playbooks for independent travelers visiting China in 2026–2027: staying online without a VPN, nailing the 240-hour transit rule, and paying with Alipay without losing 3% in fees.</p>',
+  '<div class="button-row"><a class="button primary" href="../#visa">Open interactive toolkit ↓</a><a class="button secondary" href="../visa-free/">56 passport guides</a></div></section>',
+  '<section class="content-section"><div class="section-heading"><h2>Featured playbooks</h2></div><div class="guide-cards-grid">',
+  ...seoArticles.map(article => articleCard(article, './')),
+  '</div></section>'
+].join('\n');
+
 assert.equal(guides.length, 56);
 assert.equal(new Set(guides.map(guide => guide.slug)).size, guides.length);
 assert.equal(byCode.size, guides.length);
@@ -222,13 +287,22 @@ writePage('visa-free/index.html', page({
   url: '/visa-free/', base: '../', body: directoryBody, faqs: directoryFaq, esim: 'holafly'
 }));
 guides.forEach(countryPage);
+urls.push('/guides/');
+writePage('guides/index.html', page({
+  title: 'China Travel Guides 2026–2027: eSIM, 240h Transit & Alipay | ChinaGoKit',
+  description: 'In-depth English travel guides for visiting China in 2026–2027: best no-VPN eSIMs, US 240-hour visa-free transit routes, and avoiding the Alipay 3% fee.',
+  url: '/guides/', base: '../', body: guidesHubBody, faqs: guidesHubFaq, esim: 'airalo'
+}));
+seoArticles.forEach(guideArticlePage);
 let index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+index = replaceBlock(index, 'home-articles', seoArticles.map(article => articleCard(article, 'guides/')).join('\n'));
 index = replaceBlock(index, 'home-guides', popular.map(code => countryLink(byCode.get(code), 'visa-free/')).join('\n'));
 index = replaceBlock(index, 'home-faq', faqDetails(homeFaq));
 index = replaceBlock(index, 'home-faq-json', faqJson(homeFaq));
 writePage('index.html', index);
 
-assert.equal(new Set(urls).size, 58);
+const totalPages = 58 + 1 + seoArticles.length;
+assert.equal(new Set(urls).size, totalPages);
 writePage('sitemap.xml', [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -236,4 +310,4 @@ writePage('sitemap.xml', [
   '</urlset>\n'
 ].join('\n'));
 writePage('robots.txt', 'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n');
-console.log('Generated 56 passport guides, 1 visa directory, and 1 home page (58 sitemap URLs).');
+console.log('Generated 56 passport guides, 1 visa directory, 1 guides hub, ' + seoArticles.length + ' SEO long-form guides, and 1 home page (' + totalPages + ' sitemap URLs).');

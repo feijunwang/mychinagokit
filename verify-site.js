@@ -5,6 +5,7 @@ const { existsSync, readFileSync, readdirSync } = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 const { assessVisa, estimateBudget, guides, paymentFee } = require('./data.js');
+const { seoArticles } = require('./guides-content.js');
 
 const root = __dirname;
 const origin = 'https://mychinagokit.com';
@@ -12,9 +13,16 @@ const read = file => readFileSync(path.join(root, file), 'utf8');
 const rootScripts = readdirSync(root).filter(file => file.endsWith('.js'));
 for (const file of rootScripts) execFileSync(process.execPath, ['--check', path.join(root, file)]);
 
-const expected = ['/', '/visa-free/', ...guides.map(guide => '/visa-free/' + guide.slug + '/')];
+const expected = [
+  '/',
+  '/visa-free/',
+  ...guides.map(guide => '/visa-free/' + guide.slug + '/'),
+  '/guides/',
+  ...seoArticles.map(article => '/guides/' + article.slug + '/')
+];
+const totalPages = expected.length;
 const sitemapUrls = Array.from(read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g), ([, url]) => url);
-assert.equal(new Set(sitemapUrls).size, 58);
+assert.equal(new Set(sitemapUrls).size, totalPages);
 assert.deepEqual(sitemapUrls, expected.map(url => origin + url));
 assert.equal(read('robots.txt').includes('Sitemap: ' + origin + '/sitemap.xml'), true);
 
@@ -43,8 +51,8 @@ for (const url of expected) {
     }
   }
 }
-assert.equal(titles.size, 58, 'Every page needs a unique title');
-assert.equal(descriptions.size, 58, 'Every page needs a unique description');
+assert.equal(titles.size, totalPages, 'Every page needs a unique title');
+assert.equal(descriptions.size, totalPages, 'Every page needs a unique description');
 assert(readFileSync(path.join(root, 'card-chinese.woff2')).subarray(0, 4).equals(Buffer.from('wOF2')));
 
 assert.equal(assessVisa('US', 7, 'return', 'visit'), 'roundTrip');
@@ -62,4 +70,4 @@ assert.deepEqual(estimateBudget(3, 3, 'mid', 2).items.map(([, amount]) => amount
 assert.equal(estimateBudget(3, 3, 'mid', 2).total, 8310);
 assert.deepEqual([0, 199.99, 200, 200.01, 250, 1000].map(paymentFee), [0, 0, 0, 6, 7.5, 30]);
 
-console.log('Checked ' + rootScripts.length + ' JS files, 58 unique pages, local links, FAQ schema, policy cases, budget and both sides of the ¥200 threshold.');
+console.log('Checked ' + rootScripts.length + ' JS files, ' + totalPages + ' unique pages, local links, FAQ schema, policy cases, budget and both sides of the ¥200 threshold.');
