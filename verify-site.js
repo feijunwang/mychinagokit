@@ -1,0 +1,65 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const { existsSync, readFileSync, readdirSync } = require('node:fs');
+const path = require('node:path');
+const { execFileSync } = require('node:child_process');
+const { assessVisa, estimateBudget, guides, paymentFee } = require('./data.js');
+
+const root = __dirname;
+const origin = 'https://mychinagokit.com';
+const read = file => readFileSync(path.join(root, file), 'utf8');
+const rootScripts = readdirSync(root).filter(file => file.endsWith('.js'));
+for (const file of rootScripts) execFileSync(process.execPath, ['--check', path.join(root, file)]);
+
+const expected = ['/', '/visa-free/', ...guides.map(guide => '/visa-free/' + guide.slug + '/')];
+const sitemapUrls = Array.from(read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g), ([, url]) => url);
+assert.equal(new Set(sitemapUrls).size, 58);
+assert.deepEqual(sitemapUrls, expected.map(url => origin + url));
+assert.equal(read('robots.txt').includes('Sitemap: ' + origin + '/sitemap.xml'), true);
+
+const titles = new Set();
+const descriptions = new Set();
+for (const url of expected) {
+  const html = read('.' + url + 'index.html');
+  assert(html.includes('<link rel="canonical" href="' + origin + url + '">'), url);
+  assert(html.includes('<meta property="og:url" content="' + origin + url + '">'), url);
+  assert(html.includes('<meta property="og:image" content="' + origin + '/great-wall.webp">'), url);
+  titles.add(html.match(/<title>([^<]+)<\/title>/)[1]);
+  descriptions.add(html.match(/<meta name="description" content="([^"]+)"/)[1]);
+  const faq = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+  assert.equal(faq['@type'], 'FAQPage', url);
+  assert.equal(faq.mainEntity.length, Array.from(html.matchAll(/<details><summary>/g)).length, url);
+  assert(faq.mainEntity.length >= 3, url);
+  assert(html.includes('data-affiliates') && html.includes('Before You Land'), url);
+  for (const [, href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+    if (!href.startsWith('#') && !href.startsWith('tel:')) {
+      const target = new URL(href, origin + url);
+      if (target.origin === origin) {
+        const candidate = '.' + decodeURIComponent(target.pathname);
+        const file = target.pathname.endsWith('/') ? candidate + 'index.html' : candidate;
+        assert(existsSync(path.join(root, file)), url + ' references missing ' + href);
+      }
+    }
+  }
+}
+assert.equal(titles.size, 58, 'Every page needs a unique title');
+assert.equal(descriptions.size, 58, 'Every page needs a unique description');
+assert(readFileSync(path.join(root, 'card-chinese.woff2')).subarray(0, 4).equals(Buffer.from('wOF2')));
+
+assert.equal(assessVisa('US', 7, 'return', 'visit'), 'roundTrip');
+assert.equal(assessVisa('US', 10, 'transit', 'visit'), 'transit');
+assert.equal(assessVisa('US', 11, 'transit', 'visit'), 'visa');
+assert.equal(assessVisa('GB', 30, 'return', 'visit'), 'unilateral');
+assert.equal(assessVisa('CA', 31, 'return', 'visit'), 'visa');
+assert.equal(assessVisa('SG', 30, 'return', 'visit'), 'mutual');
+assert.equal(assessVisa('VN', 30, 'hainan', 'visit'), 'hainan');
+assert.equal(assessVisa('PH', 30, 'hainan', 'visit'), 'hainan');
+assert.equal(assessVisa('PH', 7, 'transit', 'visit'), 'visa');
+assert.equal(assessVisa('IN', 1, 'transit', 'visit'), 'shortTransit');
+assert.equal(assessVisa('FR', 7, 'return', 'restricted'), 'restricted');
+assert.deepEqual(estimateBudget(3, 3, 'mid', 2).items.map(([, amount]) => amount), [3120, 1440, 2280, 495, 720, 255]);
+assert.equal(estimateBudget(3, 3, 'mid', 2).total, 8310);
+assert.deepEqual([0, 199.99, 200, 200.01, 250, 1000].map(paymentFee), [0, 0, 0, 6, 7.5, 30]);
+
+console.log('Checked ' + rootScripts.length + ' JS files, 58 unique pages, local links, FAQ schema, policy cases, budget and both sides of the ¥200 threshold.');

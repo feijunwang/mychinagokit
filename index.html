@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>China Travel Tools | Visa, Translation &amp; Budget | ChinaGoKit</title>
+  <meta name="description" content="Check China visa-free entry, make Chinese taxi and allergy cards, and estimate your China trip budget and Alipay or WeChat Pay fees.">
+  <link rel="canonical" href="https://mychinagokit.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ChinaGoKit">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="China Travel Tools | Visa, Translation &amp; Budget | ChinaGoKit">
+  <meta property="og:description" content="Check China visa-free entry, make Chinese taxi and allergy cards, and estimate your China trip budget and Alipay or WeChat Pay fees.">
+  <meta property="og:url" content="https://mychinagokit.com/">
+  <meta property="og:image" content="https://mychinagokit.com/great-wall.webp">
+  <meta property="og:image:alt" content="A Great Wall watchtower among misty mountains">
+  <meta name="theme-color" content="#FAF8F4">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="affiliates.js" defer></script>
+  <script src="app.js" defer></script>
+  <!-- home-faq-json:start -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I visit China without a visa?","acceptedAnswer":{"@type":"Answer","text":"Yes, if your ordinary passport, purpose and trip length meet a nationwide waiver or a bilateral agreement. Other eligible travelers can use the 240-hour transit policy or a Hainan-only stay under specific conditions. Check your passport and itinerary above."}},{"@type":"Question","name":"Does a round trip qualify for the 240-hour China transit waiver?","acceptedAnswer":{"@type":"Answer","text":"A same-country or same-region round trip does not qualify for the 240-hour waiver. The place immediately before mainland China must differ from the place immediately after it. Confirm your onward ticket, ports and permitted travel areas."}},{"@type":"Question","name":"Can I use the Chinese cards without internet?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download the PNG while you have the tool open, and keep the image on your phone. Open the saved image to show it to a taxi driver, hotel receptionist or server."}},{"@type":"Question","name":"When is the Alipay or WeChat Pay 3% fee charged?","acceptedAnswer":{"@type":"Answer","text":"The standard fee for a QR payment using a linked international card is waived at ¥200 or less. Above ¥200, check whether the app applies a 3% fee to the full payment. Offers and issuer charges may differ."}}]}</script>
+  <!-- home-faq-json:end -->
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="./"><img src="favicon.svg" width="36" height="36" alt="">ChinaGoKit</a>
+    <nav aria-label="Main navigation">
+      <a href="#visa">Travel tools</a>
+      <a href="visa-free/">Visa guides</a>
+      <a class="nav-accent" href="#essentials">Trip essentials <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <section class="hero" aria-labelledby="page-title">
+    <div class="hero-copy">
+      <p class="eyebrow hero-kicker"><span></span> THE CHINA TRAVEL TOOLKIT</p>
+      <h1 id="page-title">China, <em>made easier.</em></h1>
+      <p class="hero-description">Check your entry options, make a card in Chinese, and work out what your trip will cost.</p>
+      <a class="button primary" href="#visa">Open the toolkit <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="hero-image">
+      <img src="great-wall.webp" alt="A Great Wall watchtower among misty mountains" width="1200" height="800" fetchpriority="high">
+      <figcaption><span class="photo-dot" aria-hidden="true"></span> The Great Wall · Jinshanling illustration</figcaption>
+    </figure>
+  </section>
+
+  <section class="toolkit" aria-labelledby="toolkit-title">
+    <div class="section-heading toolkit-heading">
+      <h2 id="toolkit-title">Trip planner</h2>
+      <p class="policy-date"><span></span> Visa policy checked <time datetime="2026-12-02">Dec 2, 2026</time></p>
+    </div>
+    <nav class="tool-tabs" aria-label="Travel tools" role="tablist">
+      <a href="#visa" id="tab-visa" role="tab" aria-selected="true" aria-controls="visa"><span aria-hidden="true">↗</span> Visa checker</a>
+      <a href="#cards" id="tab-cards" role="tab" aria-selected="false" aria-controls="cards" tabindex="-1"><span aria-hidden="true">文</span> Chinese cards</a>
+      <a href="#budget" id="tab-budget" role="tab" aria-selected="false" aria-controls="budget" tabindex="-1"><span aria-hidden="true">¥</span> Budget &amp; fees</a>
+    </nav>
+    <noscript><p class="muted">Enable JavaScript to use the calculators, or read the <a href="visa-free/">visa guide directory</a>.</p></noscript>
+
+    <section class="tool-panel" id="visa" role="tabpanel" aria-labelledby="tab-visa" tabindex="0">
+      <div class="tool-heading">
+        <h3>China Visa-Free &amp; 240-Hour Transit Checker</h3>
+        <p>Enter your passport and itinerary for an initial check of the visa-free options.</p>
+      </div>
+      <div class="tool-split">
+        <form id="visa-form" class="input-grid">
+          <label for="passport">Passport nationality <select id="passport" name="passport"><option value="">Select nationality</option></select></label>
+          <label for="route">Itinerary
+            <select id="route" name="route">
+              <option value="return">Round trip · Home → China → Home</option>
+              <option value="transit">Third-country transit · A → China → B</option>
+              <option value="hainan">Hainan island only</option>
+            </select>
+          </label>
+          <label for="days" class="wide range-field"><span>Length of stay <output id="days-value" for="days">7 days</output></span>
+            <input type="range" id="days" name="days" min="1" max="45" value="7">
+            <span class="range-ends" aria-hidden="true"><small>1 day</small><small>45 days</small></span>
+          </label>
+          <label for="purpose" class="wide">Purpose of visit
+            <select id="purpose" name="purpose">
+              <option value="visit">Tourism, business, family or friends, exchange, or transit</option>
+              <option value="restricted">Work, long-term study or journalism</option>
+            </select>
+          </label>
+        </form>
+        <div class="result-card" id="visa-result" aria-live="polite" aria-atomic="true">
+          <p class="eyebrow">ENTRY SCREENING</p>
+          <h4>Start with your passport</h4>
+          <p>Select the country that issued your ordinary passport.</p>
+        </div>
+      </div>
+      <p class="fineprint">This is general travel information. Your airline and Chinese border authorities can confirm your specific itinerary. <a href="tel:+8612367">NIA 24-hour hotline +86-12367</a> · <a href="visa-free/">Official sources and country guides</a></p>
+    </section>
+
+    <section class="tool-panel" id="cards" role="tabpanel" aria-labelledby="tab-cards" tabindex="0" hidden>
+      <div class="tool-heading">
+        <h3>Chinese Taxi, Hotel &amp; Food Allergy Cards</h3>
+        <p>Show a driver or server clear Chinese text, or save the card as an image to use offline.</p>
+      </div>
+      <div class="mode-control" aria-label="Card type">
+        <label><input type="radio" name="card-mode" value="food" checked> Food &amp; allergies</label>
+        <label><input type="radio" name="card-mode" value="taxi"> Taxi &amp; hotel</label>
+      </div>
+      <div class="tool-split">
+        <fieldset class="card-form" id="food-form">
+          <legend>Choose your requests</legend>
+          <div class="choice-grid" id="food-choices"></div>
+          <p class="fineprint">For a serious allergy, confirm ingredients and cross-contact with staff before eating.</p>
+        </fieldset>
+        <fieldset class="card-form" id="taxi-form" hidden>
+          <legend>Choose a destination</legend>
+          <div class="input-grid one-col">
+            <label for="landmark">Popular places <select id="landmark"><option value="">Custom hotel or address</option></select></label>
+            <label for="address">Hotel name or street address in Chinese
+              <textarea id="address" rows="3" maxlength="160" placeholder="Paste a Chinese address"></textarea>
+            </label>
+            <label for="phone">Front desk phone <small>(optional)</small>
+              <input id="phone" type="tel" maxlength="35" placeholder="+86">
+            </label>
+          </div>
+        </fieldset>
+        <div>
+          <div class="show-card" aria-label="Chinese card preview" id="card-preview" aria-live="polite"></div>
+          <div class="button-row card-actions">
+            <button type="button" class="button primary" id="fullscreen-card">Full-Screen Mode</button>
+            <button type="button" class="button secondary" id="download-card">Download Offline PNG Card</button>
+          </div>
+          <p id="download-status" class="fineprint" role="status"></p>
+        </div>
+      </div>
+      <dialog id="full-card" aria-labelledby="full-card-title">
+        <form method="dialog" class="dialog-bar"><strong id="full-card-title">Show this card</strong><button type="submit" class="button secondary" autofocus>Close <span aria-hidden="true">×</span></button></form>
+        <div class="show-card" id="dialog-card"></div>
+      </dialog>
+    </section>
+
+    <section class="tool-panel" id="budget" role="tabpanel" aria-labelledby="tab-budget" tabindex="0" hidden>
+      <div class="tool-heading">
+        <h3>China Trip Budget &amp; Alipay/WeChat Fee Calculator</h3>
+        <p>Estimate your group's ground costs and see what an international-card payment could cost.</p>
+      </div>
+      <div class="tool-split">
+        <form id="budget-form" class="input-grid">
+          <label for="budget-days">Trip days <input type="number" min="1" max="365" step="1" id="budget-days" value="7" required></label>
+          <label for="travelers">Travelers <input type="number" min="1" max="50" step="1" id="travelers" value="2" required></label>
+          <label for="tier">Travel style <select id="tier"><option value="backpacker">Backpacker</option><option value="mid" selected>Mid-Range</option><option value="luxury">Luxury</option></select></label>
+          <label for="rides">One-way intercity train rides per traveler <input type="number" min="0" max="100" step="1" id="rides" value="2" required></label>
+          <label for="charge" class="wide">Single Alipay / WeChat Pay purchase (CNY)
+            <input type="number" min="0" max="1000000" step="0.01" inputmode="decimal" id="charge" value="250" required>
+          </label>
+          <p class="fineprint wide">Assumes two travelers per room, one night per day, and one eSIM per traveler. Flights are outside this estimate. Planning rate: ¥7.10 per US$1.</p>
+        </form>
+        <div class="budget-results">
+          <div class="result-card" id="budget-result" aria-live="polite" aria-atomic="true"></div>
+          <div class="result-card" id="fee-result" aria-live="polite" aria-atomic="true"></div>
+        </div>
+      </div>
+      <p class="fineprint">Payment simulations use the standard QR fee on linked international cards. Promotions, exchange rates and issuer fees can vary. <a href="https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html">Official payment guidance</a></p>
+    </section>
+  </section>
+
+  <section class="essentials content-section" id="essentials" aria-labelledby="essentials-title">
+    <div class="section-heading"><h2 id="essentials-title">Before You Land <em>3 Essentials</em></h2></div>
+    <div class="partner-grid" data-affiliates></div>
+    <p class="fineprint"></p>
+  </section>
+
+  <section class="content-section" aria-labelledby="guides-title">
+    <div class="section-heading"><h2 id="guides-title">Visa guides by passport</h2><a class="text-link" href="visa-free/">All country guides <span aria-hidden="true">↗</span></a></div>
+    <div class="country-grid">
+      <!-- home-guides:start -->
+<a class="country-link" href="visa-free/us-citizens/">United States <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/uk-citizens/">United Kingdom <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/canadian-citizens/">Canada <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/australian-citizens/">Australia <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/german-citizens/">Germany <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/french-citizens/">France <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/japanese-citizens/">Japan <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/south-korean-citizens/">South Korea <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/singapore-citizens/">Singapore <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/malaysian-citizens/">Malaysia <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/thai-citizens/">Thailand <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/vietnamese-citizens/">Vietnam <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/indonesian-citizens/">Indonesia <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/indian-citizens/">India <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/philippines-citizens/">Philippines <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/mexican-citizens/">Mexico <span aria-hidden="true">↗</span></a>
+<a class="country-link" href="visa-free/brazilian-citizens/">Brazil <span aria-hidden="true">↗</span></a>
+  <!-- home-guides:end -->
+    </div>
+  </section>
+
+  <section class="content-section faq" aria-labelledby="faq-title">
+    <div class="section-heading"><h2 id="faq-title">Frequently asked questions</h2></div>
+    <!-- home-faq:start -->
+<details><summary>Can I visit China without a visa?</summary><p>Yes, if your ordinary passport, purpose and trip length meet a nationwide waiver or a bilateral agreement. Other eligible travelers can use the 240-hour transit policy or a Hainan-only stay under specific conditions. Check your passport and itinerary above.</p></details>
+<details><summary>Does a round trip qualify for the 240-hour China transit waiver?</summary><p>A same-country or same-region round trip does not qualify for the 240-hour waiver. The place immediately before mainland China must differ from the place immediately after it. Confirm your onward ticket, ports and permitted travel areas.</p></details>
+<details><summary>Can I use the Chinese cards without internet?</summary><p>Yes. Download the PNG while you have the tool open, and keep the image on your phone. Open the saved image to show it to a taxi driver, hotel receptionist or server.</p></details>
+<details><summary>When is the Alipay or WeChat Pay 3% fee charged?</summary><p>The standard fee for a QR payment using a linked international card is waived at ¥200 or less. Above ¥200, check whether the app applies a 3% fee to the full payment. Offers and issuer charges may differ.</p></details>
+  <!-- home-faq:end -->
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="wordmark" href="./"><img src="favicon.svg" width="29" height="29" alt="">ChinaGoKit</a>
+    <p>China Immigration 24-hour hotline <a href="tel:+8612367">+86-12367</a></p>
+    <a href="visa-free/">Visa policy sources ↗</a>
+  </div>
+</footer>
+</body>
+</html>

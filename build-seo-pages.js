@@ -1,0 +1,239 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { policy, passportName, guides, popular } = require('./data.js');
+
+const root = __dirname;
+const origin = 'https://mychinagokit.com';
+const sources = policy.sources;
+const byCode = new Map(guides.map(guide => [guide.code, guide]));
+const checked = new Intl.DateTimeFormat('en-US', {
+  dateStyle: 'long', timeZone: 'UTC'
+}).format(new Date(policy.reviewed));
+const escape = value => String(value).replace(/[&<>"']/g, char => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+}[char]));
+const urls = ['/', '/visa-free/'];
+
+const homeFaq = [
+  ['Can I visit China without a visa?', 'Yes, if your ordinary passport, purpose and trip length meet a nationwide waiver or a bilateral agreement. Other eligible travelers can use the 240-hour transit policy or a Hainan-only stay under specific conditions. Check your passport and itinerary above.'],
+  ['Does a round trip qualify for the 240-hour China transit waiver?', 'A same-country or same-region round trip does not qualify for the 240-hour waiver. The place immediately before mainland China must differ from the place immediately after it. Confirm your onward ticket, ports and permitted travel areas.'],
+  ['Can I use the Chinese cards without internet?', 'Yes. Download the PNG while you have the tool open, and keep the image on your phone. Open the saved image to show it to a taxi driver, hotel receptionist or server.'],
+  ['When is the Alipay or WeChat Pay 3% fee charged?', 'The standard fee for a QR payment using a linked international card is waived at ¥200 or less. Above ¥200, check whether the app applies a 3% fee to the full payment. Offers and issuer charges may differ.']
+];
+
+function faqJson(items) {
+  const data = {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: items.map(([name, text]) => ({
+      '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text }
+    }))
+  };
+  return '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>';
+}
+
+function faqDetails(items) {
+  return items.map(([question, answer]) =>
+    '<details><summary>' + escape(question) + '</summary><p>' + escape(answer) + '</p></details>'
+  ).join('\n');
+}
+
+function countryLink(guide, prefix) {
+  return '<a class="country-link" href="' + prefix + guide.slug + '/">' +
+    escape(passportName(guide.code)) + ' <span aria-hidden="true">↗</span></a>';
+}
+
+function page({ title, description, url, base, body, faqs, esim = 'airalo' }) {
+  return [
+    '<!doctype html>',
+    '<html lang="en"><head>',
+    '<meta charset="utf-8">',
+    '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    '<title>' + escape(title) + '</title>',
+    '<meta name="description" content="' + escape(description) + '">',
+    '<link rel="canonical" href="' + origin + url + '">',
+    '<meta property="og:type" content="website">',
+    '<meta property="og:site_name" content="ChinaGoKit">',
+    '<meta property="og:locale" content="en_US">',
+    '<meta property="og:title" content="' + escape(title) + '">',
+    '<meta property="og:description" content="' + escape(description) + '">',
+    '<meta property="og:url" content="' + origin + url + '">',
+    '<meta property="og:image" content="' + origin + '/great-wall.webp">',
+    '<meta property="og:image:alt" content="A Great Wall watchtower among misty mountains">',
+    '<meta name="theme-color" content="#FAF8F4">',
+    '<link rel="stylesheet" href="' + base + 'styles.css">',
+    '<link rel="icon" href="' + base + 'favicon.svg" type="image/svg+xml">',
+    '<script src="' + base + 'affiliates.js" defer></script>',
+    faqJson(faqs),
+    '</head><body>',
+    '<a class="skip-link" href="#main">Skip to content</a>',
+    '<header class="site-header"><div class="wrap header-inner">',
+    '<a class="wordmark" href="' + base + '"><img src="' + base + 'favicon.svg" width="36" height="36" alt="">ChinaGoKit</a>',
+    '<nav aria-label="Main navigation"><a href="' + base + '#visa">Travel tools</a>',
+    '<a href="' + base + 'visa-free/">Visa guides</a>',
+    '<a class="nav-accent" href="#essentials">Trip essentials ↗</a></nav>',
+    '</div></header>',
+    '<main class="wrap" id="main">',
+    body,
+    '<section class="content-section faq" aria-labelledby="faq-title"><div class="section-heading"><h2 id="faq-title">Frequently asked questions</h2></div>',
+    faqDetails(faqs),
+    '</section>',
+    '<section class="essentials content-section" id="essentials" aria-labelledby="essentials-title">',
+    '<div class="section-heading"><h2 id="essentials-title">Before You Land <em>3 Essentials</em></h2></div>',
+    '<div class="partner-grid" data-affiliates data-esim="' + esim + '"></div><p class="fineprint"></p>',
+    '</section></main>',
+    '<footer class="site-footer"><div class="wrap footer-inner">',
+    '<a class="wordmark" href="' + base + '"><img src="' + base + 'favicon.svg" width="29" height="29" alt="">ChinaGoKit</a>',
+    '<p>NIA 24-hour hotline <a href="tel:+8612367">+86-12367</a> · Confirm your trip with your airline or border authorities.</p>',
+    '<a href="' + sources.hotline + '">Official hotline details ↗</a>',
+    '</div></footer></body></html>\n'
+  ].join('\n');
+}
+
+function sourcePanel(items) {
+  return '<aside><h3>Official sources</h3><p>Policy checked <time datetime="' + policy.reviewed + '">' + checked + '</time>.</p>' +
+    '<ul class="source-list">' + items.map(([label, url]) => '<li><a href="' + url + '">' + escape(label) + '</a></li>').join('') +
+    '</ul><p class="fineprint">General travel information. Admission is decided by Chinese border authorities.</p></aside>';
+}
+
+const policies = [
+  [policy.unilateral, '30-day unilateral visa-free entry', '50 ordinary-passport nationalities. The extension through ' + policy.expiry + ' covers 49 countries. Brunei follows a separate arrangement with no published end date.', sources.unilateral],
+  [policy.mutual, '30-day bilateral visa exemption', '29 ordinary-passport agreements or arrangements on the official national list. Passport conditions and cumulative stay limits can vary by country.', sources.mutual],
+  [policy.transit, '240-hour visa-free transit', '57 nationalities across 65 designated ports in 24 provincial-level areas. Confirm your onward ticket and the permitted areas for your journey.', sources.transit],
+  [policy.hainan, '30-day Hainan-only entry', '61 nationalities. This regional policy applies to eligible trips entering Hainan from outside mainland China and staying within Hainan.', sources.hainan]
+];
+
+function policyGroup([codes, title, description, url]) {
+  const entries = codes.slice().sort((a, b) => passportName(a).localeCompare(passportName(b), 'en'))
+    .map(code => byCode.has(code)
+      ? '<a href="./' + byCode.get(code).slug + '/">' + escape(passportName(code)) + '</a>'
+      : '<span>' + escape(passportName(code)) + '</span>');
+  return '<section class="policy-group"><h2>' + title + '</h2><p>' + escape(description) +
+    ' <a href="' + url + '">Official rule ↗</a></p><div class="passport-list">' + entries.join('\n') + '</div></section>';
+}
+
+function writePage(relativePath, content) {
+  const filename = path.join(root, relativePath);
+  fs.mkdirSync(path.dirname(filename), { recursive: true });
+  fs.writeFileSync(filename, content);
+}
+
+const directoryFaq = [
+  ['How do I read the China visa-free country lists?', 'Match the country that issued your ordinary passport. Lists can overlap. Nationwide waivers may cover round trips, while 240-hour transit requires different countries or regions immediately before and after mainland China.'],
+  ['How many countries are eligible for 240-hour visa-free transit?', 'The National Immigration Administration lists 57 nationalities, 65 designated ports and permitted areas across 24 provincial-level areas. Kyrgyzstan and Vietnam joined on August 20, 2026.'],
+  ['Can Hainan visa-free visitors travel to other parts of mainland China?', 'The Hainan-only 30-day waiver limits your stay to Hainan. For onward travel to other mainland provinces, check whether you qualify independently for a national waiver or need a visa.']
+];
+const directoryBody = [
+  '<section class="guide-hero">',
+  '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a> / Visa guides</nav>',
+  '<h1>China visa-free <em>country directory.</em></h1>',
+  '<p>Find your passport under the national waivers, 240-hour transit policy and Hainan-only entry rules. Policy checked ' + checked + '.</p>',
+  '<div class="button-row"><a class="button primary" href="../#visa">Check your itinerary ↓</a></div></section>',
+  ...policies.map(policyGroup),
+  '<section class="content-section"><div class="section-heading"><h2>All 56 passport guides</h2></div><div class="country-grid">',
+  ...guides.slice().sort((a, b) => passportName(a.code).localeCompare(passportName(b.code), 'en')).map(guide => countryLink(guide, './')),
+  '</div></section>'
+].join('\n');
+
+function countryPage(guide, index) {
+  const { code, slug, origin: from, gateway, onward } = guide;
+  const country = passportName(code);
+  const unilateral = policy.unilateral.includes(code);
+  const mutual = policy.mutual.includes(code);
+  const transit = policy.transit.includes(code);
+  const hainan = policy.hainan.includes(code);
+  const national = unilateral || mutual;
+  const waiver = unilateral ? '30-day unilateral visa waiver' : '30-day bilateral visa agreement';
+  const headline = national ? 'Up to 30 days visa-free' :
+    transit ? 'Up to 240 hours in transit' : hainan ? 'A Hainan-only visa-free option' : 'Check your visa before booking';
+  const waiverText = national
+    ? 'Eligible ordinary passports from ' + country + ' can use the ' + waiver + ' for qualifying short visits, including round trips. ' +
+      (unilateral ? (code === 'BN' ? 'Brunei has a separate waiver with no published expiry.' : 'The extension applies through ' + policy.expiry + '.') :
+        'Review the agreement for passport conditions and any cumulative stay cap.')
+    : 'Ordinary passports from ' + country + ' are outside the two nationwide 30-day lists covered by this guide. ' +
+      (transit ? 'Consider the 240-hour transit route below.' : hainan ? 'A qualifying Hainan-only itinerary may be available.' :
+        'Plan for the visa appropriate to your purpose for a mainland visit. A separate 24-hour airside transit option may apply during an onward journey.');
+  const route = national ? from + ' → ' + gateway + ' → ' + from : from + ' → ' + gateway + ' → ' + onward;
+  const routeNote = national ? 'A same-country return is possible under the nationwide short-visit waiver.' :
+    transit ? 'The last place before mainland China and the first place afterward must be in different countries or regions. Check ports, seats and permitted travel areas. Hong Kong, Macao and Taiwan count as separate regions.' :
+      hainan ? 'This example enters Hainan from outside mainland China and leaves for another region. Your stay must remain within Hainan under this waiver.' :
+        'This route illustrates a mainland visit to plan with the appropriate visa. Confirm any airside transit exception separately.';
+  const faqs = [
+    ['Do travelers with a passport from ' + country + ' need a visa for China?', waiverText],
+    ['Does ' + route + ' qualify for visa-free entry?', routeNote + ' Check actual schedules and all stops with your airline.'],
+    ['Can travelers with a passport from ' + country + ' use the 240-hour transit waiver?',
+      transit ? 'Yes, if you have an ordinary passport and a confirmed onward booking to a different country or region, and you use designated ports and stay in approved areas. The 240-hour clock starts at midnight following entry.' :
+        'This nationality is outside the official 57-country list for 240-hour transit. A separate 24-hour transit rule may apply for qualifying onward itineraries.']
+  ];
+  const applicable = [
+    ...(unilateral ? [['Unilateral visa waiver FAQ', sources.unilateral], ['December 2026 renewal', sources.extension]] : []),
+    ...(mutual ? [['Country-by-country agreements', sources.agreements]] : []),
+    ['National Immigration Administration transit rules', sources.transit],
+    ...(transit ? [['Designated ports and permitted areas', sources.ports]] : []),
+    ...(hainan ? [['Hainan entry rules', sources.hainan]] : [])
+  ];
+  const body = [
+    '<section class="guide-hero">',
+    '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../">Visa guides</a> / ' + escape(country) + '</nav>',
+    '<h1>China entry guide for <em>' + escape(country) + '</em> passports.</h1>',
+    '<p>' + escape(waiverText) + '</p>',
+    '<div class="button-row"><a class="button primary" href="../../?passport=' + code + '#visa">Check my itinerary ↗</a><a class="button secondary" href="../">All passport guides</a></div></section>',
+    '<div class="guide-body"><article><h2>' + headline + '</h2>',
+    '<h3>Example itinerary</h3>',
+    '<p class="routes' + (national || transit || hainan ? '' : ' caution') + '">' + escape(route) + '</p>',
+    '<p>' + escape(routeNote) + ' Routes illustrate the rules. Verify schedules, intermediate stops and ticket availability before booking.</p>',
+    ...(transit && national ? ['<p>A separate qualifying third-country example is <strong>' + escape(from + ' → ' + gateway + ' → ' + onward) + '</strong>. Follow the authorized port and travel-area rules if using the transit waiver.</p>'] : []),
+    ...(hainan ? ['<p>The Hainan-only policy can also cover eligible stays of up to 30 days. Arrive from outside mainland China and remain on the island during the visit.</p>'] : []),
+    ...(code === 'GB' ? ['<p>The national waiver applies to ordinary British citizen passports. Check other British nationality classes separately.</p>'] : []),
+    ...(code === 'US' ? ['<p>Los Angeles → Shanghai → Los Angeles does not qualify for 240-hour transit. Los Angeles → Shanghai → Tokyo, Hong Kong, Macao or Seoul can meet the third-place condition if all other rules are satisfied.</p>'] : []),
+    '<p>Employment, long-term study and journalism generally require separate authorization.</p></article>',
+    sourcePanel(applicable),
+    '</div>'
+  ].join('\n');
+  const url = '/visa-free/' + slug + '/';
+  urls.push(url);
+  writePage('visa-free/' + slug + '/index.html', page({
+    title: 'China Visa Requirements for ' + country + ' Passports | ChinaGoKit',
+    description: 'Plan China travel with an ordinary passport from ' + country + '. ' +
+      headline + '. See example routes, official sources and common visa questions.',
+    url, base: '../../', body, faqs, esim: index % 2 ? 'holafly' : 'airalo'
+  }));
+}
+
+function replaceBlock(html, name, content) {
+  const start = '<!-- ' + name + ':start -->';
+  const end = '<!-- ' + name + ':end -->';
+  assert(html.includes(start) && html.includes(end), 'Missing generated homepage markers: ' + name);
+  return html.slice(0, html.indexOf(start) + start.length) + '\n' + content + '\n  ' + html.slice(html.indexOf(end));
+}
+
+assert.equal(guides.length, 56);
+assert.equal(new Set(guides.map(guide => guide.slug)).size, guides.length);
+assert.equal(byCode.size, guides.length);
+for (const [key, count] of Object.entries({ unilateral: 50, mutual: 29, transit: 57, hainan: 61 })) {
+  assert.equal(policy[key].length, count, key);
+  assert.equal(new Set(policy[key]).size, count, key + ' has duplicate passports');
+}
+writePage('visa-free/index.html', page({
+  title: 'China Visa-Free Countries & Transit Rules | ChinaGoKit',
+  description: 'Browse China visa-free countries, 240-hour transit and Hainan rules. Find 56 passport guides, illustrative routes and official policy links.',
+  url: '/visa-free/', base: '../', body: directoryBody, faqs: directoryFaq, esim: 'holafly'
+}));
+guides.forEach(countryPage);
+let index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+index = replaceBlock(index, 'home-guides', popular.map(code => countryLink(byCode.get(code), 'visa-free/')).join('\n'));
+index = replaceBlock(index, 'home-faq', faqDetails(homeFaq));
+index = replaceBlock(index, 'home-faq-json', faqJson(homeFaq));
+writePage('index.html', index);
+
+assert.equal(new Set(urls).size, 58);
+writePage('sitemap.xml', [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...urls.map(url => '  <url><loc>' + origin + url + '</loc><lastmod>' + policy.reviewed + '</lastmod></url>'),
+  '</urlset>\n'
+].join('\n'));
+writePage('robots.txt', 'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n');
+console.log('Generated 56 passport guides, 1 visa directory, and 1 home page (58 sitemap URLs).');
