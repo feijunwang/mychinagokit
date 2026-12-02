@@ -5,8 +5,12 @@
 const affiliates = {
   esimAiralo: { name: 'Airalo China eSIM', url: 'https://www.airalo.com/china-esim', sponsored: false },
   esimHolafly: { name: 'Holafly Unlimited', url: 'https://esim.holafly.com/esim-china/', sponsored: false },
-  tripTrains: { name: 'Trip.com China Trains & Hotels', url: 'https://www.trip.com/trains/china/', sponsored: false },
-  klookTours: { name: 'Klook China Attractions', url: 'https://www.klook.com/coureg/2-china-things-to-do/', sponsored: false }
+  tripTrains: {
+    name: 'Trip.com China Trains & Hotels',
+    url: 'https://www.trip.com/trains/china/', sponsored: false,
+    hotelUrl: 'https://www.trip.com/hotels/', hotelSponsored: false
+  },
+  klookTours: { name: 'Klook China Attractions', url: 'https://www.klook.com/destination/co1020-mainland-china/1-things-to-do/', sponsored: false }
 };
 
 for (const section of document.querySelectorAll('[data-affiliates]')) {
@@ -35,16 +39,16 @@ for (const section of document.querySelectorAll('[data-affiliates]')) {
     card.append(label, title, detail, link);
     if (key === 'tripTrains') {
       const hotels = document.createElement('a');
-      hotels.href = 'https://www.trip.com/hotels/';
+      hotels.href = entry.hotelUrl;
       hotels.target = '_blank';
-      hotels.rel = 'noopener';
+      hotels.rel = entry.hotelSponsored ? 'sponsored noopener' : 'noopener';
       hotels.textContent = 'Browse hotels ↗';
       hotels.className = 'hotel-link';
       card.append(hotels);
     }
     section.append(card);
   }
-  const useAffiliateLinks = entries.some(([key]) => affiliates[key].sponsored);
+  const useAffiliateLinks = entries.some(([key]) => affiliates[key].sponsored) || affiliates.tripTrains.hotelSponsored;
   section.nextElementSibling.textContent = useAffiliateLinks
     ? 'Some links are affiliate links. We may earn a commission if you book through them.'
     : 'Check current prices, coverage and booking terms with each provider.';
