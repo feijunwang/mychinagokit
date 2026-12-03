@@ -305,12 +305,12 @@ writePage('guides/index.html', page({
 }));
 seoArticles.forEach(guideArticlePage);
 const featuredSlugs = [
+  'top-historic-landmarks-china-unesco',
   'best-china-esim',
   'us-240-hour-transit-china',
   'alipay-wechat-pay-foreigners',
   'forbidden-city-mutianyu-terracotta-tickets',
-  'book-hotels-in-china-foreigners',
-  'chengdu-panda-base-chongqing-independent-travel'
+  'guilin-li-river-yangshuo-travel-guide'
 ];
 const featuredArticles = featuredSlugs.map(slug => seoArticles.find(a => a.slug === slug)).filter(Boolean);
 let index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
