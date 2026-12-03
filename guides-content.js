@@ -2315,6 +2315,293 @@ const seoArticles = [
   <h2 id="skypier-note">4. Connecting from Guangzhou / Shenzhen to Hong Kong Airport (SkyPier)</h2>
   <p>If your outbound flight departs Hong Kong International Airport (HKG) after visiting Guangzhou or Shenzhen, high-speed ferries from ports like <strong>Pazhou (Guangzhou)</strong> or <strong>Shekou (Shenzhen)</strong> run directly to HKIA’s restricted <strong>SkyPier</strong> terminal. Check ahead that your specific departing airline supports SkyPier upstream check-in and baggage through-checking—not every carrier or ticket type is eligible.</p>
 </article>`
+  },
+  {
+    slug: 'yiwu-market-guide-for-foreigners',
+    category: 'Trade & Specialty Hubs',
+    readTime: '9 min read',
+    esim: 'holafly',
+    heroImage: 'images/china-transport.webp',
+    heroAlt: 'Modern sleek Chinese high-speed bullet train gliding across a concrete viaduct over green hills',
+    heroCaption: 'Shanghai & Hangzhou to Yiwu by Bullet Train · Reach the World’s Largest Small-Commodities Hub in 35–90 Minutes',
+    title: 'Yiwu International Trade City Guide for Foreigners (2027): Districts, Trains & Visa',
+    metaTitle: 'Yiwu Market Guide for Foreigners (2027): Districts 1–5, Trains & Visa | ChinaGoKit',
+    description: 'Plan a sourcing or shopping visit to Yiwu International Trade City (Futian Market): Districts 1–5 product map, Shanghai/Hangzhou high-speed rail, 30-day business visa-free rules, and Alipay tips.',
+    heroHeadline: 'Yiwu Market Guide <em>for Foreigners (2027).</em>',
+    heroSummary: 'How international buyers, online sellers and curious travelers visit Yiwu International Trade City from Shanghai or Hangzhou by bullet train—including Districts 1–5, visa-free business entry, and on-the-ground essentials.',
+    ctaPrimary: { label: 'Check Business Visa-Free Entry ↓', href: '../../#visa' },
+    ctaSecondary: { label: 'Book Shanghai–Yiwu Trains ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    toc: [
+      ['#yiwu-districts', 'Yiwu Market Districts 1–5: exact floor-by-floor map'],
+      ['#getting-there', 'Shanghai & Hangzhou to Yiwu by high-speed train'],
+      ['#visa-business', 'Visa-free business entry & 240-hour transit rules'],
+      ['#buying-tips', 'Sample buying, WeChat negotiation & avoiding CNY closures']
+    ],
+    sources: [
+      ['ChinaGoKit Visa-Free & 240h Transit Checker', '../../240-hour-transit-checker/'],
+      ['Zhejiang Textile & Silk Guide (Keqiao + Hangzhou)', '../zhejiang-textile-silk-keqiao-hangzhou-guide/'],
+      ['China High-Speed Train Guide for Foreigners', '../china-high-speed-train-foreigners/']
+    ],
+    faqs: [
+      ['Can foreign buyers visit Yiwu Market visa-free for business?', 'Yes—China’s 30-day unilateral visa-free policy (covering 49 nationalities through December 31, 2028, plus bilateral agreements) explicitly covers short-term business visits as well as tourism. Eligible nationalities outside the 30-day list can also visit Zhejiang Province (including Yiwu) under the 240-hour visa-free transit policy on an A → Mainland China → B itinerary.'],
+      ['How long is the high-speed train from Shanghai or Hangzhou to Yiwu?', 'From Hangzhou East Station, frequent bullet trains reach Yiwu Railway Station in just 30 to 45 minutes (roughly ¥45–¥100). From Shanghai Hongqiao Station, direct G-series trains take roughly 1 hour 15 minutes to 2 hours (around ¥120–¥150). From Yiwu Station, take a 25–40 minute Didi or taxi to Futian Market.'],
+      ['Can tourists buy single retail items at Yiwu International Trade City?', 'Most booths inside Districts 1–5 are wholesale factory showrooms focused on cartons and MOQs, though some booths sell samples or single pieces (especially jewelry, accessories, crafts and District 5 imported goods). Always ask politely for sample pricing before assuming retail purchase.'],
+      ['When is Yiwu Market closed?', 'Yiwu International Trade City stays open almost every day of the year—EXCEPT for roughly 2 to 3 weeks around Chinese New Year (Spring Festival in January/February), when the entire wholesale market shuts down. Always check exact annual holiday dates before booking flights.'],
+      ['Do I need an unlimited China eSIM for a Yiwu sourcing trip?', 'Strongly recommended. While walking market aisles you will constantly cross-check Amazon/Shopify listings, send product photos via WhatsApp/Gmail, and message suppliers on WeChat—an offshore travel eSIM keeps Western business apps and WeChat running simultaneously with zero VPN dropouts.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="yiwu-districts">1. Yiwu International Trade City (Futian Market): Districts 1–5 Map</h2>
+  <p>Spanning over 70,000 wholesale booths across five interconnected mega-buildings, <strong>Yiwu International Trade City (义乌国际商贸城)</strong> is the world’s largest small-commodities hub. Trying to “just walk around” without a district plan guarantees blistered feet—use this map before arriving:</p>
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr><th>District</th><th>Core Product Categories</th><th>Best Floors to Prioritize</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>District 1 (一区)</strong></td><td>Toys, artificial flowers, fashion jewelry, hair accessories, festive &amp; party decor</td><td>1F Toys &amp; flowers · 2F Jewelry · 3F Festival/holiday crafts · 4F Factory outlets</td></tr>
+        <tr><td><strong>District 2 (二区)</strong></td><td>Bags &amp; luggage, umbrellas, hardware tools, locks, kitchenware, small appliances</td><td>1F Suitcases &amp; bags · 2F Hardware &amp; tools · 3F Kitchenware &amp; home electrics</td></tr>
+        <tr><td><strong>District 3 (三区)</strong></td><td>Eyewear, office/school stationery, sporting goods, beauty accessories, zippers/buttons</td><td>1F Eyewear · 2F Stationery · 3F Sports &amp; cosmetics · 4F–5F Art &amp; garment trims</td></tr>
+        <tr><td><strong>District 4 (四区)</strong></td><td>Socks &amp; hosiery, hats, gloves, shoes, towels, scarves, knitwear, daily necessities</td><td>1F Socks · 2F Daily goods &amp; hats · 3F Shoes &amp; towels · 4F–5F Underwear &amp; scarves</td></tr>
+        <tr><td><strong>District 5 (五区)</strong></td><td>Imported goods pavilion, bedding &amp; blankets, curtains &amp; fabrics, auto accessories</td><td>1F Global imports · 2F Bedding · 3F Curtains/fabrics · 4F–5F Auto supplies</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="getting-there">2. Getting to Yiwu from Shanghai &amp; Hangzhou by Bullet Train</h2>
+  <ul>
+    <li><strong>From Hangzhou East (杭州东站):</strong> 30–45 minutes by frequent high-speed rail (~¥45–¥100 Second/First Class). Easy even as a day trip from West Lake!</li>
+    <li><strong>From Shanghai Hongqiao (上海虹桥站):</strong> 1h 15m–2h direct bullet train (~¥120–¥150). You can combine Shanghai, Hangzhou, Shaoxing Keqiao Textiles and Yiwu on one seamless Zhejiang rail corridor.</li>
+    <li><strong>Last-mile transfer:</strong> From <strong>Yiwu Railway Station (义乌站)</strong>, book a Didi via Alipay or take the official taxi queue (25–40 minutes depending on which District gate you choose—always tell the driver the exact District number, e.g., <em>国际商贸城一区</em>).</li>
+  </ul>
+
+  <div class="inline-cta">
+    <p class="eyebrow">YIWU BUYER TRAVEL STACK</p>
+    <h4>Keep WhatsApp, Gmail &amp; WeChat running side by side in Yiwu</h4>
+    <p>Book high-speed trains and foreign-guest-approved business hotels near Futian Market before trade seasons sell out.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Get Unlimited Business eSIM ↗</a>
+      <a class="button secondary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Book Shanghai/Hangzhou–Yiwu Rail ↗</a>
+      <a class="button secondary" data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Browse Yiwu Business Hotels ↗</a>
+    </div>
+  </div>
+
+  <h2 id="visa-business">3. Visa-Free Business Entry &amp; 240-Hour Transit</h2>
+  <p>Many small overseas buyers assume a business trip requires a complex Chinese M-visa. In fact, <strong>China’s 30-day unilateral visa-free policy explicitly allows short-term business visits</strong> (including market visits and supplier meetings) for 49 nationalities through December 31, 2028. US, UK, Canadian and other 57-country travelers outside a 30-day waiver can also enter Zhejiang Province under the <strong>240-hour visa-free transit</strong> policy on a qualifying A → China → B route (<a href="../../240-hour-transit-checker/">verify your flight legs here</a>).</p>
+
+  <h2 id="buying-tips">4. Practical Sourcing &amp; Survival Tips on the Ground</h2>
+  <ul>
+    <li><strong>Add suppliers on WeChat immediately:</strong> Take a photo of every booth’s signage (booth number + company name) together with the product sample, then scan the sales rep’s WeChat QR—quotes and MOQs are sent over WeChat.</li>
+    <li><strong>Carry offline Chinese taxi &amp; hotel cards:</strong> Generate your hotel address and specific market district gate using our <a href="../../#cards">Chinese Taxi Card Generator</a> before leaving your hotel.</li>
+    <li><strong>Mind the ¥200 Alipay card fee:</strong> Paying for small samples or dinners under ¥200 with a linked foreign card has 0% platform fee; larger sample invoices above ¥200 incur 3% (<a href="../alipay-wechat-pay-foreigners/">read our payment guide</a>).</li>
+    <li><strong>Avoid Chinese New Year shutdowns:</strong> Market booths close for roughly 2–3 weeks around Spring Festival—verify opening dates before booking January/February flights.</li>
+  </ul>
+</article>`
+  },
+  {
+    slug: 'zhejiang-textile-silk-keqiao-hangzhou-guide',
+    category: 'Trade & Specialty Hubs',
+    readTime: '8 min read',
+    esim: 'airalo',
+    heroImage: 'images/jiangnan-west-lake.webp',
+    heroAlt: 'Hangzhou West Lake serene morning waters framed by willow trees and distant Jiangnan hills',
+    heroCaption: 'Zhejiang Golden Rail Corridor · Pair Hangzhou Silk & West Lake with Shaoxing Keqiao China Textile City',
+    title: 'Zhejiang Textile & Silk Travel Guide (2027): Shaoxing Keqiao & Hangzhou Silk City',
+    metaTitle: 'Zhejiang Textile & Silk Guide (2027): Keqiao Market & Hangzhou Silk | ChinaGoKit',
+    description: 'How foreign fashion designers, fabric buyers and travelers visit Shaoxing Keqiao China Textile City and Hangzhou China Silk City by high-speed train—plus a 4-day Zhejiang loop.',
+    heroHeadline: 'Zhejiang Textiles &amp; Silk: <em>Keqiao &amp; Hangzhou Guide.</em>',
+    heroSummary: 'Just 20 minutes from Hangzhou by bullet train lies Shaoxing Keqiao—the world’s largest textile fabric market—paired effortlessly with Hangzhou’s centuries-old silk heritage and West Lake.',
+    ctaPrimary: { label: 'Book Hangzhou & Shaoxing Rail ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    ctaSecondary: { label: 'Read Yiwu Market Guide', href: '../yiwu-market-guide-for-foreigners/' },
+    toc: [
+      ['#keqiao-overview', 'Shaoxing Keqiao China Textile City: key market zones'],
+      ['#rail-access', 'Getting to Keqiao via Shaoxing North HSR & Metro'],
+      ['#hangzhou-silk', 'Hangzhou China Silk City & silk museum shopping'],
+      ['#zhejiang-loop', '4-day Shanghai → Hangzhou → Keqiao → Yiwu golden triangle']
+    ],
+    sources: [
+      ['Yiwu International Trade City Guide', '../yiwu-market-guide-for-foreigners/'],
+      ['Hangzhou West Lake & Suzhou Jiangnan Guide', '../hangzhou-west-lake-suzhou-gardens-jiangnan/'],
+      ['China Itinerary & Budget Planner', '../../china-itinerary-planner/']
+    ],
+    faqs: [
+      ['How do foreign visitors reach Shaoxing Keqiao China Textile City?', 'Take a high-speed train to Shaoxing North Railway Station (绍兴北站)—about 20 minutes from Hangzhou East or 75 minutes from Shanghai Hongqiao. From the station, it is a 15–20 minute Didi/taxi ride to the textile halls, or you can ride Shaoxing Metro Line 1 directly to the China Textile City (中国轻纺城) station.'],
+      ['Can small fashion designers buy fabric swatches or single rolls in Keqiao?', 'Yes. Many stalls in the North Market and Union Market sell ready-stock spot goods starting from a few meters for sampling or a single roll (~50–100 meters), while custom dyeing or printing requires higher factory minimums.'],
+      ['Where should tourists buy authentic silk in Hangzhou?', 'Start with the China National Silk Museum (free entry, world-class history) to learn weave and grade differences, then browse Hangzhou China Silk City (中国丝绸城) or heritage brands like Wensli (万事利). Always check labels for 100% mulberry silk (100% 桑蚕丝) rather than polyester satin blends.'],
+      ['Can I combine Keqiao Textiles, Hangzhou West Lake and Yiwu in one short trip?', 'Yes! All three sit on the same Zhejiang high-speed rail spine—Hangzhou to Shaoxing North is ~20 minutes, and Hangzhou to Yiwu is ~35–45 minutes—making a 4-to-5-day business-plus-scenery itinerary effortless.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="keqiao-overview">1. Shaoxing Keqiao (China Textile City): The World’s Fabric Capital</h2>
+  <p>If your work touches apparel, curtains, home decor or fashion design—or you simply want to witness the engine room of global textiles—<strong>China Textile City (中国轻纺城)</strong> in Shaoxing’s Keqiao District is unmatched anywhere on earth. Thousands of fabric mills maintain showrooms organized by specialty:</p>
+  <ul>
+    <li><strong>North Market (北市场):</strong> Largest core complex—cotton, corduroy, lace, printed apparel fabrics and window/curtain textiles.</li>
+    <li><strong>Union Market (联合市场):</strong> Strong one-stop hub for women’s fashion fabrics, linen, denim, silk blends and functional outdoor fabrics.</li>
+    <li><strong>East Market (东市场):</strong> Structured woolens, coat fabrics, suitings, dress fabrics and linings.</li>
+    <li><strong>Grey Fabric Market (坯布市场):</strong> Unfinished greige cloth for bulk buyers who manage their own dyeing and printing.</li>
+  </ul>
+  <div class="callout positive">
+    <strong>Buyer pro-tip:</strong> Bring physical swatch cards or fabric clippings of what you want to match, plus printed business cards. Stall staff can identify GSM weight and fiber composition in seconds when they can touch your reference sample.
+  </div>
+
+  <h2 id="rail-access">2. Getting to Keqiao by High-Speed Rail &amp; Metro</h2>
+  <p>Getting there requires zero private drivers. Book a bullet train to <strong>Shaoxing North Railway Station (绍兴北站)</strong>—roughly <strong>20 minutes from Hangzhou East</strong> or <strong>75 minutes from Shanghai Hongqiao</strong>. From Shaoxing North, hop a 15–20 minute Didi via Alipay or transfer to Shaoxing Metro Line 1 directly to <strong>China Textile City Station (中国轻纺城站)</strong>.</p>
+
+  <h2 id="hangzhou-silk">3. Hangzhou China Silk City &amp; Avoiding Fake Silk</h2>
+  <p>Hangzhou has been famous for mulberry silk since the Tang and Song dynasties. Before shopping at <strong>Hangzhou China Silk City (中国丝绸城)</strong>, spend an inspiring morning at the <strong>China National Silk Museum</strong> near West Lake to see real brocades and learn weave terminology. When buying scarves, bedding or tailored silk shirts, look for explicit tags reading <strong>100% 桑蚕丝</strong> (100% mulberry silk) and ask for standard momme weight (16–22 momme for quality pillowcases and garments).</p>
+
+  <div class="inline-cta">
+    <p class="eyebrow">ZHEJIANG RAIL &amp; STAY ESSENTIALS</p>
+    <h4>Connect Shanghai, Hangzhou, Keqiao &amp; Yiwu seamlessly</h4>
+    <p>Keep offshore data running for swatch photos and supplier chats, and book West Lake or Shaoxing hotels ahead.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Get China eSIM ↗</a>
+      <a class="button secondary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Book Zhejiang Bullet Trains ↗</a>
+      <a class="button secondary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Book West Lake &amp; Tea Tours ↗</a>
+    </div>
+  </div>
+
+  <h2 id="zhejiang-loop">4. The 4-Day Zhejiang “Business + Culture” Golden Loop</h2>
+  <ol>
+    <li><strong>Day 1 (Hangzhou):</strong> Arrive from Shanghai (45–60 min HSR). Visit West Lake, Longjing tea terraces and China National Silk Museum (<a href="../hangzhou-west-lake-suzhou-gardens-jiangnan/">full Hangzhou guide</a>).</li>
+    <li><strong>Day 2 (Shaoxing Keqiao):</strong> Morning 20-min train to Shaoxing North → source fabrics in Keqiao North &amp; Union Markets → evening stroll along historic Shaoxing canals &amp; yellow rice wine tastings.</li>
+    <li><strong>Day 3 (Yiwu):</strong> Short train hop to Yiwu International Trade City for accessories, trims, packaging and home goods (<a href="../yiwu-market-guide-for-foreigners/">Yiwu District 1–5 guide</a>).</li>
+    <li><strong>Day 4 (Return to Shanghai or Hangzhou):</strong> Final supplier follow-ups, package sample shipping, and effortless high-speed rail return to your international airport.</li>
+  </ol>
+</article>`
+  },
+  {
+    slug: 'jiangsu-specialty-industries-suzhou-nantong-yixing',
+    category: 'Trade & Specialty Hubs',
+    readTime: '8 min read',
+    esim: 'airalo',
+    heroImage: 'images/china-tea-culture.webp',
+    heroAlt: 'Traditional Chinese tea ceremony with handcrafted clay teapot and ceramic cups in a sunlit courtyard',
+    heroCaption: 'Jiangsu Craftsmanship & Specialty Hubs · From Yixing Zisha Teapots and Suzhou Silk to Nantong Home Textiles',
+    title: 'Jiangsu Specialty Industries & Crafts Guide (2027): Suzhou Silk, Nantong Bedding & Yixing Tea',
+    metaTitle: 'Jiangsu Specialty Guide (2027): Suzhou Silk, Nantong Bedding & Yixing Zisha | ChinaGoKit',
+    description: 'Explore Jiangsu’s famous specialty craft and manufacturing hubs within 30–90 minutes of Shanghai by bullet train: Suzhou silk & embroidery, Nantong home textiles, Yixing Zisha pottery, and Yangzhou lacquerware.',
+    heroHeadline: 'Jiangsu Specialty Hubs: <em>Suzhou, Nantong &amp; Yixing.</em>',
+    heroSummary: 'Beyond Shanghai’s skyline, Jiangsu Province packs centuries-old artisan industries and modern manufacturing capitals—all connected by 30-to-90-minute bullet trains ideal for both buyers and cultural travelers.',
+    ctaPrimary: { label: 'Plan Your East China Route ↓', href: '../../china-itinerary-planner/' },
+    ctaSecondary: { label: 'Book Shanghai–Jiangsu Trains ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    toc: [
+      ['#suzhou-silk', 'Suzhou: Classical Silk, Su Embroidery & Shengze Fabrics'],
+      ['#nantong-textiles', 'Nantong: China’s Home Textile & Bedding Capital'],
+      ['#yixing-zisha', 'Yixing (Dingshu Town): World Capital of Zisha Purple Clay Teapots'],
+      ['#yangzhou-crafts', 'Yangzhou: Lacquerware, Jade Carving & Huaiyang Gastronomy']
+    ],
+    sources: [
+      ['Hangzhou West Lake & Suzhou Gardens Guide', '../hangzhou-west-lake-suzhou-gardens-jiangnan/'],
+      ['China Tea Houses, Culture & Shopping Guide', '../china-tea-nightlife-shopping-experiences/'],
+      ['ChinaGoKit Offline Chinese Taxi Card Tool', '../../#cards']
+    ],
+    faqs: [
+      ['How far are Suzhou, Nantong and Yixing from Shanghai by high-speed train?', 'Suzhou is just 25–35 minutes from Shanghai Hongqiao; Nantong is roughly 1 to 1.5 hours across the Yangtze River; and Yixing is about 1.5 to 2 hours from Shanghai (or ~45 minutes from Suzhou/Nanjing), making every city an easy 1-to-2-day rail excursion.'],
+      ['What is the difference between Suzhou silk shopping and Shengze Eastern Silk Market?', 'Downtown Suzhou (near Suzhou Silk Museum, Pingjiang Road and Guanqian Street) is ideal for tourists seeking finished silk garments, scarves and hand-stitched Su Embroidery (苏绣). Shengze Town (Wujiang District, south Suzhou) is the massive industrial wholesale hub for bulk silk and filament fabrics.'],
+      ['Where do tea lovers buy authentic Yixing Zisha teapots?', 'Head to Dingshu Town (丁蜀镇) in Yixing—the historic center of Zisha purple clay mines and master pottery studios. Visit established ceramic museums and studio galleries rather than ultra-cheap tourist stalls, as genuine hand-formed Zisha clay commands fair artisan pricing.'],
+      ['Is Nantong Home Textile City suitable for small boutique buyers?', 'Yes. Unlike raw fabric markets, Nantong specializes in finished retail-ready bedding sets, hotel linens, silk duvets, pillows and towels—many booths in China Hometextile City accommodate boutique/small-batch buyers as well as container orders.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="suzhou-silk">1. Suzhou: Mulberry Silk, Su Embroidery (苏绣) &amp; Shengze Fabrics</h2>
+  <p>Just <strong>25–35 minutes from Shanghai by bullet train</strong>, Suzhou pairs UNESCO classical scholar gardens with two thousand years of silk mastery:</p>
+  <ul>
+    <li><strong>For cultural shoppers &amp; boutique gifts:</strong> Visit the <strong>Suzhou Silk Museum</strong> and nearby workshops around Pingjiang Road and Zhenhu Town (镇湖—the famous home of double-sided <em>Su Embroidery</em>, where silk threads are split finer than human hair).</li>
+    <li><strong>For commercial textile buyers:</strong> South of central Suzhou in Wujiang District sits <strong>Shengze’s Eastern Silk Market of China (中国东方丝绸市场)</strong>, one of the country’s premier wholesale bases for silk and modern performance woven fabrics.</li>
+  </ul>
+
+  <h2 id="nantong-textiles">2. Nantong: China’s Home Textile &amp; Luxury Bedding Capital</h2>
+  <p>A 1-to-1.5-hour bullet train ride north of Shanghai across the Yangtze River brings you to <strong>Nantong (南通)</strong>, the undisputed Chinese capital of finished bedding, hotel linens, duvets, pillowcases and home textiles. Its sprawling <strong>China Hometextile City / Dieshiqiao Home Textile Market (南通叠石桥国际家纺城)</strong> supplies boutique hotels and e-commerce brands worldwide—ideal if you want ready-to-sell finished home goods rather than raw fabric rolls.</p>
+
+  <h2 id="yixing-zisha">3. Yixing (Dingshu Town): The World Capital of Zisha Purple Clay Teapots</h2>
+  <p>Tea enthusiasts from around the globe travel to <strong>Yixing (宜兴)</strong> on the western shore of Lake Tai for one treasure: <strong>Zisha (紫砂) unglazed purple-clay teapots</strong> prized for seasoning oolong and Pu’er teas over decades. From Yixing Railway Station, take a short Didi ride to <strong>Dingshu Town (丁蜀镇)</strong> to explore the China Yixing Ceramics Museum, potter workshops and artisan teapot galleries.</p>
+
+  <div class="inline-cta">
+    <p class="eyebrow">EXPLORE JIANGSU BY BULLET TRAIN</p>
+    <h4>Pair Shanghai with Suzhou, Yixing &amp; Yangzhou effortlessly</h4>
+    <p>Book fast Yangtze River Delta trains and keep offline Chinese destination cards ready for rural craft towns like Dingshu.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Book Jiangsu Bullet Trains ↗</a>
+      <a class="button secondary" href="../../#cards">Make Offline Taxi Card ↗</a>
+      <a class="button secondary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Book Suzhou Gardens &amp; Canals ↗</a>
+    </div>
+  </div>
+
+  <h2 id="yangzhou-crafts">4. Yangzhou: Imperial Lacquerware, Jade Carving &amp; Huaiyang Cuisine</h2>
+  <p>Continue north along the Grand Canal to <strong>Yangzhou (扬州)</strong>, celebrated for 2,000-year-old <strong>inlaid lacquerware (扬州漆器)</strong>, intricate <strong>jade carving (扬州玉雕)</strong>, relaxing traditional morning tea (<em>zaocha</em>—steamed crab-roe buns and finely shredded tofu), and tranquil Slender West Lake. It makes a deeply authentic cultural finale to any Jiangsu specialty journey.</p>
+</article>`
+  },
+  {
+    slug: 'guangzhou-canton-fair-shenzhen-huaqiangbei-jingdezhen',
+    category: 'Trade & Specialty Hubs',
+    readTime: '9 min read',
+    esim: 'holafly',
+    heroImage: 'images/shanghai-bund.webp',
+    heroAlt: 'Illuminated modern Chinese skyline glowing along the waterfront at blue hour',
+    heroCaption: 'South China Trade, Tech & Porcelain Trail · Guangzhou Canton Fair, Shenzhen Huaqiangbei & Jingdezhen Ceramic Studios',
+    title: 'Guangzhou Canton Fair, Shenzhen Huaqiangbei & Jingdezhen Porcelain Guide (2027)',
+    metaTitle: 'Canton Fair, Shenzhen Huaqiangbei & Jingdezhen Guide (2027) | ChinaGoKit',
+    description: 'Practical foreigner’s guide to South China’s biggest trade and craft icons: Canton Fair survival tips, Shenzhen Huaqiangbei electronics market, and Jingdezhen Taoxichuan porcelain studios.',
+    heroHeadline: 'Canton Fair, Huaqiangbei <em>&amp; Jingdezhen Guide.</em>',
+    heroSummary: 'How to navigate Guangzhou’s Canton Fair and wholesale districts, explore Shenzhen’s legendary Huaqiangbei electronics hub, and ride the bullet train to Jingdezhen—the 1,700-year Porcelain Capital.',
+    ctaPrimary: { label: 'Check 240h & 30-Day Entry ↓', href: '../../240-hour-transit-checker/' },
+    ctaSecondary: { label: 'Book South China Hotels ↗', href: 'https://www.trip.com/hotels/', affKey: 'tripHotels' },
+    toc: [
+      ['#canton-fair', 'Guangzhou Canton Fair & wholesale markets survival tips'],
+      ['#huaqiangbei', 'Shenzhen Huaqiangbei: world’s largest electronics playground'],
+      ['#jingdezhen', 'Jingdezhen: Taoxichuan night market & ceramic studios'],
+      ['#route-tips', 'Connecting Guangzhou, Shenzhen & Hong Kong smoothly']
+    ],
+    sources: [
+      ['ChinaGoKit 240-Hour Transit Compliance Checker', '../../240-hour-transit-checker/'],
+      ['Yiwu International Trade City Guide', '../yiwu-market-guide-for-foreigners/'],
+      ['China Airport Survival Guide (CAN & HK SkyPier)', '../china-airport-transfer-luggage-vat-refund/']
+    ],
+    faqs: [
+      ['When is the Canton Fair held and how do foreigners register?', 'The Canton Fair takes place twice a year in Guangzhou’s Pazhou Complex—typically Spring (mid-April to early May) and Autumn (mid-October to early November), split into three industry phases. Pre-register online on the official Canton Fair portal to get your buyer badge faster and book Pazhou-area hotels months ahead before prices surge.'],
+      ['Is Shenzhen Huaqiangbei worth visiting for regular tech-loving tourists?', 'Absolutely! Even if you are not sourcing wholesale components, strolling through SEG Electronics Market and Huaqiang Electronic World (directly off Shenzhen Metro Lines 1, 2, 3 or 7) is a fascinating look at global hardware—phone accessories, cameras, audio gear, DIY electronics and repair labs. Always test gadgets on the spot and verify authenticity before paying.'],
+      ['How do I reach Jingdezhen Porcelain Capital by bullet train?', 'Frequent high-speed trains arrive at Jingdezhen North Railway Station (景德镇北站)—roughly 2.5 to 3 hours from Hangzhou or ~4 hours from Shanghai, and easily reached via Nanchang from Guangzhou.'],
+      ['When is the famous Jingdezhen Taoxichuan Weekend Night Market open?', 'Taoxichuan Ceramic Art Avenue (陶溪川) hosts its flagship vetted young-maker creative night market on Friday, Saturday and Sunday evenings (confirm seasonal hours locally). It is one of China’s finest places to buy original hand-thrown contemporary porcelain directly from ceramicists.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="canton-fair">1. Guangzhou: Canton Fair &amp; Specialized Wholesale Districts</h2>
+  <p>Held twice annually (Spring and Autumn) at Guangzhou’s giant <strong>Pazhou Exhibition Complex</strong>, the <strong>Canton Fair (广交会)</strong> is China’s flagship international trade expo across three themed phases (electronics/machinery, home/gifts/ceramics, and textiles/apparel/health). Even outside fair dates, Guangzhou’s year-round specialized markets—such as Baiyun Leather World, Shisanhang apparel streets and Liwan jade/tea markets—draw buyers year-round.</p>
+  <ul>
+    <li><strong>Book hotels 2–3 months ahead for fair weeks:</strong> Pazhou and Zhujiang New Town room rates jump sharply during April/May and October/November. Staying along Metro Line 8 or Line 3 offers a fast, congestion-free commute to the fairgrounds.</li>
+    <li><strong>Pre-register your buyer badge online:</strong> Complete official online pre-registration with your passport before arrival to avoid long on-site registration lines (always verify exact phase dates on the official Canton Fair website).</li>
+    <li><strong>Don’t miss Cantonese food after hours:</strong> Recharge with morning dim sum, Shamian Island walks and Pearl River evening cruises.</li>
+  </ul>
+
+  <h2 id="huaqiangbei">2. Shenzhen Huaqiangbei (华强北): Global Electronics Playground</h2>
+  <p>Just 30–50 minutes from Guangzhou by bullet train (or 14 minutes from Hong Kong West Kowloon!), Shenzhen’s <strong>Huaqiangbei</strong> district is the legendary nerve center of consumer electronics. Multi-story plazas like <strong>SEG Plaza (赛格广场)</strong> and <strong>Huaqiang Electronic World</strong> pack everything from microchips, drone parts and soldering tools to phone cases, LED lighting, portable monitors and audio gear.</p>
+  <div class="callout warn">
+    <strong>Smart buyer check in Huaqiangbei:</strong> Great for accessories, components, OEM prototyping and unbranded gadgets; avoid assuming ultra-cheap “flagship brand” items are authentic. Always power on and test cables, chargers and electronics at the counter before leaving—and make sure any power bank you buy carries China’s <strong>3C mark</strong> if taking domestic flights (<a href="../china-power-bank-ccc-rules/">read our CCC battery rule guide</a>).
+  </div>
+
+  <div class="inline-cta">
+    <p class="eyebrow">SOUTH CHINA BUSINESS &amp; CRAFT KIT</p>
+    <h4>Stay connected across Guangzhou, Shenzhen, Hong Kong &amp; Jingdezhen</h4>
+    <p>Keep Gmail, WhatsApp, WeChat and maps working smoothly across every trade hall and train transfer.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Get Unlimited China eSIM ↗</a>
+      <a class="button secondary" data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Lock Guangzhou / Shenzhen Hotels ↗</a>
+      <a class="button secondary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Book Greater Bay &amp; Jingdezhen Rail ↗</a>
+    </div>
+  </div>
+
+  <h2 id="jingdezhen">3. Jingdezhen (景德镇): The 1,700-Year Porcelain Capital</h2>
+  <p>For designers, hospitality buyers and art-loving travelers, <strong>Jingdezhen</strong> in Jiangxi Province is China’s most inspiring creative town—accessible via <strong>Jingdezhen North Railway Station</strong> (~2.5–3h from Hangzhou). Must-visit stops include:</p>
+  <ul>
+    <li><strong>Taoxichuan Ceramic Art Avenue (陶溪川):</strong> A stunningly restored red-brick Soviet-era porcelain factory turned design district—visit Friday through Sunday evenings for the curated <strong>Taoxichuan Night Market</strong> where young ceramic artists sell one-of-a-kind cups, vases and tableware directly.</li>
+    <li><strong>Sculpture Porcelain Factory (雕塑瓷厂):</strong> Bustling lanes of independent ceramic studios, affordable everyday teaware and hands-on wheel-throwing workshops.</li>
+    <li><strong>Jingdezhen Imperial Kiln Museum:</strong> Award-winning brick-arch architecture displaying Ming and Qing imperial porcelain masterpieces excavated right beneath the city.</li>
+  </ul>
+
+  <h2 id="route-tips">4. Seamless Hong Kong ↔ Shenzhen ↔ Guangzhou Connections</h2>
+  <p>Remember that <strong>Hong Kong SAR counts as a separate third region</strong> for China’s 240-hour visa-free transit policy! Combining a flight into Guangzhou or Shanghai with an exit via Hong Kong West Kowloon High-Speed Rail or ferry is one of the smartest ways to structure a business-and-culture trip (<a href="../../240-hour-transit-checker/">audit your exact itinerary here</a>).</p>
+</article>`
   }
 ];
 
