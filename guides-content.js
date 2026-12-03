@@ -720,8 +720,425 @@ const seoArticles = [
   <ul>
     <li><strong>Download offline Simplified Chinese packs:</strong> Inside Apple Translate or Google Translate, download the offline Chinese pack so camera menu scanning works even in basement noodle shops with weak reception.</li>
     <li><strong>Save offline PNG cards in your Photos app:</strong> For severe food allergies (peanuts, shellfish, gluten) or showing your exact hotel address to an airport street taxi driver, generate big-font Chinese + Pinyin cards with our <a href="../../#cards">Offline Chinese Taxi &amp; Allergy Card Generator</a> and save them straight to your camera roll.</li>
-    <li><strong>Pack a 10,000 mAh power bank:</strong> Because your phone handles your payments, metro ticket, maps and translation all day, battery life is everything—remember airline and high-speed rail rules require power banks in carry-on luggage with clearly printed capacity under 100 Wh (and CCC marking for domestic Chinese flights).</li>
+    <li><strong>Pack a 10,000 mAh power bank:</strong> Because your phone handles your payments, metro ticket, maps and translation all day, battery life is everything—just read our <a href="../china-power-bank-ccc-rules/">China CCC power bank rules guide</a> before packing one for domestic flights.</li>
   </ul>
+</article>`
+  },
+  {
+    slug: 'book-hotels-in-china-foreigners',
+    category: 'Hotels & Stays',
+    readTime: '8 min read',
+    esim: 'airalo',
+    title: 'How to Book Hotels in China as a Foreigner (2027)',
+    metaTitle: 'How to Book Hotels in China as a Foreigner (2027): Avoid Refusals | ChinaGoKit',
+    description: 'Avoid "mainland ID only" hotel check-in refusals in China in 2027: why Trip.com beats Booking.com, police passport registration, reliable local chains, and what to do if turned away.',
+    heroHeadline: 'Book Hotels in China as a <em>Foreigner (2027).</em>',
+    heroSummary: 'Why Booking.com falls short in mainland China, how to avoid "mainland ID only" check-in refusals, which Chinese mid-range chains are great value, and how passport police registration works.',
+    ctaPrimary: { label: 'Search foreign-friendly hotels on Trip.com ↗', href: 'https://www.trip.com/hotels/', affKey: 'tripHotels' },
+    ctaSecondary: { label: 'Make an offline Chinese hotel card', href: '../../#cards' },
+    toc: [
+      ['#why-not-booking', 'Why Booking.com is a weak default in China'],
+      ['#foreign-guest-rule', 'The "accepts foreign guests" trap (and rare refusals)'],
+      ['#how-to-book', 'How to book smoothly on Trip.com'],
+      ['#checkin-police', 'Check-in reality: passport scan & police registration'],
+      ['#if-refused', 'If the front desk says no: exact 3-step fix'],
+      ['#reliable-chains', 'Best mid-range Chinese chains (Atour, JI, Metropolo)']
+    ],
+    sources: [
+      ['Alipay & WeChat Pay 3% Fee Guide', '../alipay-wechat-pay-foreigners/'],
+      ['Best No-VPN China eSIM Guide', '../best-china-esim/'],
+      ['ChinaGoKit Offline Chinese Hotel & Taxi Cards', '../../#cards']
+    ],
+    faqs: [
+      ['Why is Trip.com better than Booking.com for mainland China hotels?', 'Trip.com is the international arm of China’s largest travel platform (Ctrip). It lists far more clean, affordable local hotels than Booking.com, usually at better prices, accepts international Visa/Mastercard directly (avoiding Alipay’s 3% fee above ¥200), and offers 24/7 English customer service that can call your hotel front desk in Chinese if any issue comes up.'],
+      ['Do Chinese hotels still refuse foreign passports in 2027?', 'Although national policy moved away from older "foreign-guest license" restrictions, some smaller budget inns, hostels and select local branches still lack staff trained to scan foreign passports into the local police registration system—and occasionally still turn away foreign guests. Booking on Trip.com and confirming beforehand reduces that risk dramatically.'],
+      ['Do I have to register with the police myself when staying at a hotel in China?', 'No. Licensed hotels scan your passport and entry stamp at check-in and submit your temporary residence registration electronically to local police automatically. You only need to register yourself (usually online via WeChat or at a local police station within 24 hours) if you stay at a private friend’s home or an unregistered apartment.'],
+      ['Should I pay for my China hotel with Alipay or a foreign credit card?', 'Pre-pay online directly with a no-FX foreign card on Trip.com whenever possible. Almost every multi-night hotel bill exceeds ¥200, so paying by Alipay/WeChat QR code at the front desk triggers an avoidable 3% international card surcharge on the full amount.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="why-not-booking">First: why Booking.com is a weak default in mainland China</h2>
+  <p>Many first-time visitors from Europe, Australia or North America default to Booking.com or Hotels.com—and immediately wonder why hotels in Beijing, Xi’an or Chengdu look either overpriced or sparse. On mainland China’s domestic market, international booking sites have thin inventory and higher markups, while Chinese-only apps like Meituan or Qunar often require a local +86 phone number and list budget guesthouses that only accept mainland Chinese ID cards.</p>
+  <p>The clean middle ground used by almost every experienced foreign traveler is <a data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Trip.com ↗</a>: international English interface, direct foreign card billing (no 3% Alipay surcharge), local Chinese pricing, and 24/7 English agents who can speak directly to hotel receptionists in Mandarin.</p>
+
+  <h2 id="foreign-guest-rule">The “mainland ID only” check-in trap (still happens in 2027)</h2>
+  <p>Even though China relaxed legacy foreign-guest licensing rules, reality on the ground lags behind policy—especially at small budget properties, historic courtyard inns and occasional franchise branches of local chains. Staff sometimes say they cannot register a foreign passport in their terminal.</p>
+  <div class="callout warn">
+    <strong>Honest reality check:</strong> Booking on Trip.com eliminates 95%+ of refusals, but travelers still report rare exceptions (roughly 1 in 30–35 stays, usually at smaller or newly listed properties). Never assume a property accepts foreign passports purely because you saw it on a Chinese app.
+  </div>
+
+  <h2 id="how-to-book">How to book on Trip.com so check-in is effortless</h2>
+  <ol>
+    <li><strong>Check the guest policy line:</strong> Look for <em>“Guests from all countries/regions are welcome”</em> on the hotel listing. If you are heading to a small town or mountain village with zero English reviews, message Trip.com’s 24/7 English chat right after booking to double-confirm passport registration.</li>
+    <li><strong>Match your passport name exactly:</strong> Enter your full legal surname and given names exactly as printed in the machine-readable zone of your passport (skip nicknames and middle-name mismatches).</li>
+    <li><strong>Pre-pay with a no-FX foreign card:</strong> Paying online in advance avoids both front-desk card terminal declines and Alipay’s <strong>3% surcharge on bills over ¥200</strong> (<a href="../alipay-wechat-pay-foreigners/">read our 3% fee guide</a>).</li>
+    <li><strong>Screenshot the Chinese hotel name &amp; address:</strong> Taxi drivers and Didi pins use Chinese characters, not English translations. Save an offline <a href="../../#cards">Chinese Hotel &amp; Taxi Card</a> to your phone Photos before boarding.</li>
+  </ol>
+
+  <div class="inline-cta">
+    <p class="eyebrow">FOREIGN-FRIENDLY CHINA STAYS</p>
+    <h4>Compare verified hotels with 24/7 English Mandarin-speaking support</h4>
+    <p>Filter by foreign guest eligibility, read international traveler reviews, and pay directly by Visa or Mastercard with zero 3% QR surcharge.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Browse China Hotels on Trip.com ↗</a>
+      <a class="button secondary" href="../../#cards">Create Offline Hotel Address Card</a>
+    </div>
+  </div>
+
+  <h2 id="checkin-police">What actually happens at check-in (passport &amp; police registration)</h2>
+  <p>When you arrive at reception, hand over your physical passport. The clerk will scan your photo page and your Chinese entry stamp (or 240-hour temporary entry permit) and submit your mandatory police residence registration automatically. In busy tourist cities like Beijing, Shanghai, Xi’an and Chengdu, this takes 2 to 5 minutes.</p>
+  <p>If front desk staff speak limited English and cannot find your reservation under your English surname, show them the <strong>Chinese confirmation screen inside the Trip.com app</strong> (tap the Chinese address/booking view) or hand over your saved Chinese hotel card.</p>
+
+  <h2 id="if-refused">If a hotel still says no at the desk: do NOT just walk away</h2>
+  <p>In the rare event a front desk refuses your passport on arrival:</p>
+  <ol>
+    <li><strong>Stay calm and stay in the lobby:</strong> Do not cancel the booking yourself or pay cash for a random walk-in room before contacting support.</li>
+    <li><strong>Open Trip.com 24/7 in-app voice/chat support immediately:</strong> Hand your phone to the receptionist or let the Trip.com agent call the front desk directly in Chinese.</li>
+    <li><strong>Request relocation or upgrade coverage:</strong> Because Trip.com is a major revenue partner for Chinese hotels, their agents either walk the receptionist through passport entry or quickly rebook you into a nearby foreign-friendly property and cover the difference.</li>
+  </ol>
+
+  <h2 id="reliable-chains">Great-value Chinese mid-range chains (and one caveat)</h2>
+  <p>You do not have to pay $250/night for Western 5-star chains to get spotless rooms, fast Wi-Fi and great metro access. Foreign travelers consistently love modern Chinese mid-range brands such as <strong>Atour (亚朵)</strong>, <strong>JI Hotel (全季)</strong>, <strong>Orange Crystal (桔子水晶)</strong> and <strong>Metropolo (锦江都城)</strong>—often ¥350 to ¥650/night ($50–$90) with crisp design and laundry rooms.</p>
+  <p><strong>The one caveat:</strong> Because individual franchise locations can still vary, always verify on Trip.com that the <em>specific branch</em> you pick welcomes international passports rather than assuming every location in the chain does.</p>
+  <p>Finally, make sure you have mobile data ready the moment you step out of the airport so translation apps, Didi and Trip.com chat work smoothly at reception—set up an unrestricted <a href="../best-china-esim/">No-VPN China eSIM</a> (<a data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Airalo ↗</a> or <a data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Yesim Unlimited ↗</a>) before departure.</p>
+</article>`
+  },
+  {
+    slug: 'china-power-bank-ccc-rules',
+    category: 'Flights & Packing',
+    readTime: '7 min read',
+    esim: 'holafly',
+    title: 'China Power Bank Rules 2027: The CCC Mark, Flights & Trains',
+    metaTitle: 'China Power Bank Rules 2027: CCC Mark, Domestic Flights & Trains | ChinaGoKit',
+    description: 'Avoid getting your power bank confiscated at Chinese airports in 2027: CAAC CCC (3C) mark rules for domestic flights vs high-speed trains, 100Wh limits, and where to buy one in China.',
+    heroHeadline: 'China Power Bank Rules 2027: <em>The CCC Mark</em> Explained.',
+    heroSummary: 'A power bank that clears Heathrow, JFK or Sydney security can still be binned at Shanghai Pudong or Chengdu if it lacks China’s printed CCC mark. Here is how to avoid confiscation.',
+    ctaPrimary: { label: 'Switch city hops to High-Speed Rail ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    ctaSecondary: { label: 'Read China Bullet Train Guide', href: '../china-high-speed-train-foreigners/' },
+    toc: [
+      ['#rule-summary', 'The CAAC CCC rule in one paragraph'],
+      ['#read-label', 'How to check CCC, Wh rating & the 100Wh cap'],
+      ['#connecting-trap', 'International arrival vs. domestic connecting flight'],
+      ['#trains-vs-flights', 'High-speed trains vs. domestic flights'],
+      ['#buy-in-china', 'Bring from home or buy a 3C pack in China?']
+    ],
+    sources: [
+      ['China High-Speed Train Guide for Foreigners', '../china-high-speed-train-foreigners/'],
+      ['Best No-VPN China eSIM Guide', '../best-china-esim/'],
+      ['Essential Apps for China Travel (2027)', '../best-apps-for-china-travel/']
+    ],
+    faqs: [
+      ['Why are power banks being confiscated at Chinese airports?', 'Under China’s Civil Aviation Administration (CAAC) safety enforcement introduced on June 28, 2025, power banks carried onto DOMESTIC Chinese flights must display a clear, legible China Compulsory Certification (CCC / 3C) mark printed on the casing and must not belong to a recalled batch. Packs bought in the US, UK or EU typically carry only CE or FCC marks and are frequently confiscated at domestic security checkpoints.'],
+      ['Do Chinese high-speed trains check for the CCC mark on power banks?', 'In most traveler reports, high-speed rail security checks rated energy (≤100Wh) and legible specs rather than enforcing the aviation CCC mark. However, security practices can vary occasionally by station, so keep specs clearly printed and under 100Wh, and confirm current rules if you also have domestic flights.'],
+      ['What if I fly internationally into Shanghai and only fly internationally back home?', 'The CAAC CCC mark ban targets domestic Chinese flights, so international arrival and direct international departure flights generally do not enforce CCC—though isolated travelers report occasional officer confusion at security. The big trap is booking an international flight with a DOMESTIC connecting leg (for example, London → Shanghai → Beijing), because that second leg clears domestic security.'],
+      ['Is it better to buy a CCC power bank before flying or after landing in China?', 'For most travelers, waiting and buying a genuine 3C-marked power bank after landing in China is cheaper and safer than gambling on overseas Amazon listings. Official Xiaomi (Mi) stores, MINISO, Apple-authorized shops and major mall electronics counters sell 10,000–20,000 mAh 3C-certified packs for roughly ¥79–¥169 ($11–$24).']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="rule-summary">The rule in one paragraph: CCC is about domestic Chinese flights</h2>
+  <p>Since <strong>June 28, 2025</strong>, China’s Civil Aviation Administration (CAAC) has strictly prohibited passengers on <strong>domestic flights within mainland China</strong> from carrying power banks that lack a clear, legible <strong>CCC (China Compulsory Certification / 3C)</strong> mark printed directly on the body—or power banks with worn-off labels or active manufacturer recalls.</p>
+  <p>Security inspects the <em>physical mark printed on the casing</em>, not the brand or where you bought it. Even an expensive Anker, Belkin or Apple MagSafe battery bought in the US, UK, Europe or Australia usually carries only CE, UL or FCC logos—and is routinely confiscated at domestic checkpoints in Beijing, Shanghai, Chengdu and Xi’an.</p>
+
+  <div class="callout warn">
+    <strong>The connecting-flight trap:</strong> Your non-CCC power bank will clear security leaving London, Los Angeles or Tokyo and arrive in Shanghai with zero trouble—then get confiscated two hours later when you go through security for a <strong>domestic connecting flight</strong> to Beijing, Xi’an or Chengdu.
+  </div>
+
+  <h2 id="read-label">How to read your power bank label before packing</h2>
+  <ul>
+    <li><strong>CCC / 3C logo:</strong> Look for the oval <code>CCC</code> mark clearly printed on the casing. Faded or scratched-off printing can still be rejected.</li>
+    <li><strong>Rated energy ≤ 100 Wh:</strong> Standard carry-on limit is <strong>100 Wh or less</strong> (most 10,000 mAh packs are ~37 Wh and 20,000 mAh packs are ~74 Wh). Packs between 100 Wh and 160 Wh require airline approval; anything over 160 Wh is banned.</li>
+    <li><strong>Carry-on only (never checked luggage):</strong> Power banks must always travel in your cabin bag, typically up to 2 per passenger.</li>
+    <li><strong>No in-flight charging:</strong> Chinese airlines strictly prohibit using a power bank to charge your phone (or charging the power bank) during the flight—keep it switched off in your bag.</li>
+  </ul>
+
+  <h2 id="trains-vs-flights">Domestic flights vs. high-speed trains: side-by-side comparison</h2>
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>Transport Mode</th>
+          <th>CCC Mark Checked?</th>
+          <th>Capacity Limit</th>
+          <th>Can Use Onboard?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Domestic Chinese Flights</strong></td>
+          <td><strong>Yes — strictly enforced</strong></td>
+          <td>≤ 100 Wh (legible specs, max 2)</td>
+          <td>No (prohibited in flight)</td>
+        </tr>
+        <tr>
+          <td><strong>International Flights (Direct)</strong></td>
+          <td>Generally no (CAAC rule targets domestic; rare officer variance)</td>
+          <td>≤ 100 Wh (legible specs)</td>
+          <td>Follow carrier crew rules</td>
+        </tr>
+        <tr>
+          <td><strong>China High-Speed Trains</strong></td>
+          <td>Generally no (most travelers report no CCC check; occasional station variance)</td>
+          <td>≤ 100 Wh (legible specs)</td>
+          <td>Yes for charging phones (avoid recharging the pack itself; seats also have AC outlets!)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="inline-cta">
+    <p class="eyebrow">THE STRESS-FREE WORKAROUND</p>
+    <h4>Skip domestic airport security by riding 350 km/h bullet trains</h4>
+    <p>Between Beijing, Xi’an, Chengdu, Chongqing and Shanghai, high-speed trains have AC power outlets right under your seat and skip aviation CCC confiscations.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Compare China Bullet Trains ↗</a>
+      <a class="button secondary" href="../china-high-speed-train-foreigners/">Read Foreigner Rail Guide</a>
+    </div>
+  </div>
+
+  <h2 id="buy-in-china">Should you buy a CCC pack before flying, or wait until you land?</h2>
+  <p>Unless you already own a clearly marked CCC power bank, <strong>wait and buy one after you land in China</strong>. Many overseas Amazon listings do not guarantee the physical CCC stamp on the specific unit shipped to Europe or North America. Inside China, every compliant power bank sold through official retail since August 2024 carries the 3C logo:</p>
+  <ul>
+    <li><strong>Xiaomi (Mi Home) stores &amp; MINISO:</strong> Found in nearly every major city mall; a sleek 10,000–20,000 mAh 3C-certified pack costs roughly <strong>¥79 to ¥169 ($11–$24)</strong>.</li>
+    <li><strong>Shared street power banks (Meituan / Energy Monster):</strong> Rental stations sit in almost every restaurant, cafe and mall—scan via Alipay (some foreign accounts may see a refundable ¥99 deposit hold) to borrow a battery for a few yuan per hour and return it at any other station.</li>
+  </ul>
+
+  <h2 id="connecting-trap">Keep your phone ready even without a spare battery</h2>
+  <p>Because Alipay QR payments, metro passes and maps all live on your phone, turn on Low Power Mode during heavy sightseeing days, plug in at bullet train seat outlets, and avoid wasting battery fighting broken VPN apps—running a direct roaming <a href="../best-china-esim/">No-VPN China eSIM</a> (<a data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Airalo ↗</a> or <a data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Yesim Unlimited ↗</a>) uses noticeably less battery than keeping an encrypted VPN tunnel open all day.</p>
+</article>`
+  },
+  {
+    slug: 'forbidden-city-mutianyu-terracotta-tickets',
+    category: 'Tickets & Sights',
+    readTime: '9 min read',
+    esim: 'airalo',
+    title: 'Forbidden City, Mutianyu Great Wall & Terracotta Army Tickets (2027)',
+    metaTitle: 'Forbidden City, Mutianyu Great Wall & Terracotta Army Tickets 2027 | ChinaGoKit',
+    description: 'How foreigners book China’s 3 hardest-to-get tickets in 2027 before they sell out: Forbidden City 7-day 20:00 release, Mutianyu cable car & shuttle math, and Terracotta Army 7-day window.',
+    heroHeadline: 'Forbidden City, Mutianyu &amp; <em>Terracotta Army</em> Tickets (2027).',
+    heroSummary: 'The three tickets that actually sell out on a first China trip—exact release clocks, honest walk-up realities, DIY vs. day-tour cost math, and reliable English Plan B options.',
+    ctaPrimary: { label: 'Check Klook China tickets & tours ↗', href: 'https://klook.tp.st/ozrgeXGw', affKey: 'klookTours' },
+    ctaSecondary: { label: 'See 10-Day Beijing–Xi’an–Shanghai Route', href: '../10-day-china-itinerary-240-hour-transit/' },
+    toc: [
+      ['#forbidden-city', 'Forbidden City: 7-day 20:00 drop & the walk-up debate'],
+      ['#plan-b', 'Plan B when official Forbidden City tickets sell out'],
+      ['#mutianyu', 'Mutianyu Great Wall: admission vs. cable car/toboggan & Didi cost'],
+      ['#terracotta', 'Terracotta Army: "unavailable" often means "not released yet"'],
+      ['#booking-calendar', 'Master ticket booking calendar (official vs. Klook)']
+    ],
+    sources: [
+      ['10-Day China 240h Transit Itinerary', '../10-day-china-itinerary-240-hour-transit/'],
+      ['China High-Speed Train Guide', '../china-high-speed-train-foreigners/'],
+      ['Alipay & WeChat Pay 3% Fee Guide', '../alipay-wechat-pay-foreigners/']
+    ],
+    faqs: [
+      ['When do Forbidden City tickets go on sale for foreigners?', 'Official Palace Museum tickets release exactly 7 calendar days in advance at 20:00 Beijing time (UTC+8). The Forbidden City is closed on Mondays (except Chinese statutory holidays). You must enter the exact passport number of the physical passport you will carry on entry day.'],
+      ['Can foreign passport holders still buy Forbidden City tickets at the gate?', 'Traveler reports are genuinely mixed: official policy states all visitors must reserve online in advance and no walk-up tickets are guaranteed, yet some foreign passport holders still report getting tickets at the Duanmen foreign-visitor assistance window after waiting in line. Never build your trip around walk-up luck—try the 20:00 release first, or book a verified ticket-included English tour on Klook as backup.'],
+      ['Are Mutianyu Great Wall cable car and toboggan tickets included in general admission?', 'No! General Great Wall admission and shuttle bus are booked through the scenic area (at least 1 day ahead—no same-day online admission), while the chairlift and toboggan slide down are operated by a separate company and bought separately unless you book an all-in-one Mutianyu day tour.'],
+      ['Why does Trip.com or Klook show Terracotta Army tickets as unavailable for next month?', 'Most of the time they are NOT sold out—official Emperor Qinshihuang’s Mausoleum tickets typically only open 7 days in advance (adult ticket ¥120, including the free shuttle to Lishan Garden). Check back inside the 7-day window or reserve an English guided tour with pre-arranged ticket handling.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="forbidden-city">1. Forbidden City (Beijing): the 7-day / 20:00 clock &amp; walk-up reality</h2>
+  <p>Of every sight in China, Beijing’s <strong>Forbidden City (Palace Museum)</strong> is the #1 ticket that catches foreigners off guard. Tickets drop exactly <strong>7 days in advance at 20:00 Beijing time (UTC+8)</strong>—and on weekends, spring/autumn peaks and holidays, official online slots frequently vanish within minutes.</p>
+  <ul>
+    <li><strong>Closed Mondays:</strong> Except during Chinese statutory public holidays.</li>
+    <li><strong>Passport-linked entry:</strong> Your passport number must match the physical passport you bring to the Meridian Gate (午门); add-ons like the Treasure Gallery and Clock Gallery require separate low-cost add-on tickets.</li>
+    <li><strong>Tiananmen Square reminder:</strong> If you plan to walk through Tiananmen Square on the same morning, it requires its own free advance reservation—check this separately when setting your Beijing calendar.</li>
+  </ul>
+
+  <div class="callout warn">
+    <strong>The “foreigners can buy at the gate” debate — honest truth:</strong> Official rules state online advance booking is required with no walk-up ticket sales. At the same time, real travelers in 2026 still report mixed outcomes—some successfully got tickets at the Duanmen assistance window with a foreign passport after an hour-long queue, while others were turned away. Treat the window as a last-ditch fallback, never Plan A.
+  </div>
+
+  <h2 id="plan-b">Plan B when the Forbidden City official calendar sells out</h2>
+  <p>If your dates already show sold out on the official portal:</p>
+  <ol>
+    <li><strong>Refresh between 20:00 and 21:00 Beijing time:</strong> Unpaid carts release back into inventory during the first hour after each daily drop, and occasional cancellations appear the morning before.</li>
+    <li><strong>Book a ticket-included English small-group tour on Klook:</strong> Many repeat Beijing visitors who struck out on the official portal got inside smoothly by booking an English guided tour that bundles museum entry (often around $20–$35/person—and once inside, you can explore at your own pace after the highlight walk).</li>
+    <li><strong>Shift your Beijing day order:</strong> Swap your Forbidden City day with Mutianyu Great Wall or the Temple of Heaven if an adjacent weekday opens up.</li>
+  </ol>
+
+  <div class="inline-cta">
+    <p class="eyebrow">SKIP WECHAT MINI-PROGRAMS &amp; SOLD-OUT STRESS</p>
+    <h4>Reserve Beijing &amp; Xi’an top sights with instant English support</h4>
+    <p>Compare ticket-included Forbidden City tours, all-in Mutianyu shuttles (with cable car/toboggan), and English-guided Terracotta Army passes—paid in your home currency with zero 3% Alipay QR fee.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Browse China Tickets on Klook ↗</a>
+      <a class="button secondary" href="../10-day-china-itinerary-240-hour-transit/">See 10-Day Route Plan</a>
+    </div>
+  </div>
+
+  <h2 id="mutianyu">2. Mutianyu Great Wall: DIY Didi math vs. all-in day tour</h2>
+  <p><strong>Mutianyu</strong> is the favorite Great Wall section for independent travelers—far less jammed than Badaling, scenic mountain ridges, and famous for its alpine toboggan slide back down. Two surprises trip up DIY visitors:</p>
+  <ul>
+    <li><strong>No same-day online admission:</strong> Book general wall admission using your passport up to 30 days ahead—at the very latest, the <strong>day before</strong> you go.</li>
+    <li><strong>Two separate ticket operators:</strong> General wall entry + scenic shuttle bus is one ticket, while the <strong>chairlift up and toboggan slide down</strong> are run by a separate operator and must be bought separately at the park (or bundled inside a tour).</li>
+  </ul>
+
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>Mutianyu Option</th>
+          <th>Typical Cost (1–2 Travelers)</th>
+          <th>Pros &amp; Catch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>DIY by Early Didi (~06:00)</strong></td>
+          <td>~¥215 each way (~¥430+ roundtrip car) + wall ticket + shuttle + separate cable car/toboggan</td>
+          <td>Maximum flexibility &amp; beats 09:00 crowds; higher cost for solo travelers and you buy two separate tickets</td>
+        </tr>
+        <tr>
+          <td><strong>Klook All-In Bus / Small-Group Tour</strong></td>
+          <td>Often cheaper per person than roundtrip Didi, with entry + shuttle + optional cable car/toboggan</td>
+          <td>Zero ticket juggling, direct downtown pickup/drop-off, easy free cancellation on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p><em>Note on Mutianyu Night Tours:</em> Night openings are seasonal (typically summer months through late August)—always check active operating dates before booking.</p>
+
+  <h2 id="terracotta">3. Terracotta Army (Xi’an): “unavailable” usually means “not open yet”</h2>
+  <p>Travelers planning a trip 3–4 weeks out often panic when third-party apps gray out dates for the <strong>Emperor Qinshihuang’s Mausoleum (Terracotta Warriors)</strong>. In most cases, tickets are not sold out—the official portal (<code>bmy.com.cn</code> and official WeChat mini-programs) typically opens inventory <strong>7 days in advance</strong> (¥120 adult ticket, which includes the free shuttle to Lishan Garden, with a daily visitor cap).</p>
+  <p>Do <strong>not</strong> plan to walk up and buy at the gate. If the Chinese WeChat mini-program gives you trouble—or if you want an English historian guide to decode Pits 1, 2 and 3 (there is very little English signage inside the pits)—pre-booking a guided pass or transfer on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook Xi’an Experiences ↗</a> is one of the highest-value upgrades of a China trip.</p>
+
+  <h2 id="booking-calendar">Your pre-flight ticket booking calendar</h2>
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>Sight</th>
+          <th>Official Release Window</th>
+          <th>Best Backup / Convenience Option</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Forbidden City (Beijing)</strong></td>
+          <td>7 days before at 20:00 Beijing time (closed Mon)</td>
+          <td>Ticket-included English guided tour on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a></td>
+        </tr>
+        <tr>
+          <td><strong>Mutianyu Great Wall</strong></td>
+          <td>Up to 30 days ahead (latest: day before; no same-day online)</td>
+          <td>Shuttle + ticket + cable car/toboggan bundle on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a></td>
+        </tr>
+        <tr>
+          <td><strong>Terracotta Warriors (Xi’an)</strong></td>
+          <td>Typically 7 days ahead (¥120 official)</td>
+          <td>English-guided half-day tour on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a> + bullet train via <a data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Trip.com ↗</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</article>`
+  },
+  {
+    slug: 'chengdu-panda-base-chongqing-independent-travel',
+    category: 'Southwest China',
+    readTime: '8 min read',
+    esim: 'holafly',
+    title: 'Chengdu Panda Base & Chongqing DIY Guide (2027)',
+    metaTitle: 'Chengdu Panda Base & Chongqing DIY Guide 2027: Tickets & Pitfalls | ChinaGoKit',
+    description: 'Plan a 6–7 day Chengdu and Chongqing trip in 2027: booking Panda Base morning tickets as a foreigner, calmer Dujiangyan alternative, beating Chongqing’s 3D map trap, and 70-min bullet trains.',
+    heroHeadline: 'Chengdu Panda Base &amp; <em>Chongqing</em> DIY Guide (2027).',
+    heroSummary: 'Just 70 minutes apart by bullet train: how foreigners book Panda Base morning slots without Chinese WeChat headaches, why Google Maps fails in 3D Chongqing, and a 6–7 day game plan.',
+    ctaPrimary: { label: 'Book Panda Base & Chongqing tours ↗', href: 'https://klook.tp.st/ozrgeXGw', affKey: 'klookTours' },
+    ctaSecondary: { label: 'Check Chengdu–Chongqing trains ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    toc: [
+      ['#perfect-pair', 'Why Chengdu & Chongqing belong together (70-min train)'],
+      ['#panda-tickets', 'Booking Chengdu Panda Base tickets as a foreigner'],
+      ['#morning-rule', 'Go at opening: heat, sleepy pandas & Dujiangyan alternative'],
+      ['#chongqing-maps', 'Chongqing’s 3D navigation trap (ditch Google Maps!)'],
+      ['#hongyadong-wulong', 'Hongyadong, Liziba, Golden Week & Wulong Karst'],
+      ['#6-day-plan', '6–7 day Chengdu + Chongqing skeleton itinerary']
+    ],
+    sources: [
+      ['China High-Speed Train Guide', '../china-high-speed-train-foreigners/'],
+      ['How to Book Hotels in China as a Foreigner', '../book-hotels-in-china-foreigners/'],
+      ['Essential Apps for China Travel (2027)', '../best-apps-for-china-travel/']
+    ],
+    faqs: [
+      ['How do foreigners buy Chengdu Panda Base tickets without Chinese WeChat?', 'While official bookings run through the Chengdu Research Base WeChat account (typically up to 13 days ahead, ¥55 adult ticket, split into morning and afternoon entry slots), foreigners can skip the Chinese WeChat menus by booking morning admission or early-entry shuttle tours in English on Klook or Trip.com using their passport number.'],
+      ['What time should I arrive at Chengdu Panda Base to see active pandas?', 'Arrive right at opening (typically 07:30 in peak season and 08:00 from November). Giant pandas eat bamboo most actively in the cool early morning and sleep indoors under air conditioning during hot midday hours—especially in summer (June–September).'],
+      ['Why does Google Maps fail so badly in Chongqing?', 'Chongqing is built vertically across steep mountain cliffs and river valleys where roads stack on top of roofs and metro trains pass through apartment blocks. Google Maps lacks accurate 3D elevation layers and live transit exits in mainland China—use Amap (Gaode Maps in English) or Apple Maps over a roaming China eSIM instead.'],
+      ['How long is the high-speed train between Chengdu and Chongqing?', 'Direct G-trains between Chengdu East (成都东站) and Chongqing North or Chongqing West take only 65 to 85 minutes, with dozens of departures daily. Book easily with your passport on Trip.com.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="perfect-pair">Why Chengdu and Chongqing make China’s best 6–7 day pairing</h2>
+  <p>Only <strong>70 minutes apart by high-speed train</strong>, Sichuan’s laid-back tea-house capital <strong>Chengdu</strong> and the cyberpunk cliffside megacity <strong>Chongqing</strong> deliver two completely different sides of China—giant pandas, spice-laden hotpot, dramatic karst bridges and neon river skylines—without adding a single domestic flight (which also keeps you clear of <a href="../china-power-bank-ccc-rules/">domestic flight CCC power bank checks</a>!).</p>
+
+  <h2 id="panda-tickets">Booking Chengdu Panda Base tickets as a foreigner</h2>
+  <p>The <strong>Chengdu Research Base of Giant Panda Breeding</strong> (adult admission around ¥55) requires passport-linked tickets split into <strong>Morning</strong> and <strong>Afternoon</strong> entry windows, typically opening up to ~13 days in advance. Foreigners frequently get stuck hunting for the right Chinese WeChat official account—or mistake an unopened future calendar for “sold out.”</p>
+  <ul>
+    <li><strong>Always book the Morning slot:</strong> Bring the exact physical passport you used to reserve.</li>
+    <li><strong>Skip Chinese WeChat friction:</strong> Book English-confirmed morning tickets or early hotel-pickup transfers on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook Chengdu Experiences ↗</a> (or Trip.com), especially around weekends and holidays.</li>
+  </ul>
+
+  <h2 id="morning-rule">The two Panda Base pitfalls: arrive at opening &amp; watch summer heat</h2>
+  <div class="callout warn">
+    <strong>Don’t arrive at 11:00 AM!</strong> By 08:00–08:30 the most famous panda villas already build 30-minute queues, and during warm midday hours (especially hot summer months), giant pandas retreat into air-conditioned indoor rooms to nap. Arrive at gate opening (07:30 summer / 08:00 from November) for playful bamboo-munching pandas.
+  </div>
+  <p><strong>Want fewer crowds and closer views?</strong> Experienced travelers frequently praise <strong>Dujiangyan Panda Valley (都江堰熊猫谷)</strong>—about an hour outside Chengdu, greener, far calmer than the main base, and easy to combine with the ancient Dujiangyan Irrigation System or Mount Qingcheng on a day trip via <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a>.</p>
+
+  <h2 id="chongqing-maps">Chongqing’s #1 trap: why Google Maps gets you lost</h2>
+  <p>In flat cities like Beijing or Shanghai, an outdated map is annoying. In <strong>Chongqing</strong>—where you can enter a building on the 1st floor, ride an elevator up to the 11th floor, and walk out onto another busy street—Google Maps regularly sends travelers to dead ends or the wrong vertical level.</p>
+  <ul>
+    <li><strong>Use Amap (English mode) or Apple Maps:</strong> They show exact metro exit letters, pedestrian overpasses and vertical elevators.</li>
+    <li><strong>Keep fast roaming data live everywhere:</strong> Navigating Chongqing’s tunnels, monorails and cliff alleys requires constant live GPS + translation + Didi inside Alipay. Install a <a href="../best-china-esim/">No-VPN China eSIM</a> (<a data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Airalo ↗</a> or <a data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Yesim Unlimited ↗</a>) before you fly.</li>
+    <li><strong>Bring an offline Chinese spice &amp; allergy card:</strong> Sichuan and Chongqing cooking uses heavy chili oil, Sichuan peppercorn and peanut/sesame sauces—save a big-font “mild spice / no spicy / allergy” PNG with our <a href="../../#cards">Chinese Food Card Generator</a>!</li>
+  </ul>
+
+  <div class="inline-cta">
+    <p class="eyebrow">CHENGDU &amp; CHONGQING ESSENTIALS</p>
+    <h4>Book Panda Base early entry, Chongqing river cruises &amp; Wulong trips</h4>
+    <p>Pair English-confirmed sightseeing passes with 70-minute bullet trains and foreign-friendly hotels in Jiefangbei or Chunxi Road.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Explore Chengdu &amp; Chongqing on Klook ↗</a>
+      <a class="button secondary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Get Unlimited China eSIM ↗</a>
+    </div>
+  </div>
+
+  <h2 id="hongyadong-wulong">Hongyadong, Liziba &amp; Wulong Karst without the worst crowds</h2>
+  <ul>
+    <li><strong>Hongyadong (洪崖洞) at night:</strong> Skip trying to squeeze inside the packed lower-level walkway at 20:00. For the iconic glowing Spirited Away skyline photo, walk across <strong>Qiansimen Bridge</strong> or book a <strong>Two Rivers Night Cruise</strong> on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a>.</li>
+    <li><strong>Liziba Monorail Station (李子坝):</strong> Ride CRT Line 2 right through the residential skyscraper (sit at the very front or back window!), then hop off to snap the street-level viewing platform in the morning before tour groups pack it.</li>
+    <li><strong>Avoid Oct 1–7 (Golden Week):</strong> Chongqing is China’s #1 domestic holiday hotspot—during National Day week crowds become extreme.</li>
+    <li><strong>Wulong Karst (Three Natural Bridges):</strong> Roughly 2.5–3 hours from downtown Chongqing; either give Wulong a dedicated full day with private/small-group transport on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a> or stay 1 night nearby instead of rushing it.</li>
+  </ul>
+
+  <h2 id="6-day-plan">Simple 6–7 day Chengdu + Chongqing skeleton itinerary</h2>
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>Days</th>
+          <th>Base City &amp; Highlights</th>
+          <th>Where to Book</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Days 1–3</strong></td>
+          <td><strong>Chengdu</strong> (stay near Chunxi Road / Taikoo Li): 07:30 Panda Base, People’s Park tea house, Jinli/Kuanzhai Alleys, Sichuan Opera face-changing or Dujiangyan Panda Valley</td>
+          <td><a data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Trip.com Hotels ↗</a> · <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook Chengdu ↗</a></td>
+        </tr>
+        <tr>
+          <td><strong>Day 4</strong></td>
+          <td><strong>70-min Bullet Train Chengdu East → Chongqing</strong>; check in near Jiefangbei / Yuzhong, Liziba Monorail, Two Rivers Night Cruise &amp; Hongyadong views</td>
+          <td><a data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Trip.com Trains ↗</a></td>
+        </tr>
+        <tr>
+          <td><strong>Days 5–6/7</strong></td>
+          <td><strong>Chongqing + Wulong Karst:</strong> Kuixinglou 22nd-floor plaza, Shibati old steps, Raffles City / Nanbin Road views, plus a dedicated Wulong Natural Bridges excursion</td>
+          <td><a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook Chongqing &amp; Wulong ↗</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 </article>`
   }
 ];

@@ -304,8 +304,17 @@ writePage('guides/index.html', page({
   url: '/guides/', base: '../', body: guidesHubBody, faqs: guidesHubFaq, esim: 'airalo'
 }));
 seoArticles.forEach(guideArticlePage);
+const featuredSlugs = [
+  'best-china-esim',
+  'us-240-hour-transit-china',
+  'alipay-wechat-pay-foreigners',
+  'forbidden-city-mutianyu-terracotta-tickets',
+  'book-hotels-in-china-foreigners',
+  'chengdu-panda-base-chongqing-independent-travel'
+];
+const featuredArticles = featuredSlugs.map(slug => seoArticles.find(a => a.slug === slug)).filter(Boolean);
 let index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-index = replaceBlock(index, 'home-articles', seoArticles.map(article => articleCard(article, 'guides/')).join('\n'));
+index = replaceBlock(index, 'home-articles', featuredArticles.map(article => articleCard(article, 'guides/')).join('\n'));
 index = replaceBlock(index, 'home-guides', popular.map(code => countryLink(byCode.get(code), 'visa-free/')).join('\n'));
 index = replaceBlock(index, 'home-faq', faqDetails(homeFaq));
 index = replaceBlock(index, 'home-faq-json', faqJson(homeFaq));
