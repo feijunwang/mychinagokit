@@ -14,11 +14,11 @@ const affiliates = {
     url: 'https://airalo.tp.st/vNSWjCXP',
     sponsored: true
   },
-  // 2. Holafly 中国不限流量免翻墙 eSIM（待接入独立联盟或切换 Yesim/Saily）
+  // 2. Yesim 中国免翻墙不限流量 eSIM（✅ Travelpayouts 已开通 18% 高佣金正式返佣链接！）
   esimHolafly: {
-    name: 'Holafly Unlimited',
-    url: 'https://esim.holafly.com/esim-china/',
-    sponsored: false
+    name: 'Yesim China Unlimited eSIM',
+    url: 'https://yesim.tp.st/8498ahMB',
+    sponsored: true
   },
   // 3. Trip.com 中国高铁订票 + 中国酒店预订（Travelpayouts 项目初审中，通过后替换深链）
   tripTrains: {

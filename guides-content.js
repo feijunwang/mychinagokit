@@ -65,10 +65,10 @@ const seoArticles = [
           <td>Data-only (no +86 voice number); track GB usage if uploading heavy video</td>
         </tr>
         <tr>
-          <td><strong>Holafly Unlimited eSIM</strong></td>
+          <td><strong>Yesim Unlimited eSIM</strong></td>
           <td>Yes (roaming data)</td>
           <td>Heavy social/video users, remote workers, stress-free unlimited days</td>
-          <td>Higher daily cost; fair-usage speed throttling can apply on extreme usage</td>
+          <td>Higher daily cost than small GB packs; fair-usage speed policy can apply on extreme usage</td>
         </tr>
         <tr>
           <td><strong>Airport Local SIM</strong></td>
@@ -91,16 +91,16 @@ const seoArticles = [
   <p>For most travelers spending 7 to 14 days visiting Beijing, Xi’an, Chengdu and Shanghai, <strong>Airalo’s China eSIM (Chinacom)</strong> hits the sweet spot between price and reliability. Navigation, Alipay QR payments, WeChat messaging and translation apps consume surprisingly little data—typically under 1 GB a day if you avoid auto-playing HD video.</p>
   <p>Airalo also makes it effortless to top up inside the app if you run low mid-trip, and hotspot tethering is generally supported so you can share data with a tablet or travel partner.</p>
 
-  <h3>2. Choose Holafly if you never want to watch a data meter</h3>
-  <p>If you plan to upload Reels/TikToks daily, attend video calls, or simply do not want to think about gigabyte caps on a 10-day 240-hour transit sprint, <strong>Holafly’s Unlimited China eSIM</strong> lets you pick your exact number of trip days. You pay a predictable flat rate and stay connected across major cities and high-speed rail corridors.</p>
+  <h3>2. Choose Yesim Unlimited if you never want to watch a data meter</h3>
+  <p>If you plan to upload Reels/TikToks daily, attend video calls, or simply do not want to think about gigabyte caps on a 10-day 240-hour transit sprint, <strong>Yesim’s Unlimited China eSIM</strong> (similar to Holafly’s unlimited model) lets you pick your exact number of trip days and stay connected across major cities and high-speed rail corridors without a separate VPN.</p>
 
   <div class="inline-cta">
     <p class="eyebrow">RECOMMENDED PRE-FLIGHT SETUP</p>
     <h4>Compare current 2027 China eSIM plans before departure</h4>
     <p>Check device compatibility and install over home Wi-Fi so Alipay, maps and ride-hailing work the moment you clear immigration.</p>
     <div class="button-row">
-      <a class="button primary" data-aff-link="esimAiralo" href="https://www.airalo.com/china-esim">Check Airalo China eSIM ↗</a>
-      <a class="button secondary" data-aff-link="esimHolafly" href="https://esim.holafly.com/esim-china/">Check Holafly Unlimited ↗</a>
+      <a class="button primary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Check Airalo China eSIM ↗</a>
+      <a class="button secondary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Check Yesim Unlimited eSIM ↗</a>
     </div>
   </div>
 
