@@ -1976,6 +1976,345 @@ const seoArticles = [
     </table>
   </div>
 </article>`
+  },
+  {
+    slug: 'harbin-ice-snow-world-winter-guide',
+    category: 'Winter & Ice Festival',
+    readTime: '8 min read',
+    esim: 'airalo',
+    heroImage: 'images/china-night-safety.webp',
+    heroAlt: 'Warmly glowing lanterns along a traditional Chinese evening street welcoming winter travelers',
+    heroCaption: 'Northern China Winter Nights · Plan Harbin Ice and Snow World Tickets & Cold Gear Smartly',
+    title: 'Harbin Ice and Snow World 2026–2027: Tickets, Cold & Beijing Add-On Guide',
+    metaTitle: 'Harbin Ice and Snow World 2026–2027 Tickets, Cold & Itinerary | ChinaGoKit',
+    description: 'Plan Harbin Ice and Snow World for winter 2026–2027: Klook vs Trip.com ticket differences, Admission vs Dream Ice Pavilion, sub-zero packing, and whether to pair with Beijing.',
+    heroHeadline: 'Harbin Ice &amp; Snow World <em>2026–2027 Guide.</em>',
+    heroSummary: 'How to avoid buying the wrong indoor pavilion ticket instead of main night admission, survive −20°C cold without losing phone battery, and decide if Harbin fits your winter China route.',
+    ctaPrimary: { label: 'Check Harbin tickets on Klook ↗', href: 'https://klook.tp.st/ozrgeXGw', affKey: 'klookTours' },
+    ctaSecondary: { label: 'Build a winter itinerary', href: '../../china-itinerary-planner/' },
+    toc: [
+      ['#ticket-trap', 'Admission vs. Dream Ice Pavilion: avoid the #1 ticket mistake'],
+      ['#klook-vs-trip', 'Klook vs. Trip.com timing & opening window'],
+      ['#subzero-survival', 'Surviving −20°C: footwear, phone batteries & offline cards'],
+      ['#beijing-harbin', 'Should you add Harbin to Beijing or Shanghai?']
+    ],
+    sources: [
+      ['ChinaGoKit Offline Taxi Card Generator', '../../#cards'],
+      ['China 240-Hour Transit Compliance Checker', '../../240-hour-transit-checker/'],
+      ['China Safety Guide (Winter Footing & Scams)', '../is-china-safe-for-tourists-2027/']
+    ],
+    faqs: [
+      ['What is the difference between Harbin Ice and Snow World Admission and Dream Ice and Snow Pavilion?', 'Standard Admission is the main outdoor night park with towering illuminated ice castles, slides and evening light shows. Dream Ice and Snow Pavilion (梦幻冰雪馆) is typically a separate indoor attraction—buying only the indoor pavilion ticket will NOT get you into the main outdoor evening park.'],
+      ['Why does Klook sometimes list Harbin tickets before Trip.com?', 'Authorized international ticket inventory frequently goes live on Klook earlier during pre-opening weeks (around mid-December), while Trip.com often syncs once the park confirms its exact seasonal opening calendar. Always verify that your ticket states main park admission and passport entry rules.'],
+      ['Can I visit Shanghai, Beijing and Harbin in one week?', 'For most travelers—especially with older parents or kids—combining all three in 7 days is exhausting. Pick either Beijing + Harbin (giving Harbin at least 2–3 full nights) or Shanghai + Beijing without rushing to Heilongjiang for a single night.'],
+      ['What shoes should travelers from warm climates bring to Harbin and winter Beijing?', 'Both waterproof insulation AND serious slip-resistant grip matter more than pure snow depth. Hard-packed ice on Harbin sidewalks and Great Wall steps can be treacherous in smooth sneakers.'],
+      ['Can I visit Harbin under China’s 240-hour visa-free transit?', 'Harbin Taiping Airport (HRB) is a designated 240-hour transit port and Harbin’s administrative area is included in the 24 permitted areas—provided your passport and A → Mainland China → B flights pass all transit rules. Check our 240-Hour Transit Checker before booking.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="ticket-trap">1. Main Admission vs. Dream Ice Pavilion: The #1 Booking Mistake</h2>
+  <p>Every December, travelers searching English ticket apps get tripped up by two similarly named Harbin listings. Before you pay, read the exact product title carefully:</p>
+  <ul>
+    <li><strong>Harbin Ice and Snow World Admission (冰雪大世界大门票):</strong> This is the iconic outdoor winter wonderland—massive illuminated ice palaces, snow sculptures and evening shows. Plan to enter around 14:30–15:30 so you see the crystal carvings in late afternoon light and stay as thousands of LEDs switch on at dusk (around 16:00 in mid-winter).</li>
+    <li><strong>Dream Ice and Snow Pavilion (梦幻冰雪馆):</strong> A separate, climate-controlled <em>indoor</em> ice hall designed for year-round viewing or warming up. Treat it as an optional backup on brutally windy days—never as a substitute for the main outdoor evening ticket.</li>
+  </ul>
+  <div class="callout warn">
+    <strong>Verify seasonal opening dates:</strong> Outdoor opening typically lands around mid-December (often around December 17, depending on Songhua River ice harvesting temperatures). Always confirm the current season’s official opening calendar before locking non-refundable flights.
+  </div>
+
+  <h2 id="klook-vs-trip">2. Klook vs. Trip.com: Booking Tickets &amp; Warm Hotels</h2>
+  <p>Because Chinese mini-program ticketing frequently requires a +86 phone number or mainland ID workflows, foreign visitors usually rely on <strong>Klook</strong> or <strong>Trip.com</strong>:</p>
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr><th>Platform</th><th>Best Use for Harbin</th><th>Watch Out For</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Klook</strong></td><td>Often releases main Admission slots and city day-passes early; easy foreign card checkout</td><td>Double-check Admission vs. Indoor Pavilion title and cancellation deadline</td></tr>
+        <tr><td><strong>Trip.com</strong></td><td>Best for booking well-heated, elevator-equipped Harbin hotels near Central Street (中央大街) and Beijing–Harbin bullet trains or flights</td><td>Park admission inventory may appear slightly later than pre-sale listings; compare once live</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="inline-cta">
+    <p class="eyebrow">HARBIN WINTER ESSENTIALS</p>
+    <h4>Lock your main admission, warm hotel &amp; cold-weather data ahead</h4>
+    <p>In −20°C weather you do not want to hunt for public Wi-Fi to hail a Didi or verify ticket QR codes.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Check Harbin Tickets on Klook ↗</a>
+      <a class="button secondary" data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Browse Harbin Hotels ↗</a>
+      <a class="button secondary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Get China eSIM ↗</a>
+    </div>
+  </div>
+
+  <h2 id="subzero-survival">3. Surviving −20°C Without Wrecking Your Trip</h2>
+  <ul>
+    <li><strong>Phones die in 15 minutes in deep frost:</strong> Keep your smartphone in an inner jacket pocket next to a chemical hand warmer (暖宝宝) and carry a CCC-certified power bank (<a href="../china-power-bank-ccc-rules/">check China’s CCC battery rule</a>).</li>
+    <li><strong>Carry an offline Chinese taxi card:</strong> When your phone freezes or touchscreen gloves fail outside the park gates, having a saved screenshot or printed card with your hotel’s Chinese address from our <a href="../../#cards">Chinese Taxi Card Generator</a> saves you from waiting in sub-zero wind.</li>
+    <li><strong>Dress for ice, not just snow:</strong> Thermal base layers (merino wool), windproof down parka, fleece-lined pants, touchscreen liner gloves inside mittens, and waterproof boots with deep winter tread.</li>
+  </ul>
+
+  <h2 id="beijing-harbin">4. Should You Add Harbin to Beijing or Shanghai?</h2>
+  <p>Do <strong>not</strong> bolt Harbin onto an already packed Shanghai–Beijing week as a 1-night side quest. Flight delays in snow, airport transfers and heavy winter layering eat half a day each way. Give Harbin <strong>at least 2 to 3 full nights</strong> (combining Ice and Snow World, Saint Sophia Cathedral, Central Street and Sun Island Snow Expo), paired cleanly with Beijing via high-speed rail or a 2-hour flight.</p>
+</article>`
+  },
+  {
+    slug: 'china-food-allergies-vegan-halal-guide',
+    category: 'Food & Dietary Safety',
+    readTime: '8 min read',
+    esim: 'holafly',
+    heroImage: 'images/china-food-feast.webp',
+    heroAlt: 'Steaming bamboo baskets of Chinese dumplings and dishes arranged on a warm dining table',
+    heroCaption: 'Dining Confidently in China · Clear Chinese Dietary & Allergy Cards Prevent Kitchen Mistakes',
+    title: 'Vegan, Halal, Peanut & Gluten-Free in China (2027): Survival Guide',
+    metaTitle: 'Vegan, Halal, Peanut & Gluten-Free in China (2027) | ChinaGoKit',
+    description: 'Why saying "I do not eat meat" fails in China—and how vegan, halal, peanut-allergy and celiac travelers eat safely across Beijing, Shanghai, Xi’an and Chengdu.',
+    heroHeadline: 'Vegan, Halal &amp; Allergies <em>in China (2027).</em>',
+    heroSummary: 'Hidden lard, bone stock, oyster sauce, peanut oil and soy-sauce wheat catch first-timers off guard. Here is how to eat safely and stress-free using clear offline Chinese cards.',
+    ctaPrimary: { label: 'Make a Free Chinese Allergy Card ↓', href: '../../#cards' },
+    ctaSecondary: { label: 'Read Must-Try Food Guide', href: '../chinese-food-night-markets-guide/' },
+    toc: [
+      ['#why-simple-fails', 'Why "I don’t eat meat" gets misunderstood'],
+      ['#by-diet', 'Survival playbook: Vegan, Halal, Peanut & Gluten'],
+      ['#offline-card', 'Phone PNG + pocket paper card: why you need both'],
+      ['#safe-backup', 'Smart hotel & chain backups when tired']
+    ],
+    sources: [
+      ['ChinaGoKit Free Offline Food & Allergy Card Tool', '../../#cards'],
+      ['Chinese Food & Night Markets Guide (2027)', '../chinese-food-night-markets-guide/'],
+      ['Best Apps for China Travel (Amap & Translation)', '../best-apps-for-china-travel/']
+    ],
+    faqs: [
+      ['Is strict vegan travel realistic in Beijing, Xi’an and Chengdu?', 'Yes—especially at Buddhist temple vegetarian restaurants (素菜馆 / 全素), dedicated modern vegan spots in Beijing, Shanghai and Chengdu, and stir-fry kitchens where you hand over a detailed Chinese card excluding stock, lard, egg, dairy and oyster sauce.'],
+      ['Can someone with a severe peanut allergy safely eat Chinese hotpot?', 'Traditional shared hotpot carries high cross-contact risk because sesame-peanut dipping sauces (麻酱/花生酱) and blended oils are everywhere. Single-pan stir-fries with an explicit “no peanuts, no peanut oil, clean wok” card—or verified international hotels—are much safer.'],
+      ['Where is Halal (清真) food easiest to find in China?', 'Halal restaurants marked with green “清真” (Qīngzhēn) signs are abundant in Xi’an’s Muslim Quarter, Beijing (Niujie and citywide Lanzhou noodle shops), Shanghai and northwestern cities. In Hangzhou, Guilin or smaller southern towns, search “清真” on Amap or Dianping before you get hungry.'],
+      ['What hidden sources of gluten catch celiac travelers in China?', 'Regular Chinese soy sauce (酱油), dark vinegar, starch-thickened glazes (勾芡), dumpling wrappers and even some broth bases contain wheat. Simply avoiding noodles is not enough—show a full gluten-allergy Chinese card and confirm plain steamed rice and un-sauced stir-fries.'],
+      ['Should I rely on a translation app or a saved Chinese card?', 'Always bring BOTH a saved offline PNG card in your phone photo gallery AND a printed backup slip in your pocket. Busy kitchens will not read tiny scrolling text on a translation app, and restaurant basements often drop signal.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="why-simple-fails">1. Why Saying “I Don’t Eat Meat” Rarely Works in China</h2>
+  <p>In everyday Chinese home and restaurant cooking, a “vegetable dish” (素菜) simply means no visible chunks of meat. Without explicit instructions, a chef may still stir-fry green beans in <strong>pork lard (猪油)</strong>, finish bok choy with <strong>oyster sauce (蚝油)</strong>, simmer tofu in <strong>chicken or pork bone stock (高汤)</strong>, or drizzle <strong>peanut oil (花生油)</strong> for aroma.</p>
+  <p>The solution is never guessing or pointing at pictures—it is handing your server a crystal-clear, large-font Chinese card that spells out every hidden ingredient and politely asks the kitchen to tell you honestly if a dish cannot be made safely.</p>
+
+  <div class="inline-cta">
+    <p class="eyebrow">100% FREE OFFLINE TOOL</p>
+    <h4>Generate Your Custom Chinese Allergy &amp; Dietary PNG Card in 10 Seconds</h4>
+    <p>Tick Peanut/Nut Allergy, Seafood Allergy, Vegan, Halal, No Pork, Gluten-Free or Lactose-Free and save a high-resolution offline image straight to your phone.</p>
+    <div class="button-row">
+      <a class="button primary" href="../../#cards">Create Offline Allergy Card Now ↗</a>
+    </div>
+  </div>
+
+  <h2 id="by-diet">2. Diet-by-Diet Survival Playbook</h2>
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr><th>Dietary Need</th><th>Hidden Pitfalls in China</th><th>Safest Go-To Strategy</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Vegan (纯素 / 全素)</strong></td>
+          <td>Chicken bouillon (鸡精), oyster sauce, lard, dried shrimp in soups, egg in noodles</td>
+          <td>Seek Buddhist temple kitchens (素斋/素菜馆), dedicated vegan cafes in tier-1 cities, or custom stir-fries using our full vegan Chinese card.</td>
+        </tr>
+        <tr>
+          <td><strong>Halal / No Pork (清真)</strong></td>
+          <td>Pork lard in pastry/greens, shared woks at non-Halal eateries</td>
+          <td>Look for official green <strong>清真</strong> signs: Lanzhou hand-pulled beef noodles (兰州拉面), Xinjiang Uyghur kitchens, Beijing’s Niujie, and Xi’an’s Muslim Quarter.</td>
+        </tr>
+        <tr>
+          <td><strong>Severe Peanut / Nut Allergy</strong></td>
+          <td>Peanut oil in Cantonese/southern kitchens, cold appetizers, Kung Pao sauces, hotpot dipping bars</td>
+          <td>Avoid letting staff “pick dishes for you.” Confirm oil type explicitly via written card; ask for steamed dishes or clean-wok stir-fries in canola/soybean oil.</td>
+        </tr>
+        <tr>
+          <td><strong>Celiac / Gluten-Free</strong></td>
+          <td>Wheat-brewed soy sauce, black vinegar, cornstarch/flour thickeners, dumplings, seitan mock meats</td>
+          <td>Pack travel-size gluten-free tamari packets if severe; rely on plain steamed rice, boiled/steamed seafood or eggs, fruit, and kitchens that confirm zero soy sauce.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="offline-card">3. Why You Should Carry Both a Phone PNG &amp; a Pocket Paper Card</h2>
+  <p>Download your card from <a href="../../#cards">ChinaGoKit’s Chinese Cards tool</a> before departure and favorite it in your phone’s Photos album. For severe allergies (peanuts, shellfish, celiac), also print one copy to slip inside your passport pouch—if your phone battery dies or a busy cook walks the card back to the kitchen, paper never locks its screen.</p>
+
+  <h2 id="safe-backup">4. Smart Hotel &amp; Connectivity Backups</h2>
+  <p>When arriving jet-lagged or traveling with strict allergies, booking an international-standard hotel (or modern Chinese chain like Atour/JI with transparent breakfast buffets) gives you a reliable safe morning meal every day. And keep an offshore <a data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">China travel eSIM</a> active so camera menu translation and Amap searches for “清真” or “素食” work smoothly anywhere.</p>
+  <div class="button-row" style="margin-top: .85rem;">
+    <a class="button secondary" data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Compare Foreigner-Friendly Hotels ↗</a>
+    <a class="button secondary" data-aff-link="esimHolafly" href="https://yesim.app/">Check Unlimited eSIM ↗</a>
+  </div>
+</article>`
+  },
+  {
+    slug: 'china-travel-with-kids-and-older-parents',
+    category: 'Family & Paced Travel',
+    readTime: '8 min read',
+    esim: 'airalo',
+    heroImage: 'images/chengdu-panda.webp',
+    heroAlt: 'Giant panda eating emerald bamboo shoots in a misty Chengdu forest at morning light',
+    heroCaption: 'Chengdu Giant Pandas · A Top Highlight for Multi-Generational China Family Trips',
+    title: 'China With Kids and Older Parents (2027): A Slower Itinerary That Works',
+    metaTitle: 'China With Kids & Older Parents (2027) Paced Travel Guide | ChinaGoKit',
+    description: 'How to pace a China trip with toddlers, school-age kids or senior parents: how many cities to cut, elevator hotel checks, bullet-train tips, and holiday crowds to dodge.',
+    heroHeadline: 'China With Kids &amp; Older Parents <em>(2027).</em>',
+    heroSummary: 'A 6-city China route looks tempting on a map—and falls apart by Day 5 with a toddler or tired grandparents. Here is the slower, realistic blueprint that actually works.',
+    ctaPrimary: { label: 'Build a Relaxed Family Route ↓', href: '../../china-itinerary-planner/' },
+    ctaSecondary: { label: 'Check Foreigner Hotel Guide', href: '../book-hotels-in-china-foreigners/' },
+    toc: [
+      ['#city-math', 'The golden pacing rule: cut 6 cities down to 3'],
+      ['#transport-hotels', 'Bullet trains, Didi rides & elevator hotel checks'],
+      ['#seasons-crowds', 'Winter cold & Chinese public holidays to avoid'],
+      ['#private-guide', 'Do you need a full-time private tour guide?']
+    ],
+    sources: [
+      ['ChinaGoKit Relaxed Itinerary & Budget Planner', '../../china-itinerary-planner/'],
+      ['Booking Hotels in China as a Foreigner', '../book-hotels-in-china-foreigners/'],
+      ['China High-Speed Train Guide for Foreigners', '../china-high-speed-train-foreigners/']
+    ],
+    faqs: [
+      ['How many cities should we visit in 14 days with a toddler or senior parents?', 'Stick to 3 main bases (plus at most 1 easy day-trip or final gateway stop). For example: Chengdu (4 nights) + Chongqing (3 nights) + Shanghai (5 nights), rather than cramming Shenzhen, Guangzhou and Hong Kong all into the same two weeks.'],
+      ['Is Beijing in January worth it with elderly parents?', 'Yes—winter skies are often crisp and clear and crowds are lighter—provided you book a well-heated hotel with elevators, hire a private car for the Great Wall instead of bus transfers, and do NOT tack on Harbin unless you drop another city.'],
+      ['How do families hail cars in China when kids do not have local phone numbers?', 'Only one adult needs Alipay (with Didi mini-program inside) linked to a foreign card. Always keep a saved offline Chinese address card for your hotel so anyone in the family can show a driver if phones run low.'],
+      ['Should we hire a private guide for the whole China trip?', 'Most families do not need a $300+/day full-trip guide. Travel independently between cities by bullet train and book targeted half-day local guides or private cars only for heavy-walking sights like Mutianyu Great Wall, the Forbidden City or Zhangjiajie.'],
+      ['Where should Hong Kong fit in a family China itinerary?', 'Put Hong Kong at the very end (or start) as your international gateway—and avoid also staying separately in both Shenzhen and Guangzhou right before it so you do not pack and unpack three times in four days.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="city-math">1. The Golden Pacing Rule: Cut 6 Cities Down to 3</h2>
+  <p>Every week, families post 14-day draft itineraries packing Beijing, Xi’an, Chengdu, Chongqing, Guilin, Shanghai and Hong Kong into a single trip. With a 2-year-old stroller or parents in their 70s, <strong>every city transfer eats at least half a day</strong> once you factor in packing, security queues at mega train stations, hotel check-in and nap/rest windows.</p>
+  <ul>
+    <li><strong>7–10 days:</strong> Pick <strong>2 cities</strong> (e.g., Beijing + Shanghai, or Chengdu + Chongqing) with one relaxed day-trip like Suzhou or Leshan.</li>
+    <li><strong>12–15 days:</strong> Pick <strong>3 full bases</strong> (3–5 nights each). You will see more by resting properly than by rushing through train halls every 48 hours.</li>
+    <li><strong>Smart anchor rule:</strong> Schedule only <strong>one big morning landmark</strong> per day (like Chengdu Panda Base or the Forbidden City), leave afternoons open for parks, teahouses or hotel downtime, and enjoy easy evening walks.</li>
+  </ul>
+
+  <h2 id="transport-hotels">2. Bullet Trains, Didi Rides &amp; Hotel Comfort Checks</h2>
+  <ul>
+    <li><strong>Choose First Class (一等座) on longer bullet trains:</strong> The 2+2 wider seats, extra legroom and quieter carriages cost modestly more than Second Class and feel transformative for grandparents or toddlers. Book early using passports (<a href="../china-high-speed-train-foreigners/">see our bullet-train guide</a>).</li>
+    <li><strong>Verify elevators &amp; heating before booking:</strong> Charming old hutong guesthouses or historic canal inns often lack elevators and have steep stairs. Filter for modern international chains or elevator-equipped Chinese hotels on Trip.com (<a href="../book-hotels-in-china-foreigners/">hotel guide</a>).</li>
+    <li><strong>Use 6-seater Didi Premier/Luxe for airport runs:</strong> Inside Alipay’s English Didi mini-program, you can request larger MPVs (六座商务车) so strollers, suitcases and four adults fit effortlessly at a fraction of Western taxi prices.</li>
+  </ul>
+
+  <div class="inline-cta">
+    <p class="eyebrow">STRESS-FREE FAMILY PLANNING</p>
+    <h4>Lock family-sized hotels, First-Class rail &amp; timed tickets ahead</h4>
+    <p>Avoid landing without confirmed rooms or timed Panda Base / Forbidden City entry slots.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Browse Family Hotels on Trip.com ↗</a>
+      <a class="button secondary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Compare Bullet Trains ↗</a>
+      <a class="button secondary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Book Kid-Friendly Tickets ↗</a>
+    </div>
+  </div>
+
+  <h2 id="seasons-crowds">3. Seasons &amp; Crowds That Catch Families Off Guard</h2>
+  <div class="callout warn">
+    <strong>Dodge China’s big three domestic holidays:</strong> <strong>Chinese New Year (Jan/Feb)</strong>, <strong>Labor Day Golden Week (May 1–5)</strong>, and <strong>National Day Golden Week (Oct 1–7)</strong> turn major monuments and bullet trains into shoulder-to-shoulder crowds. If your school vacation overlaps May 1, spend the peak days in calmer city parks, museums or teahouses and visit top sights before or after the holiday window.
+  </div>
+
+  <h2 id="private-guide">4. Do You Really Need a Full-Trip Private Guide?</h2>
+  <p>Usually no. China’s high-speed rail, subways and Didi are extraordinarily safe and easy to navigate with an offshore <a data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">China eSIM</a>. Save your budget by hiring a <strong>private car + driver for Great Wall day trips</strong> or a half-day local guide inside the Forbidden City or Terracotta Warriors instead of paying thousands for an escort on every train ride.</p>
+</article>`
+  },
+  {
+    slug: 'china-airport-transfer-luggage-vat-refund',
+    category: 'Airports & Logistics',
+    readTime: '8 min read',
+    esim: 'airalo',
+    heroImage: 'images/china-airport-transit.webp',
+    heroAlt: 'Sculptural warm-gold modern Chinese international airport terminal bathed in morning light',
+    heroCaption: 'Chinese International Airport Hubs · Smooth Arrival Transfers, Left Luggage & Departure Tax Refunds',
+    title: 'China Airport Survival Guide (2027): Transfers, Luggage & VAT Refunds',
+    metaTitle: 'China Airport Guide (2027): Transfers, Left Luggage & VAT Refunds | ChinaGoKit',
+    description: 'How to get downtown from Shanghai Pudong, Beijing PEK/PKX and Guangzhou CAN, store luggage during long layovers, and claim airport VAT tax refunds without missing your flight.',
+    heroHeadline: 'China Airport Survival <em>Guide (2027).</em>',
+    heroSummary: 'From midnight arrivals at Shanghai Pudong and telling Beijing Capital (PEK) apart from Daxing (PKX), to airport luggage lockers, airline transit hotels and VAT refund counters.',
+    ctaPrimary: { label: 'Check 240h Transit Rules ↗', href: '../../240-hour-transit-checker/' },
+    ctaSecondary: { label: 'Get Airport-Ready eSIM', href: 'https://airalo.tp.st/vNSWjCXP', affKey: 'esimAiralo' },
+    toc: [
+      ['#major-hubs', 'Getting downtown: PVG, PEK, PKX & Guangzhou'],
+      ['#left-luggage', 'Left-luggage storage & long layover hotels'],
+      ['#vat-refund', 'Departure VAT tax refund (离境退税) step-by-step'],
+      ['#skypier-note', 'Guangzhou / Shenzhen ferry to Hong Kong SkyPier']
+    ],
+    sources: [
+      ['China 240-Hour Transit Compliance Checker', '../../240-hour-transit-checker/'],
+      ['China Public Transportation Guide (2027)', '../china-public-transportation-guide/'],
+      ['China Power Bank CCC Airline Rules', '../china-power-bank-ccc-rules/']
+    ],
+    faqs: [
+      ['Should I take the Shanghai Maglev or a Didi after a late-night arrival at Pudong (PVG)?', 'The Maglev and Metro Line 2 stop running in the late evening (exact last-train times are posted daily in the terminal). If you land after rail hours or have heavy suitcases, skip chasing the last train—walk straight to the official metered taxi queue or book a Didi via Alipay with your offline Chinese hotel address ready.'],
+      ['Can I store suitcases at a Chinese airport and explore the city during a long layover?', 'Yes—major international hubs (PEK, PKX, PVG, CAN, TFU) operate licensed left-luggage counters. Confirm opening hours if you return late at night, verify whether the counter is landside (requiring immigration clearance first), and remember power banks cannot be left inside restricted luggage without checking terminal rules.'],
+      ['Do I process China VAT tax refunds before or after airport security?', 'Always start BEFORE checking your luggage! Customs officers must inspect your unused tax-free goods, original VAT refund form (退税申请单) and passport at the designated departure customs counter before you check those items in, then you collect your refund after security at the tax-refund agency counter. Arrive at least 3.5 hours early.'],
+      ['Do Chinese airlines give free transit hotels on 12–24 hour layovers?', 'Several major carriers (such as China Southern, Air China and China Eastern) offer complimentary transit hotels on qualifying fare classes and connecting routes, but eligibility depends strictly on your ticket code and immigration clearance. Confirm directly with the airline before departure rather than assuming it is automatic.'],
+      ['How does the Guangzhou or Shenzhen ferry to Hong Kong Airport (HKIA) SkyPier work?', 'SkyPier ferries let passengers on participating airlines check in at mainland ferry ports and arrive directly airside at Hong Kong Airport without clearing Hong Kong immigration. Verify your exact airline participates and confirm baggage check-in cutoffs well in advance.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="major-hubs">1. Getting Downtown from China’s Major International Hubs</h2>
+  <p>The first 30 minutes after clearing immigration are easiest when you have an offshore <a data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">China eSIM</a> switched on before walking out of baggage claim so Alipay, Didi and Amap work immediately.</p>
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr><th>Airport Hub</th><th>Fastest Rail Option</th><th>Taxi / Didi / Night Arrival Tip</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Shanghai Pudong (PVG)</strong></td>
+          <td>Maglev (8 min to Longyang Rd, then Metro Line 2) or direct Metro Line 2 into central Shanghai</td>
+          <td>After late-evening last trains, follow official taxi queue signs or designated Didi ride-hailing garage pickup points (ignore touts inside arrivals).</td>
+        </tr>
+        <tr>
+          <td><strong>Beijing Capital (PEK)</strong></td>
+          <td>Capital Airport Express train to Dongzhimen / Beixinqiao (~25–30 min)</td>
+          <td>Closest major hub to central Beijing; metered taxis &amp; Didi take 40–70 min depending on Ring Road traffic.</td>
+        </tr>
+        <tr>
+          <td><strong>Beijing Daxing (PKX)</strong></td>
+          <td>Daxing Airport Express (~20 min to Caoqiao, connecting to Lines 10 &amp; 19)</td>
+          <td>Located ~46 km south of downtown—Do NOT confuse PEK and PKX when booking hotels or transfers!</td>
+        </tr>
+        <tr>
+          <td><strong>Guangzhou Baiyun (CAN)</strong></td>
+          <td>Metro Line 3 directly into Tianhe / Zhujiang New Town (~45 min)</td>
+          <td>Well-signed official Didi pickup zones in the parking decks; easy connections to Guangzhou South HSR station.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="left-luggage">2. Left-Luggage Storage &amp; Long Layover Tips</h2>
+  <ul>
+    <li><strong>Verify landside vs. airside location:</strong> Most major Chinese international airports have staffed, security-screened left-luggage counters (行李寄存) in the public arrival or departure halls. If you are on a long international layover and want to store bags and head downtown, first confirm you qualify to exit immigration (<a href="../../240-hour-transit-checker/">run our 240-Hour Transit Compliance Checker</a>).</li>
+    <li><strong>Check counter closing hours &amp; passport ID:</strong> Bring your physical passport to deposit and retrieve bags, and double-check whether the storage desk is 24-hour before leaving suitcases ahead of a red-eye flight.</li>
+    <li><strong>Airline free transit hotels:</strong> Long-layover hotel perks depend strictly on fare class and carrier policy—confirm in writing via your airline’s official site or call center before flying.</li>
+  </ul>
+
+  <div class="inline-cta">
+    <p class="eyebrow">SMOOTH LANDING &amp; DEPARTURE</p>
+    <h4>Pre-book English airport transfers or stay connected at arrivals</h4>
+    <p>If landing after midnight with family or large luggage, pre-arranged English pickup removes every bit of guesswork.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Install China eSIM Before Flying ↗</a>
+      <a class="button secondary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Check Airport Transfers on Klook ↗</a>
+      <a class="button secondary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Book Connecting Bullet Trains ↗</a>
+    </div>
+  </div>
+
+  <h2 id="vat-refund">3. Departure VAT Tax Refund (离境退税): How Not to Miss Out</h2>
+  <p>Foreign tourists shopping at participating stores displaying the official <strong>Tax Free / 离境退税</strong> emblem can claim a value-added tax refund when flying out of qualifying international airports. Because refund thresholds, instant-refund pilots and agency fee percentages are updated periodically by Chinese Customs and tax authorities, always verify the posted rate on the official airport customs notice—and follow this exact sequence so you do not get turned away:</p>
+  <ol>
+    <li><strong>At the store:</strong> Bring your physical passport when paying and ask staff for both the official sales invoice (发票) and the <em>Departure Tax Refund Application Form (离境退税申请单)</em>.</li>
+    <li><strong>Keep goods unused &amp; sealed:</strong> Customs officers have the right to inspect the items before departure.</li>
+    <li><strong>Arrive 3.5+ hours early at the airport:</strong> Visit the <strong>Customs Tax Refund Verification Counter</strong> <em>before</em> checking your bags so customs can inspect the goods and stamp your forms.</li>
+    <li><strong>Collect refund after security:</strong> After clearing exit immigration and security, present your stamped forms and passport at the airside Tax Refund Agency counter (refunds are typically issued via bank card or cash depending on airport thresholds).</li>
+  </ol>
+
+  <h2 id="skypier-note">4. Connecting from Guangzhou / Shenzhen to Hong Kong Airport (SkyPier)</h2>
+  <p>If your outbound flight departs Hong Kong International Airport (HKG) after visiting Guangzhou or Shenzhen, high-speed ferries from ports like <strong>Pazhou (Guangzhou)</strong> or <strong>Shekou (Shenzhen)</strong> run directly to HKIA’s restricted <strong>SkyPier</strong> terminal. Check ahead that your specific departing airline supports SkyPier upstream check-in and baggage through-checking—not every carrier or ticket type is eligible.</p>
+</article>`
   }
 ];
 

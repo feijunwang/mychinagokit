@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="2" y="2" width="60" height="60" rx="10" fill="#C43625"/>
-  <rect x="7" y="7" width="50" height="50" rx="6" fill="none" stroke="#FAF8F4" stroke-width="2" opacity=".8"/>
-  <path d="M16 26q6-4 10-10m-11 22q7-5 13-13m-6 8v15m10-28h16M30 31h20m-6 0v14q0 4-7 3" fill="none" stroke="#FAF8F4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="sealBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C6352E"/>
+      <stop offset="100%" stop-color="#9A1F1C"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="8" fill="url(#sealBg)"/>
+  <path d="M9 14h5V9h36v5h5v36h-5v5H14v-5H9z" fill="none" stroke="#E8C987" stroke-width="1.8" opacity=".92"/>
+  <rect x="12.5" y="12.5" width="39" height="39" rx="2.5" fill="none" stroke="#E8C987" stroke-width=".9" opacity=".55"/>
+  <path d="M18 26q5.5-3.8 9.5-9.5M17 37.5q6.5-4.8 11.8-12.2M23 33v14.5M32 20.5h15.5M30.5 31h18M42.5 31v13.5q0 3.6-6.2 2.8" fill="none" stroke="#FFFDF8" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
