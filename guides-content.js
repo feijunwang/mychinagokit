@@ -370,6 +370,359 @@ const seoArticles = [
     <li><strong>Always keep mobile data live:</strong> QR payments require an internet connection to authorize. Make sure you have a reliable <a href="../best-china-esim/">China eSIM installed before landing</a> so you are never stuck offline at a checkout counter.</li>
   </ul>
 </article>`
+  },
+  {
+    slug: 'china-high-speed-train-foreigners',
+    category: 'High-Speed Rail',
+    readTime: '8 min read',
+    esim: 'airalo',
+    title: 'China High-Speed Train Guide for Foreigners (2027)',
+    metaTitle: 'China High-Speed Train Guide for Foreigners (2027) | ChinaGoKit',
+    description: 'How foreigners book China bullet trains in 2027 without a Chinese ID: 15-day booking window, passport-only e-tickets, 12306 vs Trip.com, luggage and station timing.',
+    heroHeadline: 'China High-Speed Trains for <em>Foreigners (2027).</em>',
+    heroSummary: 'How to book 350 km/h bullet trains with a foreign passport, skip paper tickets completely, choose the right seat class, and breeze through mega-stations like Beijing South and Shanghai Hongqiao.',
+    ctaPrimary: { label: 'Check China train routes & fares ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    ctaSecondary: { label: 'Estimate full China rail budget', href: '../../#budget' },
+    toc: [
+      ['#booking-window', 'The 15-day ticket release rule'],
+      ['#where-to-book', 'Railway 12306 vs. Trip.com for foreigners'],
+      ['#seat-classes', 'Second, First & Business Class compared'],
+      ['#passport-boarding', 'How passport-only e-ticket boarding works'],
+      ['#station-tips', 'Station security, luggage & timing checklist']
+    ],
+    sources: [
+      ['Alipay & WeChat Pay 3% Fee Guide', '../alipay-wechat-pay-foreigners/'],
+      ['10-Day 240h Transit China Itinerary', '../10-day-china-itinerary-240-hour-transit/'],
+      ['ChinaGoKit Offline Taxi & Station Cards', '../../#cards']
+    ],
+    faqs: [
+      ['Do foreigners need to print a paper train ticket in China?', 'No! China’s high-speed rail network is completely paperless. Your ticket is electronically linked to your passport number. Simply scan your physical passport at the automated passport gate (or the staffed manual lane on the far side of the gate row) to enter the station, board the platform and exit at your destination.'],
+      ['How far in advance can I book China high-speed train tickets?', 'Official Railway 12306 tickets go on sale exactly 15 days before departure. On platforms like Trip.com, you can place a pre-booking reservation weeks earlier and the system automatically grabs your seat the moment the 15-day window opens.'],
+      ['How early should foreigners arrive at a Chinese high-speed train station?', 'Arrive 45 to 60 minutes before departure at major hubs like Beijing South, Xi’an North or Shanghai Hongqiao. You must pass airport-style bag X-rays, passport checks and walk across huge waiting halls; boarding gates strictly close 3 to 5 minutes before departure.'],
+      ['What is the difference between G, D and C trains in China?', 'G-trains (Gaotie) are the fastest flagship bullet trains running at 300–350 km/h (for example, Beijing to Shanghai in ~4.5 hours). D-trains run at 200–250 km/h and C-trains are short intercity links (such as Beijing to Tianjin). Always check the exact station name—cities like Beijing and Shanghai have 3 to 5 separate railway stations.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="booking-window">First rule: China rail tickets open 15 days ahead</h2>
+  <p>China’s high-speed rail network connects Beijing, Xi’an, Chengdu, Chongqing, Guilin, Hangzhou and Shanghai at up to <strong>350 km/h (217 mph)</strong>—often faster door-to-door than flying, with zero weather delays and city-center stations. Unlike European rail, however, official tickets are only released <strong>15 calendar days before departure</strong>.</p>
+  <p>On normal weekdays you can often buy seats a few days ahead, but on Friday evenings, Sundays and Chinese public holidays (Spring Festival, May 1 Labor Day, October 1 Golden Week), popular corridors like Beijing–Xi’an and Beijing–Shanghai sell out within hours of release.</p>
+
+  <h2 id="where-to-book">Railway 12306 vs. Trip.com: which should foreigners use?</h2>
+  <p>Foreigners have two main ways to buy tickets online:</p>
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Official Railway 12306 App</th>
+          <th>Trip.com China Trains</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Booking fee</strong></td>
+          <td>¥0 official face value</td>
+          <td>Small service fee (~$3–$5 per ticket)</td>
+        </tr>
+        <tr>
+          <td><strong>Foreign card payment</strong></td>
+          <td>Alipay/WeChat (triggers 3% fee above ¥200!) or select international cards</td>
+          <td>Direct Visa/Mastercard/Apple Pay in your home currency (no 3% Alipay QR fee)</td>
+        </tr>
+        <tr>
+          <td><strong>Passport verification</strong></td>
+          <td>Requires passport scan + identity verification inside app before first booking</td>
+          <td>Fast English entry—just type your exact passport name and number</td>
+        </tr>
+        <tr>
+          <td><strong>Pre-booking before 15 days</strong></td>
+          <td>Not available—must log in manually at release time</td>
+          <td>Yes—auto-books the second tickets open</td>
+        </tr>
+        <tr>
+          <td><strong>English support &amp; refunds</strong></td>
+          <td>Basic English UI; Chinese-first support</td>
+          <td>24/7 English chat support &amp; one-tap refunds/changes</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout positive">
+    <strong>Money-saving math:</strong> Because a Beijing–Shanghai ticket costs around ¥550–¥660 (well over Alipay’s ¥200 threshold), paying via Alipay with a linked foreign card adds a 3% surcharge (~¥18–¥20) anyway. Paying directly by foreign card on <a data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Trip.com ↗</a> avoids that 3% QR fee and gives you effortless English seat selection and change options.
+  </div>
+
+  <h2 id="seat-classes">Second Class vs. First Class vs. Business Class</h2>
+  <ul>
+    <li><strong>Second Class (二等座, 3+2 seating):</strong> Clean, quiet, generous legroom (better than economy flights), power outlets under seats and luggage racks at carriage ends. Best value for 90% of travelers.</li>
+    <li><strong>First Class (一等座, 2+2 seating):</strong> Noticeably wider reclining seats, extra legroom and quieter cabins—usually ~50%–65% more than Second Class. Great upgrade for 4+ hour rides like Beijing → Xi’an.</li>
+    <li><strong>Business Class (商务座, 1+1 or 2+1 lie-flat pods):</strong> Full lie-flat airline-style suites with VIP station lounge access and complimentary meals—typically 3× Second Class price.</li>
+  </ul>
+
+  <div class="inline-cta">
+    <p class="eyebrow">PLAN YOUR BULLET TRAIN ROUTE</p>
+    <h4>Check live 2027 China rail times &amp; build your trip budget</h4>
+    <p>Compare G-train durations between Beijing, Xi’an, Chengdu and Shanghai, and calculate your total CNY/USD travel budget.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Search China Trains on Trip.com ↗</a>
+      <a class="button secondary" href="../../#budget">Open China Budget Calculator</a>
+    </div>
+  </div>
+
+  <h2 id="passport-boarding">Step-by-step: boarding with your passport (no paper ticket!)</h2>
+  <ol>
+    <li><strong>Check the EXACT station name in Chinese:</strong> Beijing has Beijing South (北京南站), Beijing West (北京西站) and Beijing Chaoyang; Shanghai has Shanghai Hongqiao (上海虹桥站) and Shanghai Station. Save your station’s Chinese name on an offline <a href="../../#cards">ChinaGoKit Taxi Card</a> before leaving your hotel.</li>
+    <li><strong>Security &amp; station entry:</strong> Place all bags through the X-ray scanner. Note that pocket knives, aerosol sprays over 150 ml and oversized power banks (&gt;100 Wh / ~27,000 mAh) are confiscated.</li>
+    <li><strong>Scan your passport at the entrance &amp; ticket gate:</strong> Look for ticket barriers marked with a passport icon (or head to the far-right/far-left <strong>Manual Channel / 人工通道</strong> with a uniformed staff member). Place your passport photo page flat on the glass scanner—the gate opens automatically.</li>
+    <li><strong>Find your waiting gate (检票口):</strong> Check the big departure board using your train number (e.g., <em>G17</em>). Gates open 15 minutes before departure and <strong>close strictly 3–5 minutes prior</strong>.</li>
+    <li><strong>Board by carriage &amp; seat letter:</strong> On the platform floor, painted color strips mark where each carriage stops (Carriage 01–16). Seat letters follow airline logic: <strong>A &amp; F = Window</strong>, <strong>C &amp; D = Aisle</strong>, <strong>B = Middle</strong>.</li>
+  </ol>
+
+  <h2 id="station-tips">Must-know station &amp; connectivity tips</h2>
+  <ul>
+    <li><strong>Stay connected at 350 km/h:</strong> Chinese bullet trains have strong 4G/5G coverage along most trunk routes—install an unrestricted <a href="../best-china-esim/">No-VPN China eSIM</a> (<a data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Airalo ↗</a> or <a data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Yesim Unlimited ↗</a>) before you fly so you can check platform changes and order coffee inside stations.</li>
+    <li><strong>Food on board:</strong> Every carriage has free boiling water dispensers (bring instant noodles or a tea tumbler), and you can even order KFC or local meals delivered directly to your train seat at upcoming stops via Alipay!</li>
+    <li><strong>Pairing trains with attraction tickets:</strong> Major sights like the Forbidden City and Terracotta Warriors require passport-linked timed entry tickets—lock yours in early on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook China Attractions ↗</a> once your train dates are fixed.</li>
+  </ul>
+</article>`
+  },
+  {
+    slug: '10-day-china-itinerary-240-hour-transit',
+    category: 'Itineraries',
+    readTime: '9 min read',
+    esim: 'holafly',
+    title: '10-Day China Itinerary for 240-Hour Visa-Free Transit',
+    metaTitle: '10-Day China Itinerary for 240-Hour Visa-Free Transit (2027) | ChinaGoKit',
+    description: 'A realistic 10-day Beijing, Xi’an and Shanghai itinerary built specifically for China’s 240-hour visa-free transit rule: high-speed rail links, must-book tickets and timing math.',
+    heroHeadline: '10-Day China Itinerary: <em>Beijing, Xi’an &amp; Shanghai</em> (240h Transit).',
+    heroSummary: 'The ultimate first-timer golden triangle—engineered to fit comfortably inside China’s 240-hour visa-free transit clock across three iconic cities with zero embassy visit.',
+    ctaPrimary: { label: 'Check if your route qualifies ↗', href: '../../#visa' },
+    ctaSecondary: { label: 'Book top China attractions ↗', href: 'https://klook.tp.st/ozrgeXGw', affKey: 'klookTours' },
+    toc: [
+      ['#route-logic', 'How this route nails the 240-hour transit rule'],
+      ['#days-1-4', 'Days 1–4: Beijing (Great Wall & Forbidden City)'],
+      ['#days-5-6', 'Days 5–6: Xi’an (Terracotta Warriors & City Wall)'],
+      ['#days-7-10', 'Days 7–10: Shanghai (The Bund & Water Towns)'],
+      ['#booking-timeline', 'Exact pre-trip booking timeline (don’t miss sellouts!)']
+    ],
+    sources: [
+      ['US 240-Hour Transit Visa Guide', '../us-240-hour-transit-china/'],
+      ['China High-Speed Train Guide', '../china-high-speed-train-foreigners/'],
+      ['ChinaGoKit Interactive Visa Checker', '../../#visa']
+    ],
+    faqs: [
+      ['Can I legally visit Beijing, Xi’an and Shanghai on one 240-hour visa-free transit?', 'Yes! Under China’s upgraded 240-hour transit policy across 24 provincial-level areas and 65 designated ports, eligible travelers (including US, UK, Canadian, Australian and EU passport holders) can land in Beijing, travel by high-speed train to Xi’an (Shaanxi) and Shanghai, and fly out of Shanghai Pudong (PVG) to a different third country or region such as Tokyo, Seoul or Hong Kong.'],
+      ['How do I make sure I do not accidentally overstay the 240 hours?', 'Your 240-hour timer starts at 00:00 on the calendar day AFTER you arrive. If you land in Beijing on Day 1, your 10 full days run from Day 2 through 23:59 on Day 11—so flying out of Shanghai on Day 10 gives you a safe 24-hour buffer against flight delays.'],
+      ['Which attractions sell out first on this 10-day China route?', 'The Forbidden City (Palace Museum) in Beijing sells out fastest—tickets release 7 days in advance at 20:00 Beijing time and regularly sell out within minutes in peak season. Book the Forbidden City, Mutianyu Great Wall transfers and Terracotta Warriors tickets ahead of time.'],
+      ['How much does this 10-day Beijing–Xi’an–Shanghai trip cost per person?', 'For a comfortable mid-range trip (4-star foreign-friendly hotels, Second Class bullet trains, great local dining, attraction tickets and an eSIM), expect roughly ¥7,500–¥10,000 (~$1,050–$1,400 USD) per person excluding international flights. Run your exact group size in our Budget Calculator.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="route-logic">Why this 10-day route is built for the 240-hour transit rule</h2>
+  <p>Whether you hold a 30-day visa-free passport (extended through December 31, 2028 for 49 countries) or a US passport using the <strong>240-hour (10-day) Visa-Free Transit (TWOV)</strong> policy, the classic <strong>Beijing → Xi’an → Shanghai</strong> triangle delivers China’s ancient imperial history, 2,200-year-old Terracotta Army, and futuristic skyline in one smooth rail-connected loop.</p>
+  <div class="callout positive">
+    <strong>Compliant 240h flight structure (for US &amp; transit travelers):</strong> Fly <em>Home (e.g., LAX/JFK/LHR) → Beijing (PEK or PKX)</em>, take high-speed trains to Xi’an and Shanghai, and fly out <em>Shanghai (PVG) → Tokyo, Seoul, Hong Kong, Macao or Taipei</em> (then home). Because your exit region differs from your entry country, you qualify for 10 full days visa-free. Double-check your exact flights with our <a href="../../#visa">Visa-Free &amp; 240-Hour Transit Checker</a>.
+  </div>
+
+  <h2 id="days-1-4">Days 1–4: Beijing — Imperial palaces &amp; the Great Wall</h2>
+  <ul>
+    <li><strong>Day 1 (Arrive Beijing):</strong> Clear immigration (present your printed onward Shanghai → third-region ticket + hotel bookings). Switch on your pre-installed <a href="../best-china-esim/">No-VPN China eSIM</a>, take the Airport Express or Didi to your hotel near Wangfujing/Dongcheng, and enjoy an evening stroll around Qianmen Street or Houhai Lakes.</li>
+    <li><strong>Day 2 (Forbidden City, Jingshan Park &amp; Peking Duck):</strong> Spend the morning inside the <strong>Forbidden City</strong> (book 7 days ahead!), exit the North Gate and walk straight up <strong>Jingshan Park</strong> for the iconic sunset panorama over the golden palace roofs. Finish with roast Peking duck at Siji Minfu or Quanjude.</li>
+    <li><strong>Day 3 (Mutianyu Great Wall):</strong> Skip crowded Badaling and head to <strong>Mutianyu Great Wall</strong>—lush mountain views, restored watchtowers, cable car up, and a thrilling toboggan slide back down. Pre-book a direct round-trip shuttle or private driver on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook Beijing Tours ↗</a> to save 2+ hours of transit hassle.</li>
+    <li><strong>Day 4 (Temple of Heaven &amp; Hutongs → Evening or Morning Bullet Train):</strong> Morning visit to the Temple of Heaven (watch locals practice tai chi and shuttlecock) and explore historic Nanluoguxiang / Wudaoying Hutongs.</li>
+  </ul>
+
+  <h2 id="days-5-6">Days 5–6: Xi’an — The Silk Road &amp; Terracotta Warriors</h2>
+  <ul>
+    <li><strong>Day 5 (Beijing West → Xi’an North by G-Train, ~4.5 hours):</strong> Board a morning 350 km/h bullet train from Beijing West (<a href="../china-high-speed-train-foreigners/">read our passport boarding guide</a>). Drop bags near the Bell Tower, cycle the 14 km <strong>Ancient Ming City Wall</strong> at golden hour, and feast on lamb skewers, biangbiang noodles and roujiamo in the lively <strong>Muslim Quarter</strong>.</li>
+    <li><strong>Day 6 (Terracotta Warriors &amp; Tang Paradise):</strong> Head out early to <strong>Emperor Qinshihuang’s Mausoleum (Terracotta Warriors)</strong> before tour buses peak—hiring an English guide or pre-booked express entry on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook Xi’an Attractions ↗</a> brings the 8,000 clay soldiers to life. Spend the evening admiring the illuminated Giant Wild Goose Pagoda and Grand Tang Dynasty Ever-Bright City.</li>
+  </ul>
+
+  <h2 id="days-7-10">Days 7–10: Shanghai — Neon skyline, Art Deco &amp; water towns</h2>
+  <ul>
+    <li><strong>Day 7 (Xi’an → Shanghai by morning flight or ~6h bullet train):</strong> Arrive in Shanghai, check into the Jing’an, Former French Concession or Bund area, and take an evening walk along <strong>The Bund</strong> as Pudong’s skyscrapers light up across the Huangpu River.</li>
+    <li><strong>Day 8 (Yu Garden, French Concession &amp; Shanghai Tower):</strong> Morning at classic Ming-era <strong>Yu Garden</strong> and Old Town (grab xiaolongbao soup dumplings!), afternoon coffee-hopping under plane trees along Wukang Road and Anfu Road, and sunset views from the 118th floor of <strong>Shanghai Tower</strong> or a <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Huangpu River Night Cruise ↗</a>.</li>
+    <li><strong>Day 9 (Half-Day Water Town Escape — Zhujiajiao or Suzhou):</strong> Take a 30-minute bullet train to <strong>Suzhou</strong> (UNESCO classical gardens and Pingjiang Road canals) or the metro directly to <strong>Zhujiajiao Water Town</strong> for stone bridges and wooden boat rides.</li>
+    <li><strong>Day 10 (Last-Minute Souvenirs → Depart Shanghai Pudong to Third Region):</strong> Ride the 430 km/h <strong>Shanghai Maglev</strong> train to PVG Airport and fly onward to Hong Kong, Tokyo, Seoul or Taipei—finishing with a clean 24-hour safety margin inside your 240-hour transit window!</li>
+  </ul>
+
+  <div class="inline-cta">
+    <p class="eyebrow">LOCK IN YOUR 10-DAY ESSENTIALS</p>
+    <h4>Book sell-out tickets, rail &amp; no-VPN data in one place</h4>
+    <p>Avoid sold-out gates at the Forbidden City &amp; Terracotta Warriors and stay online seamlessly across all three cities.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Book China Tickets on Klook ↗</a>
+      <a class="button secondary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Get 10-Day Unlimited eSIM ↗</a>
+    </div>
+  </div>
+
+  <h2 id="booking-timeline">Exact pre-trip booking timeline (save this checklist!)</h2>
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>When</th>
+          <th>What to do</th>
+          <th>Why it matters</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>4–8 weeks before</strong></td>
+          <td>Book A → Beijing and Shanghai → B flights + foreign-friendly hotels (<a data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Trip.com ↗</a>)</td>
+          <td>Required proof for 240-hour transit check-in &amp; immigration</td>
+        </tr>
+        <tr>
+          <td><strong>15 days before</strong></td>
+          <td>Lock in Beijing → Xi’an and Xi’an → Shanghai bullet trains (<a data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Trip.com ↗</a>)</td>
+          <td>Official rail inventory opens exactly 15 days out</td>
+        </tr>
+        <tr>
+          <td><strong>7–14 days before</strong></td>
+          <td>Reserve Forbidden City, Mutianyu Great Wall &amp; Terracotta Warriors (<a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a>)</td>
+          <td>Forbidden City sells out fast; pre-booking avoids 3% Alipay QR fees</td>
+        </tr>
+        <tr>
+          <td><strong>2–3 days before</strong></td>
+          <td>Verify Alipay/WeChat, install <a data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Airalo ↗</a> or <a data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Yesim eSIM ↗</a>, save offline <a href="../../#cards">Chinese Taxi/Allergy Cards</a></td>
+          <td>Ensures instant data, payments and smooth rides the minute you land</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</article>`
+  },
+  {
+    slug: 'best-apps-for-china-travel',
+    category: 'Apps & Survival',
+    readTime: '7 min read',
+    esim: 'airalo',
+    title: 'Essential Apps for China Travel in 2027: Maps, Didi & Payments',
+    metaTitle: 'Essential Apps for China Travel in 2027: Maps, Didi & Payments | ChinaGoKit',
+    description: 'The 8 essential apps foreigners must install before flying to China in 2027: Alipay, WeChat, Amap vs Apple Maps, Didi ride-hailing, Trip.com, Klook and no-VPN eSIMs.',
+    heroHeadline: 'Essential Apps for <em>China Travel</em> in 2027.',
+    heroSummary: 'Google Maps is misaligned and Uber does not exist in China. Install and verify these 8 must-have apps on home Wi-Fi before boarding so your phone works like a local’s on Day 1.',
+    ctaPrimary: { label: 'Get a No-VPN China eSIM first ↗', href: 'https://airalo.tp.st/vNSWjCXP', affKey: 'esimAiralo' },
+    ctaSecondary: { label: 'Make offline Chinese backup cards', href: '../../#cards' },
+    toc: [
+      ['#must-have-table', 'The 8 essential China apps at a glance'],
+      ['#payments-rides', 'Payments & taxis: Alipay, WeChat & Didi'],
+      ['#maps-truth', 'Why Google Maps fails in China (use Apple Maps or Amap)'],
+      ['#bookings-tickets', 'Trains, hotels & attractions: Trip.com & Klook'],
+      ['#translation-offline', 'Translation & offline survival backups']
+    ],
+    sources: [
+      ['Best No-VPN China eSIM Guide (2027)', '../best-china-esim/'],
+      ['Alipay & WeChat Pay 3% Fee Guide', '../alipay-wechat-pay-foreigners/'],
+      ['ChinaGoKit Offline Chinese Card Generator', '../../#cards']
+    ],
+    faqs: [
+      ['Does Google Maps work in China in 2027?', 'Even if you have a roaming eSIM or VPN so Google Maps loads, its mainland China street maps are years out of date, missing new subway lines and suffering from a GPS coordinate offset (GCJ-02). Use Apple Maps (on iPhone) or Amap / Gaode Maps (English mode on iOS and Android) instead for accurate walking, subway and restaurant navigation.'],
+      ['Does Uber work in China?', 'No—Uber sold its China operations to Didi years ago. You do not even need to download a separate Didi app: simply open the built-in English "Didi" mini-program right inside Alipay, enter your destination in English, and pay automatically with your linked foreign card.'],
+      ['Do I need to download these China apps before landing?', 'Yes! Download and verify Alipay, WeChat, your travel eSIM, Amap and Trip.com while still at home on fast Wi-Fi. Android users in particular cannot easily access the Google Play Store on Chinese Wi-Fi, and bank 3D-Secure SMS codes are far easier to receive before you fly.'],
+      ['What if my phone dies or loses signal in a taxi or restaurant?', 'Always download offline Chinese taxi/hotel and food allergy PNG cards into your phone’s Photos app beforehand (plus carry ¥300–¥500 in small paper cash and a slim 10,000 mAh power bank).']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="must-have-table">The 8 essential China apps to install before you fly</h2>
+  <p>China’s digital ecosystem is astonishingly convenient—once you have the right apps on your phone. Try arriving with only Uber, Google Maps and a physical Visa card, however, and simple tasks like hailing a cab or ordering dumplings turn stressful fast. Install these 8 essentials on home Wi-Fi <strong>at least 2 days before departure</strong>:</p>
+
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Must-Have App</th>
+          <th>What It Replaces</th>
+          <th>Setup Before Flying?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. Mobile Data</strong></td>
+          <td><a data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Airalo ↗</a> or <a data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Yesim eSIM ↗</a></td>
+          <td>Local SIM + unreliable VPNs</td>
+          <td><strong>Yes!</strong> Install on home Wi-Fi</td>
+        </tr>
+        <tr>
+          <td><strong>2. Daily Payments</strong></td>
+          <td><strong>Alipay</strong> (Primary)</td>
+          <td>Cash, tap-to-pay, metro cards, Uber</td>
+          <td><strong>Yes!</strong> Verify passport + link 2 cards</td>
+        </tr>
+        <tr>
+          <td><strong>3. Backup Pay &amp; Menus</strong></td>
+          <td><strong>WeChat</strong> (Backup)</td>
+          <td>WhatsApp + restaurant table ordering</td>
+          <td><strong>Yes!</strong> Link card &amp; verify ID</td>
+        </tr>
+        <tr>
+          <td><strong>4. Ride-Hailing</strong></td>
+          <td><strong>Didi</strong> (inside Alipay!)</td>
+          <td>Uber / Lyft / Bolt</td>
+          <td>No separate app needed—built into Alipay</td>
+        </tr>
+        <tr>
+          <td><strong>5. Maps &amp; Metro</strong></td>
+          <td><strong>Apple Maps</strong> (iOS) or <strong>Amap</strong> (English)</td>
+          <td>Google Maps</td>
+          <td>Download Amap before flying (Android/iOS)</td>
+        </tr>
+        <tr>
+          <td><strong>6. Trains &amp; Hotels</strong></td>
+          <td><a data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Trip.com ↗</a></td>
+          <td>12306 &amp; Booking.com</td>
+          <td><strong>Yes!</strong> Best for foreign-card rail &amp; stays</td>
+        </tr>
+        <tr>
+          <td><strong>7. Sightseeing Tickets</strong></td>
+          <td><a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a></td>
+          <td>WeChat-only museum mini-programs</td>
+          <td><strong>Yes!</strong> Pre-book Great Wall &amp; Forbidden City</td>
+        </tr>
+        <tr>
+          <td><strong>8. Live Translation</strong></td>
+          <td><strong>Apple Translate / Google Translate</strong> (offline pack) + <strong>Pleco</strong></td>
+          <td>Phrasebooks</td>
+          <td>Download offline Chinese language pack</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="payments-rides">Payments &amp; taxis: Alipay + WeChat + Built-in Didi</h2>
+  <p><strong>Alipay</strong> is the single most useful app on your China trip. Beyond paying for everything by QR code, tap <em>Transport</em> to activate instant subway/bus QR passes in Beijing, Shanghai, Xi’an and Chengdu, and tap <em>Didi Travel</em> inside Alipay to hail metered cars with automatic English address translation.</p>
+  <p>Just watch the <strong>¥200 RMB fee cliff</strong>: any single QR scan of ¥200 or less has 0% platform fee, while ¥201+ triggers a 3% fee on the full bill. Read our <a href="../alipay-wechat-pay-foreigners/">Alipay &amp; WeChat Pay 3% Fee Guide</a> or test any purchase in our <a href="../../#budget">3% Fee Calculator</a>.</p>
+
+  <h2 id="maps-truth">Why Google Maps fails in China—and what works instead</h2>
+  <div class="callout warn">
+    <strong>Do not rely on Google Maps inside mainland China:</strong> Even with an unrestricted roaming eSIM, Google Maps lacks live Chinese subway schedules, misses thousands of new cafes and stations, and suffers from mainland China’s GCJ-02 GPS coordinate shift (placing pins hundreds of meters off the real road).
+  </div>
+  <ul>
+    <li><strong>On iPhone:</strong> Built-in <strong>Apple Maps</strong> automatically switches to high-accuracy local Chinese mapping data the moment you enter mainland China—with clean English station names, subway exits and real-time transit routing!</li>
+    <li><strong>On Android (and power users on iOS):</strong> Install <strong>Amap (Gaode Maps / 高德地图)</strong> and switch it to English mode in Settings. It offers razor-sharp walking directions, exact metro carriage exit numbers and live traffic.</li>
+  </ul>
+
+  <h2 id="bookings-tickets">Bookings: why Trip.com and Klook save hours of friction</h2>
+  <p>Many top Chinese attractions (like the Forbidden City, Terracotta Warriors or Chengdu Panda Base) run reservation systems strictly inside Chinese-language WeChat mini-programs that require passport uploads and sell out days ahead. Booking major attraction passes on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook China Attractions ↗</a> and booking bullet trains &amp; foreign-guest-approved hotels on <a data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Trip.com ↗</a> lets you pay in your home currency with zero 3% QR surcharge and real English customer support.</p>
+
+  <div class="inline-cta">
+    <p class="eyebrow">READY BEFORE YOU BOARD</p>
+    <h4>Keep both Western apps &amp; Chinese apps running side by side</h4>
+    <p>Install a roaming China eSIM over home Wi-Fi so Google, WhatsApp, Instagram, Alipay and Amap all work smoothly the moment your plane touches down.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Compare Airalo China eSIM ↗</a>
+      <a class="button secondary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Check Yesim Unlimited eSIM ↗</a>
+    </div>
+  </div>
+
+  <h2 id="translation-offline">Translation &amp; offline backup essentials</h2>
+  <ul>
+    <li><strong>Download offline Simplified Chinese packs:</strong> Inside Apple Translate or Google Translate, download the offline Chinese pack so camera menu scanning works even in basement noodle shops with weak reception.</li>
+    <li><strong>Save offline PNG cards in your Photos app:</strong> For severe food allergies (peanuts, shellfish, gluten) or showing your exact hotel address to an airport street taxi driver, generate big-font Chinese + Pinyin cards with our <a href="../../#cards">Offline Chinese Taxi &amp; Allergy Card Generator</a> and save them straight to your camera roll.</li>
+    <li><strong>Pack a 10,000 mAh power bank:</strong> Because your phone handles your payments, metro ticket, maps and translation all day, battery life is everything—remember airline and high-speed rail rules require power banks in carry-on luggage with clearly printed capacity under 100 Wh (and CCC marking for domestic Chinese flights).</li>
+  </ul>
+</article>`
   }
 ];
 

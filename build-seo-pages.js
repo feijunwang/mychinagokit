@@ -237,6 +237,7 @@ function guideArticlePage(article) {
   const sourceItems = article.sources.map(([label, href]) => '<li><a href="' + href + '">' + escape(label) + '</a></li>').join('');
   const related = seoArticles
     .filter(item => item.slug !== article.slug)
+    .slice(0, 3)
     .map(item => articleCard(item, '../'))
     .join('\n');
   const body = [
