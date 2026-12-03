@@ -40,6 +40,7 @@ for (const url of expected) {
   assert.equal(faq.mainEntity.length, Array.from(html.matchAll(/<details><summary>/g)).length, url);
   assert(faq.mainEntity.length >= 3, url);
   assert(html.includes('data-affiliates') && html.includes('Before You Land'), url);
+  assert(html.includes('https://tp-em.com/NjEwNjAz.js?t=610603'), url + ' missing Travelpayouts Drive script');
   for (const [, href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (!href.startsWith('#') && !href.startsWith('tel:')) {
       const target = new URL(href, origin + url);
