@@ -317,10 +317,13 @@ writePage('guides/index.html', page({
 seoArticles.forEach(guideArticlePage);
 const featuredSlugs = [
   'top-historic-landmarks-china-unesco',
+  'chinese-food-night-markets-guide',
+  'is-china-safe-for-tourists-2027',
+  'china-public-transportation-guide',
   'best-china-esim',
   'us-240-hour-transit-china',
   'alipay-wechat-pay-foreigners',
-  'forbidden-city-mutianyu-terracotta-tickets',
+  'chengdu-panda-base-chongqing-independent-travel',
   'guilin-li-river-yangshuo-travel-guide'
 ];
 const featuredArticles = featuredSlugs.map(slug => seoArticles.find(a => a.slug === slug)).filter(Boolean);
