@@ -46,6 +46,7 @@ function countryLink(guide, prefix) {
     escape(passportName(guide.code)) + ' <span aria-hidden="true">↗</span></a>';
 }
 
+const assetVer = '20261203c';
 function page({ title, description, url, base, body, faqs, esim = 'airalo', ogImage = 'great-wall.webp', ogImageAlt = 'A Great Wall watchtower among misty mountains', extraScripts = [] }) {
   return [
     '<!doctype html>',
@@ -66,10 +67,10 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo', ogIm
     '<meta name="twitter:card" content="summary_large_image">',
     '<meta name="twitter:image" content="' + origin + '/' + ogImage + '">',
     '<meta name="theme-color" content="#FAF8F4">',
-    '<link rel="stylesheet" href="' + base + 'styles.css">',
-    '<link rel="icon" href="' + base + 'favicon.svg" type="image/svg+xml">',
-    '<script src="' + base + 'affiliates.js" defer></script>',
-    ...extraScripts.map(src => '<script src="' + base + src + '" defer></script>'),
+    '<link rel="stylesheet" href="' + base + 'styles.css?v=' + assetVer + '">',
+    '<link rel="icon" href="' + base + 'favicon.svg?v=' + assetVer + '" type="image/svg+xml">',
+    '<script src="' + base + 'affiliates.js?v=' + assetVer + '" defer></script>',
+    ...extraScripts.map(src => '<script src="' + base + src + '?v=' + assetVer + '" defer></script>'),
     '<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">',
     '  (function () {',
     '      var script = document.createElement("script");',
@@ -83,7 +84,7 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo', ogIm
     '</head><body>',
     '<a class="skip-link" href="#main">Skip to content</a>',
     '<header class="site-header"><div class="wrap header-inner">',
-    '<a class="wordmark" href="' + base + '"><img src="' + base + 'favicon.svg" width="36" height="36" alt="">ChinaGoKit <span class="zh-seal" lang="zh-Hans">中国行囊</span></a>',
+    '<a class="wordmark" href="' + base + '"><img src="' + base + 'favicon.svg?v=' + assetVer + '" width="36" height="36" alt="">ChinaGoKit <span class="zh-seal" lang="zh-Hans">中国行囊</span></a>',
     '<nav aria-label="Main navigation"><a href="' + base + '#visa">Travel tools</a>',
     '<a href="' + base + '240-hour-transit-checker/">240h Checker</a>',
     '<a href="' + base + 'china-itinerary-planner/">Itinerary</a>',
@@ -101,7 +102,7 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo', ogIm
     '<div class="partner-grid" data-affiliates data-esim="' + esim + '"></div><p class="fineprint"></p>',
     '</section></main>',
     '<footer class="site-footer"><div class="wrap footer-inner">',
-    '<a class="wordmark" href="' + base + '"><img src="' + base + 'favicon.svg" width="29" height="29" alt="">ChinaGoKit <span class="zh-seal outline" lang="zh-Hans">中国行囊</span></a>',
+    '<a class="wordmark" href="' + base + '"><img src="' + base + 'favicon.svg?v=' + assetVer + '" width="29" height="29" alt="">ChinaGoKit <span class="zh-seal outline" lang="zh-Hans">中国行囊</span></a>',
     '<p>NIA 24-hour hotline <a href="tel:+8612367">+86-12367</a> · Confirm your trip with your airline or border authorities.</p>',
     '<a href="' + sources.hotline + '">Official hotline details ↗</a>',
     '</div></footer></body></html>\n'
