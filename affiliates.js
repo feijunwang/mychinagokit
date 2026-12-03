@@ -8,19 +8,19 @@
 // 3. 推送到 GitHub 后，Cloudflare Pages 约 30 秒自动全站同步生效！
 // =========================================================================
 const affiliates = {
-  // 1. Airalo 中国免翻墙 eSIM（佣金约 10%-20%）
+  // 1. Airalo 中国免翻墙 eSIM（✅ Travelpayouts 已开通正式返佣链接！）
   esimAiralo: {
     name: 'Airalo China eSIM',
-    url: 'https://www.airalo.com/china-esim',
-    sponsored: false
+    url: 'https://airalo.tp.st/vNSWjCXP',
+    sponsored: true
   },
-  // 2. Holafly 中国不限流量免翻墙 eSIM
+  // 2. Holafly 中国不限流量免翻墙 eSIM（待接入独立联盟或切换 Yesim/Saily）
   esimHolafly: {
     name: 'Holafly Unlimited',
     url: 'https://esim.holafly.com/esim-china/',
     sponsored: false
   },
-  // 3. Trip.com 中国高铁订票 + 中国酒店预订（支持外卡直付，避开支付宝 3% 手续费）
+  // 3. Trip.com 中国高铁订票 + 中国酒店预订（Travelpayouts 项目初审中，通过后替换深链）
   tripTrains: {
     name: 'Trip.com China Trains & Hotels',
     url: 'https://www.trip.com/trains/china/',
@@ -28,11 +28,11 @@ const affiliates = {
     hotelUrl: 'https://www.trip.com/hotels/',
     hotelSponsored: false
   },
-  // 4. Klook 中国热门景点门票（长城 / 故宫 / 兵马俑 / 熊猫基地等）
+  // 4. Klook 中国热门景点门票（✅ Travelpayouts 已开通正式返佣链接！）
   klookTours: {
     name: 'Klook China Attractions',
-    url: 'https://www.klook.com/destination/co1020-mainland-china/1-things-to-do/',
-    sponsored: false
+    url: 'https://klook.tp.st/ozrgeXGw',
+    sponsored: true
   }
 };
 
