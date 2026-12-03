@@ -46,7 +46,7 @@ function countryLink(guide, prefix) {
     escape(passportName(guide.code)) + ' <span aria-hidden="true">↗</span></a>';
 }
 
-function page({ title, description, url, base, body, faqs, esim = 'airalo' }) {
+function page({ title, description, url, base, body, faqs, esim = 'airalo', ogImage = 'great-wall.webp', ogImageAlt = 'A Great Wall watchtower among misty mountains' }) {
   return [
     '<!doctype html>',
     '<html lang="en"><head>',
@@ -61,8 +61,10 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo' }) {
     '<meta property="og:title" content="' + escape(title) + '">',
     '<meta property="og:description" content="' + escape(description) + '">',
     '<meta property="og:url" content="' + origin + url + '">',
-    '<meta property="og:image" content="' + origin + '/great-wall.webp">',
-    '<meta property="og:image:alt" content="A Great Wall watchtower among misty mountains">',
+    '<meta property="og:image" content="' + origin + '/' + ogImage + '">',
+    '<meta property="og:image:alt" content="' + escape(ogImageAlt) + '">',
+    '<meta name="twitter:card" content="summary_large_image">',
+    '<meta name="twitter:image" content="' + origin + '/' + ogImage + '">',
     '<meta name="theme-color" content="#FAF8F4">',
     '<link rel="stylesheet" href="' + base + 'styles.css">',
     '<link rel="icon" href="' + base + 'favicon.svg" type="image/svg+xml">',
@@ -220,9 +222,12 @@ function replaceBlock(html, name, content) {
   return html.slice(0, html.indexOf(start) + start.length) + '\n' + content + '\n  ' + html.slice(html.indexOf(end));
 }
 
-function articleCard(article, prefix) {
+function articleCard(article, prefix, assetBase) {
+  const thumb = article.heroImage
+    ? '<img class="guide-card-thumb" src="' + assetBase + article.heroImage + '" alt="' + escape(article.heroAlt || article.title) + '" width="1200" height="805" loading="lazy">'
+    : '';
   return '<a class="guide-card" href="' + prefix + article.slug + '/">' +
-    '<div><p class="eyebrow">' + escape(article.category) + ' · ' + escape(article.readTime) + '</p>' +
+    '<div>' + thumb + '<p class="eyebrow">' + escape(article.category) + ' · ' + escape(article.readTime) + '</p>' +
     '<h3>' + escape(article.title) + '</h3>' +
     '<p>' + escape(article.heroSummary) + '</p></div>' +
     '<span class="card-more">Read guide ↗</span></a>';
@@ -238,8 +243,11 @@ function guideArticlePage(article) {
   const related = seoArticles
     .filter(item => item.slug !== article.slug)
     .slice(0, 3)
-    .map(item => articleCard(item, '../'))
+    .map(item => articleCard(item, '../', '../../'))
     .join('\n');
+  const banner = article.heroImage
+    ? '<figure class="hero-image guide-banner"><img src="../../' + article.heroImage + '" alt="' + escape(article.heroAlt || article.title) + '" width="1200" height="805" fetchpriority="high"><figcaption><span class="photo-dot" aria-hidden="true"></span> ' + escape(article.heroCaption || article.title) + '</figcaption></figure>'
+    : '';
   const body = [
     '<section class="guide-hero">',
     '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../">Guides</a> / ' + escape(article.category) + '</nav>',
@@ -250,6 +258,7 @@ function guideArticlePage(article) {
     '<a class="button primary"' + primaryAttr + ' href="' + article.ctaPrimary.href + '">' + escape(article.ctaPrimary.label) + '</a>',
     '<a class="button secondary"' + secondaryAttr + ' href="' + article.ctaSecondary.href + '">' + escape(article.ctaSecondary.label) + '</a>',
     '</div></section>',
+    banner,
     '<div class="guide-body">',
     article.articleHtml.trim(),
     '<aside><h3>In this guide</h3><ol class="toc-list">' + tocItems + '</ol>' +
@@ -263,7 +272,9 @@ function guideArticlePage(article) {
   writePage('guides/' + article.slug + '/index.html', page({
     title: article.metaTitle,
     description: article.description,
-    url, base: '../../', body, faqs: article.faqs, esim: article.esim
+    url, base: '../../', body, faqs: article.faqs, esim: article.esim,
+    ogImage: article.heroImage || 'great-wall.webp',
+    ogImageAlt: article.heroAlt || 'A Great Wall watchtower among misty mountains'
   }));
 }
 
@@ -280,7 +291,7 @@ const guidesHubBody = [
   '<p>Practical, insider-tested playbooks for independent travelers visiting China in 2026–2027: staying online without a VPN, nailing the 240-hour transit rule, and paying with Alipay without losing 3% in fees.</p>',
   '<div class="button-row"><a class="button primary" href="../#visa">Open interactive toolkit ↓</a><a class="button secondary" href="../visa-free/">56 passport guides</a></div></section>',
   '<section class="content-section"><div class="section-heading"><h2>Featured playbooks</h2></div><div class="guide-cards-grid">',
-  ...seoArticles.map(article => articleCard(article, './')),
+  ...seoArticles.map(article => articleCard(article, './', '../')),
   '</div></section>'
 ].join('\n');
 
@@ -314,7 +325,7 @@ const featuredSlugs = [
 ];
 const featuredArticles = featuredSlugs.map(slug => seoArticles.find(a => a.slug === slug)).filter(Boolean);
 let index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-index = replaceBlock(index, 'home-articles', featuredArticles.map(article => articleCard(article, 'guides/')).join('\n'));
+index = replaceBlock(index, 'home-articles', featuredArticles.map(article => articleCard(article, 'guides/', '')).join('\n'));
 index = replaceBlock(index, 'home-guides', popular.map(code => countryLink(byCode.get(code), 'visa-free/')).join('\n'));
 index = replaceBlock(index, 'home-faq', faqDetails(homeFaq));
 index = replaceBlock(index, 'home-faq-json', faqJson(homeFaq));

@@ -32,7 +32,10 @@ for (const url of expected) {
   const html = read('.' + url + 'index.html');
   assert(html.includes('<link rel="canonical" href="' + origin + url + '">'), url);
   assert(html.includes('<meta property="og:url" content="' + origin + url + '">'), url);
-  assert(html.includes('<meta property="og:image" content="' + origin + '/great-wall.webp">'), url);
+  const ogImgMatch = html.match(/<meta property="og:image" content="([^"]+)">/);
+  assert(ogImgMatch && ogImgMatch[1].startsWith(origin + '/'), url);
+  const ogImgFile = '.' + decodeURIComponent(new URL(ogImgMatch[1]).pathname);
+  assert(existsSync(path.join(root, ogImgFile)), url + ' missing og:image file ' + ogImgFile);
   titles.add(html.match(/<title>([^<]+)<\/title>/)[1]);
   descriptions.add(html.match(/<meta name="description" content="([^"]+)"/)[1]);
   const faq = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
