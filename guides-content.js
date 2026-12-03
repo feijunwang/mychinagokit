@@ -376,6 +376,9 @@ const seoArticles = [
     category: 'High-Speed Rail',
     readTime: '8 min read',
     esim: 'airalo',
+    heroImage: 'images/china-transport.webp',
+    heroAlt: 'Modern Chinese high-speed bullet train gliding across a viaduct over misty green hills at morning light',
+    heroCaption: 'China High-Speed Rail · 350 km/h Across Mountains & Cities',
     title: 'China High-Speed Train Guide for Foreigners (2027)',
     metaTitle: 'China High-Speed Train Guide for Foreigners (2027) | ChinaGoKit',
     description: 'How foreigners book China bullet trains in 2027 without a Chinese ID: 15-day booking window, passport-only e-tickets, 12306 vs Trip.com, luggage and station timing.',
@@ -1500,6 +1503,233 @@ const seoArticles = [
     <li><strong>Day 2 (Suzhou → Wuzhen or Hangzhou):</strong> Ride to Hangzhou East, enjoy an afternoon walk through Longjing Tea Village and sunset at West Lake with Hangzhou’s iconic crispy West Lake vinegar fish or Dongpo braised pork.</li>
     <li><strong>Day 3 (Hangzhou → Shanghai, 50 min):</strong> Early morning at Lingyin Temple and West Lake wooden boat ride, then glide smoothly back to Shanghai in under an hour!</li>
   </ol>
+</article>`
+  },
+  {
+    slug: 'is-china-safe-for-tourists-2027',
+    category: 'Safety & Practical',
+    readTime: '8 min read',
+    esim: 'airalo',
+    heroImage: 'images/china-night-safety.webp',
+    heroAlt: 'Warmly lit traditional Chinese historic street with red paper lanterns at peaceful dusk conveying safe evening travel',
+    heroCaption: 'Evening Lantern Streets · Safe Night Walks Across China’s Historic Cities',
+    title: 'Is China Safe for Tourists in 2027? Solo Travel, Night Safety & Scams',
+    metaTitle: 'Is China Safe for Tourists in 2027? Solo Travel, Scams & Emergency Info | ChinaGoKit',
+    description: 'Honest 2027 China travel safety guide for foreign visitors and solo female travelers: remarkably low street crime, midnight walks, the tea-house scam to avoid, traffic & water tips, and emergency numbers.',
+    heroHeadline: 'Is China Safe for <em>Tourists in 2027?</em> Honest Insider Guide.',
+    heroSummary: 'Why China consistently ranks among the safest major destinations in the world for solo and nighttime travel—plus the few realistic everyday things to watch out for (scams, silent e-bikes, tap water and emergency numbers).',
+    ctaPrimary: { label: 'Make offline Chinese emergency & allergy cards ↗', href: '../../#cards' },
+    ctaSecondary: { label: 'Get reliable No-VPN China eSIM ↗', href: 'https://airalo.tp.st/vNSWjCXP', affKey: 'esimAiralo' },
+    toc: [
+      ['#street-safety', 'Violent crime & midnight walks: what surprises foreigners most'],
+      ['#solo-female', 'Solo female travel in China'],
+      ['#scams-to-know', 'The 3 tourist scams still worth knowing (and easy to dodge)'],
+      ['#everyday-safety', 'Real everyday hazards: silent e-scooters, water & allergies'],
+      ['#emergency-numbers', 'Emergency numbers & 24-hour English help hotlines']
+    ],
+    sources: [
+      ['NIA 24-Hour English Hotline (+86-12367)', policy.sources.hotline],
+      ['China Public Transportation Guide (2027)', '../china-public-transportation-guide/'],
+      ['ChinaGoKit Offline Taxi & Allergy Cards', '../../#cards']
+    ],
+    faqs: [
+      ['Is China safe for solo female travelers in 2027?', 'Yes—major Chinese cities like Beijing, Shanghai, Chengdu, Hangzhou, Suzhou, Xi’an and Chongqing are widely praised by solo female travelers for exceptionally low street violence, brightly lit night markets, and comfortable late-night metro and Didi rides. Standard travel common sense still applies, especially around nightlife districts and unsolicited strangers inviting you to private tea houses.'],
+      ['What is the #1 tourist scam in China to watch out for?', 'The classic "tea house" or "art student" scam near major landmarks like Tiananmen Square, Wangfujing or Shanghai’s Nanjing Road: overly friendly strangers speaking great English strike up a chat and invite you for "traditional tea tasting" or an "art gallery," leaving you with an inflated ¥1,000–¥3,000 bill. Simply smile, say no thank you, and keep walking.'],
+      ['Can tourists drink tap water in China?', 'No. Do not drink unboiled tap water in mainland China. Stick to sealed bottled water (¥2–¥3 at every convenience store), hotel electric kettles, or filtered water dispensers at airports and high-speed train stations. Brushing your teeth with hotel tap water is fine for most travelers.'],
+      ['What are the emergency phone numbers in China?', 'Police: 110 · Ambulance/Medical: 120 · Fire: 119 · Traffic Accidents: 122 · China National Immigration Administration 24-hour multilingual hotline: +86-12367 (handles entry, visa, passport and travel inquiries in English).']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="street-safety">What surprises Western visitors most: how safe Chinese cities feel at night</h2>
+  <p>The single most common reaction from first-time visitors arriving in Beijing, Shanghai, Chengdu, Xi’an or Hangzhou from North America or Europe is genuine astonishment at how safe everyday street life feels. Violent street crime, muggings, gun violence and aggressive panhandling are extraordinarily rare across China’s major cities.</p>
+  <p>Even at 11:00 PM or midnight, families stroll through illuminated parks, young women walk home alone from convenience stores, and night markets buzz with people eating skewers and dumplings. Subway stations and high-speed train hubs have thorough bag X-ray security and uniformed staff on every platform, and cashless QR payments mean almost nobody carries thick wads of cash.</p>
+
+  <h2 id="solo-female">Solo female travel in China</h2>
+  <p>China is one of the easiest major destinations in Asia for solo female travelers—with clean, brightly lit subways, affordable licensed ride-hailing (<strong>Didi</strong> inside Alipay with live GPS trip tracking and audio safety recording), and respectful everyday interactions. Book verified hotels with 24-hour staffed lobbies via <a data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Trip.com ↗</a> (<a href="../book-hotels-in-china-foreigners/">read our foreign-guest hotel guide</a>) and keep reliable mobile data live from landing so maps and translation never drop.</p>
+
+  <h2 id="scams-to-know">The 3 classic tourist scams (easy to spot &amp; dodge)</h2>
+  <p>While violent crime is rare, a few non-violent tourist overcharging tricks still appear around the busiest sightseeing zones:</p>
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>Scam Type</th>
+          <th>Where It Happens</th>
+          <th>How to Avoid It Completely</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. “Tea House” / “Art Student” Invitation</strong></td>
+          <td>Near Tiananmen, Wangfujing, The Bund, Nanjing Road</td>
+          <td>Politely decline unsolicited strangers who speak fluent English and invite you to a “traditional tea ceremony” or “student gallery” (which ends with a ¥1,500+ bill).</td>
+        </tr>
+        <tr>
+          <td><strong>2. Unlicensed “Black Taxis” at Airports &amp; Stations</strong></td>
+          <td>Outside airport arrival halls &amp; railway station exits</td>
+          <td>Ignore touts whispering “taxi, taxi” inside terminals. Follow signs to the official metered taxi queue or book a car through <strong>Didi inside Alipay</strong>.</td>
+        </tr>
+        <tr>
+          <td><strong>3. Fake Unofficial Ticket Touts</strong></td>
+          <td>Outside Forbidden City, Great Wall &amp; Terracotta Warriors</td>
+          <td>Never buy tickets from street hawkers. Book official portals or verified passes on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a> (<a href="../forbidden-city-mutianyu-terracotta-tickets/">read our ticket guide</a>).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="everyday-safety">Real everyday safety tips that actually matter</h2>
+  <ul>
+    <li><strong>Watch for whisper-quiet electric scooters (e-bikes):</strong> China’s biggest everyday street hazard isn’t crime—it’s silent electric mopeds gliding smoothly down bike lanes and sometimes onto wide sidewalks. Always look both ways before stepping off a curb or out of a taxi door!</li>
+    <li><strong>Drink bottled or boiled water:</strong> Tap water is not potable. Bottled water costs ¥2–¥3 everywhere, and every hotel room and bullet train carriage provides boiling water.</li>
+    <li><strong>Take severe food allergies seriously:</strong> Hidden peanut oil, shellfish sauces and shared woks are common in local kitchens. Always carry EpiPens if anaphylactic and show clear big-font Chinese warnings generated with our <a href="../../#cards">Offline Chinese Allergy Card Generator</a>.</li>
+    <li><strong>Keep mobile data live without broken VPNs:</strong> Having instant access to Amap/Apple Maps, Didi, translation and hotel contacts is your best safety tool—install an unrestricted <a href="../best-china-esim/">No-VPN China eSIM</a> (<a data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Airalo ↗</a> or <a data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Yesim Unlimited ↗</a>) before departure.</li>
+  </ul>
+
+  <div class="inline-cta">
+    <p class="eyebrow">TRAVEL PREPARED &amp; CONNECTED</p>
+    <h4>Keep maps, Didi &amp; offline Chinese emergency cards on your phone</h4>
+    <p>Generate downloadable Chinese hotel/allergy cards and install a roaming eSIM before you fly so you are never stuck offline.</p>
+    <div class="button-row">
+      <a class="button primary" href="../../#cards">Make Free Offline Chinese Cards ↗</a>
+      <a class="button secondary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Get Unlimited China eSIM ↗</a>
+    </div>
+  </div>
+
+  <h2 id="emergency-numbers">Save these China emergency &amp; help numbers</h2>
+  <div class="callout positive">
+    <p><strong>China Emergency Numbers (free from any phone):</strong></p>
+    <ul>
+      <li><strong>110</strong> — Police (English translation lines available in major cities)</li>
+      <li><strong>120</strong> — Medical Emergency / Ambulance</li>
+      <li><strong>119</strong> — Fire &amp; Rescue</li>
+      <li><strong>+86-12367</strong> — National Immigration Administration (NIA) 24-hour multilingual hotline for visa, 240-hour transit and passport questions</li>
+    </ul>
+  </div>
+</article>`
+  },
+  {
+    slug: 'china-public-transportation-guide',
+    category: 'Transportation',
+    readTime: '9 min read',
+    esim: 'holafly',
+    heroImage: 'images/china-transport.webp',
+    heroAlt: 'Modern sleek Chinese high-speed bullet train gliding across a concrete viaduct over misty green hills at morning light',
+    heroCaption: 'China’s Modern Mobility · High-Speed Rail, Metro Networks & Seamless QR Transit',
+    title: 'Getting Around China in 2027: Subway, Didi Taxis, Maglev & Bullet Trains',
+    metaTitle: 'Getting Around China in 2027: Subway QR, Didi, Buses & Bullet Trains | ChinaGoKit',
+    description: 'Complete 2027 China transportation guide for foreigners: riding spotless bilingual subways with Alipay Transport QR, hailing English Didi rides, Shanghai 430 km/h Maglev, shared bikes, and 350 km/h bullet trains.',
+    heroHeadline: 'Getting Around China: <em>Subways, Didi</em> &amp; Bullet Trains (2027).',
+    heroSummary: 'China has built the cleanest, fastest, most affordable public transport network on the planet—and with Alipay’s Transport QR and English Didi, foreigners can ride everywhere like a local.',
+    ctaPrimary: { label: 'Search China high-speed trains ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    ctaSecondary: { label: 'Make an offline Chinese taxi card', href: '../../#cards' },
+    toc: [
+      ['#transport-overview', 'China’s 5 transport pillars at a glance'],
+      ['#metro-qr', 'Subways (地铁): bilingual signs, 5-second X-rays & Alipay QR'],
+      ['#didi-taxis', 'Didi inside Alipay vs. street taxis (with Chinese card tip)'],
+      ['#airport-links', 'Airport Express & Shanghai’s 430 km/h Maglev train'],
+      ['#intercity-bikes', '350 km/h bullet trains, city buses & shared bikes']
+    ],
+    sources: [
+      ['China High-Speed Train Guide for Foreigners', '../china-high-speed-train-foreigners/'],
+      ['Essential Apps for China Travel (2027)', '../best-apps-for-china-travel/'],
+      ['Alipay & WeChat Pay 3% Fee Guide', '../alipay-wechat-pay-foreigners/']
+    ],
+    faqs: [
+      ['Is it easy for foreigners who don’t speak Chinese to ride the subway in China?', 'Yes! Subways in Beijing, Shanghai, Guangzhou, Shenzhen, Chengdu, Xi’an, Hangzhou, Suzhou and Chongqing are ultra-modern, clean, air-conditioned, and feature full English station names, color-coded line maps, English audio announcements and English ticket machines.'],
+      ['How do foreigners pay for the Chinese metro without buying paper tickets every ride?', 'Open Alipay, tap "Transport" on the home screen, select your current city (e.g., Beijing or Shanghai), and activate the free virtual metro QR card in two taps. Scan the QR code entering and exiting the turnstile—fares (usually ¥2–¥8) charge your linked foreign card with 0% Alipay fee because they are far under ¥200!'],
+      ['Do I need a Chinese phone number to use Didi (China’s Uber)?', 'No! Open the built-in "Didi Travel" mini-program directly inside Alipay. The interface is in English, you can type destinations in English (or paste Chinese), chat messages with drivers auto-translate, and payment deducts automatically from your linked foreign card.'],
+      ['Why is there a bag X-ray security scanner at every Chinese subway station?', 'Every mainland Chinese subway entrance runs a quick airport-style bag X-ray check for public safety. It takes only 5 to 10 seconds—just place backpacks and purses on the conveyor belt, walk through, and keep moving (bottled water may occasionally get a quick 1-second sensor test).']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="transport-overview">China’s modern transport network: fast, spotless &amp; surprisingly cheap</h2>
+  <p>From 430 km/h magnetic levitation airport trains and 350 km/h cross-country bullet trains to spotless, fully bilingual city subways costing less than $1 per ride, getting around China in 2027 is often the highlight of a foreign traveler’s trip—once you know which QR code to scan.</p>
+
+  <div class="guide-table-wrap">
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th>Transport Type</th>
+          <th>Typical Cost</th>
+          <th>Best Way for Foreigners to Pay</th>
+          <th>Alipay 3% Fee?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>City Subway / Metro</strong></td>
+          <td>¥2–¥8 ($0.30–$1.10)</td>
+          <td>Alipay <em>Transport</em> QR (or contactless Mastercard/Visa in Beijing &amp; Shanghai!)</td>
+          <td><strong>¥0 (always ≤ ¥200)</strong></td>
+        </tr>
+        <tr>
+          <td><strong>Didi Ride-Hailing</strong></td>
+          <td>¥15–¥55 ($2–$8)</td>
+          <td>Built-in <strong>Didi</strong> mini-program inside Alipay</td>
+          <td><strong>¥0 (most city rides ≤ ¥200)</strong></td>
+        </tr>
+        <tr>
+          <td><strong>City Buses</strong></td>
+          <td>¥1–¥3 ($0.15–$0.45)</td>
+          <td>Alipay <em>Transport</em> Bus QR or small cash coins</td>
+          <td><strong>¥0</strong></td>
+        </tr>
+        <tr>
+          <td><strong>Airport Express / Maglev</strong></td>
+          <td>¥25–¥50 ($3.50–$7)</td>
+          <td>Alipay QR or ticket counter card</td>
+          <td><strong>¥0</strong></td>
+        </tr>
+        <tr>
+          <td><strong>Intercity Bullet Trains</strong></td>
+          <td>¥150–¥660 ($21–$92)</td>
+          <td>Direct foreign card on <a data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Trip.com ↗</a> (passport = e-ticket!)</td>
+          <td><strong>¥0 QR surcharge on Trip.com</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="metro-qr">1. Riding China’s Subways (地铁): effortless with Alipay Transport QR</h2>
+  <p>Every major Chinese tourist city boasts an expansive, punctual metro system with full English signage, platform screen doors, free clean restrooms and clearly lettered exits (Exit A, B, C, D—check <strong>Amap</strong> or <strong>Apple Maps</strong> for the exact exit letter closest to your destination!).</p>
+  <ol>
+    <li><strong>Activate your city’s metro pass inside Alipay:</strong> Tap <em>Transport</em> → pick your city (e.g., Beijing, Shanghai, Chengdu, Xi’an, Chongqing, Hangzhou) → tap <em>Agree &amp; Activate</em>.</li>
+    <li><strong>Quick 5-second bag X-ray:</strong> Every subway entrance has a fast bag scanner—drop your backpack on the belt, pick it up on the other side, and walk straight to the turnstiles.</li>
+    <li><strong>Tap QR in and out:</strong> Scan your Alipay Transport QR at the glowing optical scanner on top of the gate when entering AND exiting. (Bonus: Beijing and Shanghai subways have also rolled out direct tap-to-ride support for foreign contactless Visa/Mastercard cards at designated turnstiles!)</li>
+  </ol>
+
+  <h2 id="didi-taxis">2. Didi (China’s Uber) vs. street taxis</h2>
+  <p>Forget haggling or worrying about language barriers. Open the built-in <strong>Didi Travel</strong> mini-program right inside Alipay:</p>
+  <ul>
+    <li><strong>English destinations &amp; auto-translated driver chat:</strong> Type your hotel or landmark in English, pick <em>Express</em> (standard affordable car) or <em>Premier</em> (spacious comfort car), see the upfront price range, and pay automatically after drop-off.</li>
+    <li><strong>License-plate matching:</strong> Verify the last 4 digits/letters of the car’s green (EV) or blue license plate before hopping in; some drivers ask for the last 4 digits of your phone number to confirm it’s your ride.</li>
+    <li><strong>When taking an official street taxi (e.g., airport rank):</strong> Never negotiate flat cash fares—show our offline <a href="../../#cards">ChinaGoKit Chinese Taxi Card</a> with your hotel’s exact Chinese address plus <em>“请打表，非常感谢！”</em> (“Please use the meter, thank you!”).</li>
+  </ul>
+
+  <div class="inline-cta">
+    <p class="eyebrow">NAVIGATE &amp; RIDE LIKE A LOCAL</p>
+    <h4>Keep live Amap navigation, Alipay QR &amp; Didi running everywhere</h4>
+    <p>Subway QR passes, Didi cars and live metro exits require reliable 4G/5G data—set up a No-VPN China eSIM before landing and compare cross-city bullet trains ahead.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Get Unlimited China eSIM ↗</a>
+      <a class="button secondary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Compare China Bullet Trains ↗</a>
+    </div>
+  </div>
+
+  <h2 id="airport-links">3. Airport Express trains &amp; Shanghai’s 430 km/h Maglev</h2>
+  <ul>
+    <li><strong>Shanghai Pudong (PVG) Maglev:</strong> One of the world’s fastest commercial trains—gliding smoothly on magnetic levitation to Longyang Road Metro Hub in just <strong>8 minutes</strong> (¥50, or ¥40 if you show your same-day flight boarding pass!).</li>
+    <li><strong>Beijing Capital (PEK) &amp; Daxing (PKX) Airport Express:</strong> Dedicated high-speed airport rail links whisk you straight into downtown metro interchanges in 20–30 minutes for ¥25–¥35, completely skipping ring-road traffic jams.</li>
+    <li><strong>Private Airport Transfers:</strong> If you land late at night with large suitcases or family, pre-booking a fixed-price meet-and-greet airport car on <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook China Transfers ↗</a> saves arrival fatigue.</li>
+  </ul>
+
+  <h2 id="intercity-bikes">4. Intercity bullet trains, scenic buses &amp; shared bikes</h2>
+  <ul>
+    <li><strong>Intercity High-Speed Rail (300–350 km/h):</strong> Connects Beijing, Xi’an, Chengdu, Chongqing, Zhangjiajie, Guilin, Hangzhou, Suzhou and Shanghai effortlessly with passport-only paperless boarding (<a href="../china-high-speed-train-foreigners/">read our full foreigner bullet train guide</a>).</li>
+    <li><strong>Shared City Bikes (HelloBike / Meituan / Didi Bike):</strong> Scan any parked blue or yellow bike right inside Alipay (~¥1.5–¥3 per ride)—fantastic for cruising wide dedicated bike lanes around Hangzhou’s West Lake, Beijing’s Hutongs or Shanghai’s tree-lined Former French Concession!</li>
+    <li><strong>Plan every connection cleanly:</strong> Combine our <a href="../is-china-safe-for-tourists-2027/">2027 China Safety Guide</a>, <a href="../best-apps-for-china-travel/">Essential China Apps Guide</a>, and <a href="../../#budget">Trip Budget &amp; 3% Fee Calculator</a> to map out your exact transport costs in minutes.</li>
+  </ul>
 </article>`
   }
 ];
