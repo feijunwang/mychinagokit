@@ -126,6 +126,247 @@ const ChinaGoData = (() => {
     return { items, total: items.reduce((sum, [, amount]) => sum + amount, 0) };
   }
 
+  const itineraryThemes = {
+    classic: {
+      label: 'Classic Heritage',
+      description: 'Imperial capitals, the Terracotta Army, Shanghai, and the gardens of Jiangnan.'
+    },
+    nature: {
+      label: 'Pandas & Karst Nature',
+      description: 'Chengdu pandas, Chongqing skylines, Zhangjiajie peaks, and the Guilin karst.'
+    },
+    food: {
+      label: 'Food & Night Markets',
+      description: 'Roast duck, Sichuan spice, hotpot, dim sum, and Shanghai late-night bites.'
+    },
+    transit240: {
+      label: '240-Hour Visa-Free Sprint',
+      description: 'A cross-province highlights route using only permitted 240-hour transit areas.'
+    }
+  };
+
+  const itineraryGateways = {
+    PEK: { city: 'Beijing', label: 'Beijing Capital (PEK)' },
+    PVG: { city: 'Shanghai', label: 'Shanghai Pudong (PVG)' },
+    TFU: { city: 'Chengdu', label: 'Chengdu Tianfu (TFU)' },
+    CAN: { city: 'Guangzhou', label: 'Guangzhou / Hong Kong (CAN)' }
+  };
+
+  const itineraryRoutes = {
+    classic: {
+      PEK: ['Beijing', 'Xi’an', 'Shanghai', 'Suzhou', 'Hangzhou'],
+      PVG: ['Shanghai', 'Suzhou', 'Hangzhou', 'Xi’an', 'Beijing'],
+      TFU: ['Xi’an', 'Beijing', 'Shanghai', 'Suzhou', 'Hangzhou'],
+      CAN: ['Hangzhou', 'Suzhou', 'Shanghai', 'Xi’an', 'Beijing']
+    },
+    nature: {
+      PEK: ['Chengdu', 'Chongqing', 'Zhangjiajie', 'Guilin', 'Yangshuo'],
+      PVG: ['Zhangjiajie', 'Chongqing', 'Chengdu', 'Guilin', 'Yangshuo'],
+      TFU: ['Chengdu', 'Chongqing', 'Zhangjiajie', 'Guilin', 'Yangshuo'],
+      CAN: ['Guilin', 'Yangshuo', 'Zhangjiajie', 'Chongqing', 'Chengdu']
+    },
+    food: {
+      PEK: ['Beijing', 'Chengdu', 'Chongqing', 'Guangzhou', 'Shanghai'],
+      PVG: ['Shanghai', 'Guangzhou', 'Chongqing', 'Chengdu', 'Beijing'],
+      TFU: ['Chengdu', 'Chongqing', 'Guangzhou', 'Shanghai', 'Beijing'],
+      CAN: ['Guangzhou', 'Chongqing', 'Chengdu', 'Beijing', 'Shanghai']
+    },
+    transit240: {
+      PEK: ['Beijing', 'Xi’an', 'Shanghai'],
+      PVG: ['Shanghai', 'Xi’an', 'Beijing'],
+      TFU: ['Chengdu', 'Chongqing', 'Guilin', 'Guangzhou'],
+      CAN: ['Guangzhou', 'Guilin', 'Chongqing', 'Chengdu']
+    }
+  };
+
+  const itineraryRailTimes = {
+    'Beijing|Xi’an': '4h 20m–5h 30m',
+    'Beijing|Shanghai': '4h 20m–5h 30m',
+    'Xi’an|Shanghai': '6–7h',
+    'Shanghai|Suzhou': '25–35m',
+    'Suzhou|Hangzhou': '1h 30m–2h',
+    'Shanghai|Hangzhou': '45–60m',
+    'Hangzhou|Xi’an': '6h 30m–7h 30m',
+    'Chengdu|Chongqing': '1h 05m–1h 30m',
+    'Chongqing|Zhangjiajie': '2h 10m–3h',
+    'Zhangjiajie|Guilin': '5h 30m–7h',
+    'Guilin|Yangshuo': '25–35m',
+    'Guilin|Guangzhou': '2h 10m–3h',
+    'Yangshuo|Zhangjiajie': '6–7h',
+    'Chongqing|Guilin': '4h 30m–5h 30m',
+    'Chengdu|Guilin': '5h 30m–7h',
+    'Beijing|Chengdu': '7h 30m–8h 30m',
+    'Beijing|Chongqing': '7–8h',
+    'Chengdu|Guangzhou': '7–8h',
+    'Chongqing|Guangzhou': '5h 30m–7h',
+    'Guangzhou|Shanghai': '6h 30m–8h'
+  };
+
+  const itineraryCityPlans = {
+    Beijing: {
+      slug: 'forbidden-city-mutianyu-terracotta-tickets',
+      days: [
+        ['Imperial Beijing', 'Walk Tian’anmen Square before timed entry to the Forbidden City.', 'Climb Jingshan for the palace-roof panorama, then explore the hutongs.', 'Book a courtyard dinner or watch the lights around Shichahai.'],
+        ['Great Wall day', 'Leave early for Mutianyu before the tour-bus peak.', 'Walk a scenic tower-to-tower section and return by late afternoon.', 'Try Peking duck and keep the evening deliberately light.'],
+        ['Temples & local life', 'Visit the Temple of Heaven while residents exercise in the park.', 'Continue to the Summer Palace or the Lama Temple.', 'Browse a neighborhood market and sample jianbing.']
+      ]
+    },
+    'Xi’an': {
+      slug: 'forbidden-city-mutianyu-terracotta-tickets',
+      days: [
+        ['Terracotta Army & old capital', 'Take the first practical departure to the Terracotta Warriors.', 'Return for the City Wall and Bell Tower axis.', 'Eat biangbiang noodles near the Muslim Quarter.'],
+        ['Xi’an beyond the warriors', 'Cycle or walk a quiet section of the Ming City Wall.', 'Visit the Shaanxi History Museum or Big Wild Goose Pagoda.', 'Follow the lanterns through Datang Everbright City.']
+      ]
+    },
+    Shanghai: {
+      slug: 'chinese-food-night-markets-guide',
+      days: [
+        ['Old Shanghai to the Bund', 'Walk the former French Concession lanes with a local breakfast.', 'Explore Yu Garden and the old-city streets.', 'See the Bund lights from the west bank after dusk.'],
+        ['Design, food & skyline', 'Visit a museum or contemporary-art district.', 'Taste xiaolongbao and shengjian, then cross to Pudong.', 'Choose a skyline bar or a relaxed Huangpu River walk.'],
+        ['Neighborhood Shanghai', 'Start at a wet market and a traditional breakfast shop.', 'Browse independent shops around Wukang Road or M50.', 'Finish with noodles and a night ferry across the Huangpu.']
+      ]
+    },
+    Suzhou: {
+      slug: 'hangzhou-west-lake-suzhou-gardens-jiangnan',
+      days: [
+        ['Suzhou gardens & canals', 'Enter the Humble Administrator’s Garden at opening.', 'Walk Pingjiang Road and a smaller scholar garden.', 'Take a canal-side stroll after the day crowds leave.'],
+        ['Slow Suzhou', 'Visit Tiger Hill or the Suzhou Museum.', 'Pause for tea and seasonal Suzhou noodles.', 'Photograph Shantang Street in the blue hour.']
+      ]
+    },
+    Hangzhou: {
+      slug: 'hangzhou-west-lake-suzhou-gardens-jiangnan',
+      days: [
+        ['West Lake & tea country', 'Walk or cycle the quiet northern shore of West Lake.', 'Visit Lingyin Temple or the Longjing tea fields.', 'Watch sunset from a lakeside causeway.'],
+        ['Hangzhou at an easy pace', 'Take a small boat across West Lake before it gets busy.', 'Explore China National Tea Museum and a village lunch.', 'Try Hangzhou dishes near Hefang Street.']
+      ]
+    },
+    Chengdu: {
+      slug: 'chengdu-panda-base-chongqing-independent-travel',
+      days: [
+        ['Pandas & teahouses', 'Reach Chengdu Panda Base at opening for the most active bears.', 'Slow down at a People’s Park teahouse.', 'Order a gentle-to-bold Sichuan dinner to match your spice level.'],
+        ['Chengdu food day', 'Eat dan dan noodles and longchaoshou for breakfast.', 'Visit Wenshu Monastery and its surrounding lanes.', 'Choose a face-changing opera or a neighborhood hotpot.'],
+        ['Leshan option', 'Take an early train for the Leshan Giant Buddha.', 'Return to Chengdu after a riverside lunch.', 'Keep the final evening free for a massage and snacks.']
+      ]
+    },
+    Chongqing: {
+      slug: 'chengdu-panda-base-chongqing-independent-travel',
+      days: [
+        ['Vertical Chongqing', 'Ride the monorail and learn the city’s stacked street levels.', 'Cross to Eling Park or explore Shibati.', 'See Hongyadong and the river junction after dark.'],
+        ['Hotpot & river city', 'Start with a cableway crossing before queues build.', 'Explore Ciqikou or the Three Gorges Museum.', 'Share a divided hotpot and walk the riverside lights.']
+      ]
+    },
+    Zhangjiajie: {
+      slug: 'zhangjiajie-avatar-mountains-fenghuang-guide',
+      days: [
+        ['Avatar peaks', 'Enter Wulingyuan early and ride up to Yuanjiajie.', 'Hike between sandstone pillars and viewpoints.', 'Rest in Wulingyuan for another early start.'],
+        ['Tianmen Mountain', 'Take the long cableway up Tianmen Mountain.', 'Walk the cliff paths and descend via Heaven’s Gate.', 'Travel light and prepare for the next rail sector.']
+      ]
+    },
+    Guilin: {
+      slug: 'guilin-li-river-yangshuo-travel-guide',
+      days: [
+        ['Guilin karst gateway', 'Walk the lakes and pagodas before the city wakes.', 'Visit Reed Flute Cave or a nearby karst viewpoint.', 'Sample Guilin rice noodles and pack for the Li River.'],
+        ['Li River landscapes', 'Board an early Li River cruise or transfer toward Xingping.', 'Photograph the classic karst bends with time to linger.', 'Continue to Yangshuo or return for a calm lakeside night.']
+      ]
+    },
+    Yangshuo: {
+      slug: 'guilin-li-river-yangshuo-travel-guide',
+      days: [
+        ['Yangshuo countryside', 'Cycle the Yulong River lanes before the heat builds.', 'Take a bamboo-raft section and stop in a farming village.', 'Watch the karst silhouettes fade behind the river.'],
+        ['Xingping & slow travel', 'Explore Xingping Ancient Town and nearby river viewpoints.', 'Choose a cooking class, climbing session, or unhurried café.', 'Keep the evening flexible for weather and photos.']
+      ]
+    },
+    Guangzhou: {
+      slug: 'chinese-food-night-markets-guide',
+      days: [
+        ['Cantonese food capital', 'Begin with dim sum and tea at a traditional restaurant.', 'Walk Shamian Island and the arcades of Liwan.', 'Try a Cantonese dessert crawl after the Pearl River lights.'],
+        ['Old Guangzhou to new', 'Browse Qingping Market and a neighborhood breakfast street.', 'Visit Chen Clan Ancestral Hall, then cross to modern Zhujiang New Town.', 'Finish with roast meats or a late-night seafood meal.']
+      ]
+    }
+  };
+
+  function railDuration(from, to) {
+    return itineraryRailTimes[from + '|' + to] || itineraryRailTimes[to + '|' + from] || 'allow half a day';
+  }
+
+  function buildChinaItinerary({ days, theme, gateway, pace, travelers, tier }) {
+    const allowedDays = [5, 7, 10, 14];
+    if (!allowedDays.includes(Number(days))) throw new RangeError('days must be 5, 7, 10, or 14');
+    if (!itineraryThemes[theme]) throw new RangeError('Unknown itinerary theme: ' + theme);
+    if (!itineraryGateways[gateway]) throw new RangeError('Unknown gateway: ' + gateway);
+    if (!['relaxed', 'balanced', 'fast'].includes(pace)) throw new RangeError('Unknown pace: ' + pace);
+    if (!Number.isInteger(Number(travelers)) || Number(travelers) < 1 || Number(travelers) > 10) throw new RangeError('travelers must be an integer from 1 to 10');
+    if (!budgetRates[tier]) throw new RangeError('Unknown budget tier: ' + tier);
+
+    days = Number(days);
+    travelers = Number(travelers);
+    const route = itineraryRoutes[theme][gateway];
+    const cityCaps = {
+      relaxed: { 5: 2, 7: 3, 10: 4, 14: 5 },
+      balanced: { 5: 3, 7: 4, 10: 5, 14: 5 },
+      fast: { 5: 4, 7: 5, 10: 5, 14: 5 }
+    };
+    const selected = route.slice(0, Math.min(route.length, cityCaps[pace][days]));
+    const allocations = selected.map(() => 1);
+    for (let i = selected.length; i < days; i += 1) allocations[(i - selected.length) % selected.length] += 1;
+
+    const gatewayInfo = itineraryGateways[gateway];
+    const firstCity = selected[0];
+    const gatewayNote = gatewayInfo.city === firstCity
+      ? 'Start in ' + firstCity + ' after landing at ' + gateway + '.'
+      : 'Land at ' + gateway + ', then connect to ' + firstCity + ' by the most practical same-day rail or domestic flight; leave a protected transfer buffer.';
+    const cities = selected.map((name, index) => ({
+      name,
+      days: allocations[index],
+      railFromPrevious: index === 0 ? gatewayNote : selected[index - 1] + ' → ' + name + ' · high-speed rail approx. ' + railDuration(selected[index - 1], name),
+      guideSlug: itineraryCityPlans[name].slug
+    }));
+
+    const paceText = {
+      relaxed: 'Late starts and recovery time are built in; keep only one anchor sight each day.',
+      balanced: 'One major sight plus one neighborhood experience keeps the trip full but workable.',
+      fast: 'Early starts and tighter transfers fit more cities; pre-book key trains and timed sights.'
+    }[pace];
+    const daysPlan = [];
+    let dayNumber = 1;
+    cities.forEach((city, cityIndex) => {
+      const plan = itineraryCityPlans[city.name];
+      for (let localDay = 0; localDay < city.days; localDay += 1) {
+        const template = plan.days[localDay % plan.days.length];
+        const arriving = cityIndex > 0 && localDay === 0;
+        daysPlan.push({
+          day: dayNumber,
+          city: city.name,
+          title: arriving ? 'Rail to ' + city.name + ' · ' + template[0] : template[0],
+          morning: arriving ? 'Take the earliest sensible train from ' + cities[cityIndex - 1].name + '; keep tickets and passport together.' : template[1],
+          afternoon: template[2],
+          evening: template[3] + ' ' + paceText,
+          railNote: arriving ? city.railFromPrevious : (dayNumber === 1 ? gatewayNote : 'No intercity rail today.'),
+          guideSlug: city.guideSlug
+        });
+        dayNumber += 1;
+      }
+    });
+
+    const trainRides = Math.max(0, cities.length - 1);
+    const friendly = days <= 10;
+    const transit240Friendly = {
+      eligible: friendly,
+      note: friendly
+        ? days + ' days fits the 240-hour duration ceiling and every listed city is in an approved provincial area. You still need an eligible passport, A → China → B routing, designated ports, and confirmed onward travel.'
+        : 'A 14-day itinerary exceeds 240 hours. Use a regular visa or a qualifying nationwide visa-free policy instead of the transit waiver.'
+    };
+    const specialLabel = days === 10 ? ' · 240-Hour-Friendly' : '';
+    return {
+      title: days + '-Day ' + itineraryThemes[theme].label + specialLabel,
+      summary: itineraryThemes[theme].description + ' ' + gatewayNote + ' ' + paceText,
+      cities,
+      daysPlan,
+      transit240Friendly,
+      budget: estimateBudget(days, travelers, tier, trainRides)
+    };
+  }
+
   function paymentFee(amount) {
     const cents = Math.round(amount * 100);
     return cents > 20000 ? Math.round(cents * 0.03) / 100 : 0;
@@ -430,7 +671,8 @@ const ChinaGoData = (() => {
   return {
     policy, passportCodes, popular, passportName, guides, assessVisa,
     transitHubs, transitPorts, transitAreas, compute240Window, assessTransit240,
-    budgetRates, planningCnyPerUsd, estimateBudget, paymentFee, foodChoices, landmarks
+    budgetRates, planningCnyPerUsd, estimateBudget, itineraryThemes, buildChinaItinerary,
+    paymentFee, foodChoices, landmarks
   };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = ChinaGoData;

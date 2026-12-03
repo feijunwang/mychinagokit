@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const { existsSync, readFileSync, readdirSync } = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
-const { assessVisa, assessTransit240, compute240Window, estimateBudget, guides, paymentFee } = require('./data.js');
+const { assessVisa, assessTransit240, compute240Window, buildChinaItinerary, estimateBudget, guides, paymentFee } = require('./data.js');
 const { seoArticles } = require('./guides-content.js');
 
 const root = __dirname;
@@ -18,6 +18,7 @@ const expected = [
   '/visa-free/',
   ...guides.map(guide => '/visa-free/' + guide.slug + '/'),
   '/240-hour-transit-checker/',
+  '/china-itinerary-planner/',
   '/guides/',
   ...seoArticles.map(article => '/guides/' + article.slug + '/')
 ];
@@ -88,5 +89,24 @@ assert.equal(assessTransit240({ passport: 'US', origin: 'US', onward: 'JP', entr
 assert.equal(assessTransit240({ passport: 'US', origin: 'US', onward: 'JP', entryPort: 'OTHER_NON_PORT', exitPort: 'PVG', arrivalDate: '2027-05-01', departureDate: '2027-05-08', areas: ['shanghai'] }).status, 'fail');
 assert.equal(assessTransit240({ passport: 'US', origin: 'US', onward: 'JP', entryPort: 'PVG', exitPort: 'PVG', arrivalDate: '2027-05-01', departureDate: '2027-05-08', areas: ['shanghai'], confirmedTicket: false }).status, 'warn');
 assert.equal(assessTransit240({ passport: 'GB', origin: 'GB', onward: 'GB', entryPort: 'PEK', exitPort: 'PEK', arrivalDate: '2027-05-01', departureDate: '2027-05-10', areas: ['beijing'] }).status, 'bonus30');
+
+// China itinerary builder unit tests
+const validGuideSlugs = new Set(seoArticles.map(a => a.slug));
+for (const cfg of [
+  { days: 5, theme: 'classic', gateway: 'PEK', pace: 'relaxed', travelers: 2, tier: 'mid' },
+  { days: 7, theme: 'classic', gateway: 'PVG', pace: 'balanced', travelers: 2, tier: 'backpacker' },
+  { days: 10, theme: 'transit240', gateway: 'PEK', pace: 'fast', travelers: 1, tier: 'mid' },
+  { days: 10, theme: 'nature', gateway: 'TFU', pace: 'balanced', travelers: 2, tier: 'mid' },
+  { days: 14, theme: 'food', gateway: 'CAN', pace: 'relaxed', travelers: 4, tier: 'luxury' },
+  { days: 7, theme: 'nature', gateway: 'CAN', pace: 'balanced', travelers: 2, tier: 'mid' }
+]) {
+  const plan = buildChinaItinerary(cfg);
+  assert.equal(plan.daysPlan.length, cfg.days);
+  assert.equal(plan.transit240Friendly.eligible, cfg.days <= 10);
+  assert.equal(plan.budget.total, estimateBudget(cfg.days, cfg.travelers, cfg.tier, Math.max(0, plan.cities.length - 1)).total);
+  for (const day of plan.daysPlan) {
+    assert(validGuideSlugs.has(day.guideSlug), 'Unknown itinerary guideSlug: ' + day.guideSlug);
+  }
+}
 
 console.log('Checked ' + rootScripts.length + ' JS files, ' + totalPages + ' unique pages, local links, FAQ schema, policy cases, budget and both sides of the ¥200 threshold.');

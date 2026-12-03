@@ -86,6 +86,7 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo', ogIm
     '<a class="wordmark" href="' + base + '"><img src="' + base + 'favicon.svg" width="36" height="36" alt="">ChinaGoKit</a>',
     '<nav aria-label="Main navigation"><a href="' + base + '#visa">Travel tools</a>',
     '<a href="' + base + '240-hour-transit-checker/">240h Checker</a>',
+    '<a href="' + base + 'china-itinerary-planner/">Itinerary</a>',
     '<a href="' + base + 'visa-free/">Visa guides</a>',
     '<a href="' + base + 'guides/">Guides</a>',
     '<a class="nav-accent" href="#essentials">Trip essentials ↗</a></nav>',
@@ -364,6 +365,34 @@ writePage('240-hour-transit-checker/index.html', page({
   ogImageAlt: 'Sculptural modern Chinese international airport terminal bathed in warm morning light',
   extraScripts: ['data.js', 'transit-tool.js']
 }));
+const itineraryPlannerFaq = [
+  ['How many cities should I visit in 10 days in China?', 'For a balanced 10-day trip (including 240-hour visa-free transit), 3 cities—such as Beijing, Xi’an and Shanghai—or 3–4 connected Southwest cities like Chengdu, Chongqing and Guilin work best without spending every second day packing.'],
+  ['Can I follow these itineraries using China’s 240-hour visa-free transit?', 'Yes, all 5-day, 7-day and 10-day routes generated here stay strictly inside China’s 24 permitted 240-hour transit provinces. Remember to confirm an A → Mainland China → B flight structure with our 240-Hour Transit Compliance Checker before booking.'],
+  ['How accurate is the high-speed rail and budget estimate?', 'Rail durations reflect typical Fuxing bullet-train times between central stations, and budget totals reuse the same ChinaGoKit ground-cost model (hotel room sharing, meals, trains, local transit, tickets and eSIMs, excluding international flights).'],
+  ['When should foreigners book bullet trains and attraction tickets in China?', 'China high-speed rail tickets generally open 15 days ahead (Trip.com lets you pre-reserve earlier), while major sights like the Forbidden City, Terracotta Warriors and Chengdu Panda Base sell out days in advance during peak seasons.']
+];
+const itineraryPlannerBody = [
+  '<section class="guide-hero">',
+  '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a> / China Itinerary &amp; Budget Planner</nav>',
+  '<h1>China itinerary <em>&amp; budget planner.</em></h1>',
+  '<p>Build a practical 5, 7, 10 or 14-day China route in seconds—complete with bullet-train connections, 240-hour transit compatibility, live group cost estimates, and matching city guides.</p>',
+  '<div class="meta-row"><span>Updated <time datetime="' + policy.reviewed + '">' + checked + '</time></span><span>5 / 7 / 10 / 14 Days · 4 Themes · 4 Gateways</span><span>100% Free Interactive Planner</span></div>',
+  '</section>',
+  '<section class="content-section" aria-label="Interactive China itinerary planner">',
+  '<div class="tool-panel" style="border-top: 1px solid var(--rule); border-radius: 10px;">',
+  '<div data-itinerary-planner></div>',
+  '<p class="fineprint">Need to double-check flights before booking? Test your route with our <a href="../240-hour-transit-checker/">240-Hour Transit Compliance Checker ↗</a> or build <a href="../#cards">offline Chinese taxi &amp; food allergy cards ↗</a>.</p>',
+  '</div></section>'
+].join('\n');
+urls.push('/china-itinerary-planner/');
+writePage('china-itinerary-planner/index.html', page({
+  title: 'China Itinerary & Budget Planner (5, 7, 10 & 14 Days) | ChinaGoKit',
+  description: 'Free interactive China trip itinerary and budget generator. Build 5, 7, 10 or 14-day routes across Beijing, Xi’an, Shanghai, Chengdu, Guilin and Zhangjiajie with high-speed rail times.',
+  url: '/china-itinerary-planner/', base: '../', body: itineraryPlannerBody, faqs: itineraryPlannerFaq, esim: 'holafly',
+  ogImage: 'images/guilin-li-river.webp',
+  ogImageAlt: 'Guilin Li River emerald karst mountains reflected at dawn with a traditional bamboo raft near Xingping',
+  extraScripts: ['data.js', 'itinerary-tool.js']
+}));
 urls.push('/guides/');
 writePage('guides/index.html', page({
   title: 'China Travel Guides 2026–2027: eSIM, 240h Transit & Alipay | ChinaGoKit',
@@ -390,7 +419,7 @@ index = replaceBlock(index, 'home-faq', faqDetails(homeFaq));
 index = replaceBlock(index, 'home-faq-json', faqJson(homeFaq));
 writePage('index.html', index);
 
-const totalPages = 58 + 2 + seoArticles.length;
+const totalPages = 58 + 3 + seoArticles.length;
 assert.equal(new Set(urls).size, totalPages);
 writePage('sitemap.xml', [
   '<?xml version="1.0" encoding="UTF-8"?>',
