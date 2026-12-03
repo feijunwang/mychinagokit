@@ -113,7 +113,11 @@ function updateVisa() {
     const note = kind === 'roundTrip' && days > 10
       ? 'Shorten your mainland stay to fit 240 hours. Confirm ports and tickets before booking.'
       : 'The 240-hour clock starts at midnight following entry. Check the 65 designated ports and travel areas.';
-    result.append(node('p', note, 'fineprint'), link('Designated ports and areas ↗', policy.sources.ports, 'text-link'));
+    result.append(
+      node('p', note, 'fineprint'),
+      link('Run full 6-point 240h route audit →', '#transit', 'text-link'),
+      link('Designated ports and areas ↗', policy.sources.ports, 'text-link')
+    );
   }
   if (url) result.append(link('Read the official rule ↗', url, 'text-link'));
 }

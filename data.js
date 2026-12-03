@@ -158,8 +158,278 @@ const ChinaGoData = (() => {
     ['Hongyadong, Chongqing', '重庆洪崖洞', 'Chóngqìng Hóngyádòng']
   ];
 
+  const transitHubs = [
+    ['HK', 'Hong Kong SAR (counts as separate third region)'],
+    ['MO', 'Macao SAR (counts as separate third region)'],
+    ['TW', 'Taiwan (counts as separate third region)'],
+    ['US', 'United States'],
+    ['GB', 'United Kingdom'],
+    ['CA', 'Canada'],
+    ['AU', 'Australia'],
+    ['JP', 'Japan'],
+    ['KR', 'South Korea'],
+    ['SG', 'Singapore'],
+    ['TH', 'Thailand'],
+    ['MY', 'Malaysia'],
+    ['VN', 'Vietnam'],
+    ['DE', 'Germany'],
+    ['FR', 'France'],
+    ['NL', 'Netherlands'],
+    ['AE', 'United Arab Emirates'],
+    ['QA', 'Qatar'],
+    ['TR', 'Türkiye'],
+    ['NZ', 'New Zealand']
+  ];
+
+  const transitPorts = [
+    ['PEK', 'Beijing Capital Airport (PEK)', 'Beijing', true],
+    ['PKX', 'Beijing Daxing Airport (PKX)', 'Beijing', true],
+    ['PVG', 'Shanghai Pudong Airport (PVG)', 'Shanghai', true],
+    ['SHA', 'Shanghai Hongqiao Airport (SHA)', 'Shanghai', true],
+    ['CAN', 'Guangzhou Baiyun Airport (CAN)', 'Guangdong', true],
+    ['SZX', 'Shenzhen Bao’an Airport (SZX)', 'Guangdong', true],
+    ['TFU', 'Chengdu Tianfu Airport (TFU)', 'Sichuan', true],
+    ['CTU', 'Chengdu Shuangliu Airport (CTU)', 'Sichuan', true],
+    ['CKG', 'Chongqing Jiangbei Airport (CKG)', 'Chongqing', true],
+    ['XIY', 'Xi’an Xianyang Airport (XIY)', 'Shaanxi', true],
+    ['HGH', 'Hangzhou Xiaoshan Airport (HGH)', 'Zhejiang', true],
+    ['NKG', 'Nanjing Lukou Airport (NKG)', 'Jiangsu', true],
+    ['XMN', 'Xiamen Gaoqi Airport (XMN)', 'Fujian', true],
+    ['KWL', 'Guilin Liangjiang Airport (KWL)', 'Guangxi', true],
+    ['KMG', 'Kunming Changshui Airport (KMG)', 'Yunnan', true],
+    ['CSX', 'Changsha Huanghua Airport (CSX)', 'Hunan', true],
+    ['DYG', 'Zhangjiajie Hehua Airport (DYG)', 'Hunan', true],
+    ['WUH', 'Wuhan Tianhe Airport (WUH)', 'Hubei', true],
+    ['TAO', 'Qingdao Jiaodong Airport (TAO)', 'Shandong', true],
+    ['TSN', 'Tianjin Binhai Airport (TSN)', 'Tianjin', true],
+    ['HAK', 'Haikou Meilan Airport (HAK)', 'Hainan', true],
+    ['SYX', 'Sanya Phoenix Airport (SYX)', 'Hainan', true],
+    ['HRB', 'Harbin Taiping Airport (HRB)', 'Heilongjiang', true],
+    ['SHE', 'Shenyang Taoxian Airport (SHE)', 'Liaoning', true],
+    ['DLC', 'Dalian Zhoushuizi Airport (DLC)', 'Liaoning', true],
+    ['TYN', 'Taiyuan Wusu Airport (TYN)', 'Shanxi', true],
+    ['CGO', 'Zhengzhou Xinzheng Airport (CGO)', 'Henan', true],
+    ['KWE', 'Guiyang Longdongbao Airport (KWE)', 'Guizhou', true],
+    ['HFE', 'Hefei Xinqiao Airport (HFE)', 'Anhui', true],
+    ['KHN', 'Nanchang Changbei Airport (KHN)', 'Jiangxi', true],
+    ['WKL', 'West Kowloon High-Speed Rail / Ferry / Other NIA 65 port', 'Guangdong / Coastal', true],
+    ['OTHER_NON_PORT', 'Non-designated port (e.g. Lhasa, Urumqi, land border not on NIA list)', 'Non-designated', false]
+  ];
+
+  const transitAreas = [
+    ['beijing', 'Beijing', true, 'Full municipality'],
+    ['shanghai', 'Shanghai', true, 'Full municipality'],
+    ['shaanxi', 'Xi’an & Shaanxi', true, 'Full province'],
+    ['sichuan', 'Chengdu & Sichuan (11 cities)', true, 'Chengdu, Leshan, Deyang, Meishan, Zigong, etc.'],
+    ['chongqing', 'Chongqing', true, 'Full municipality'],
+    ['guangdong', 'Guangzhou, Shenzhen & Guangdong', true, 'Full province'],
+    ['zhejiang', 'Hangzhou & Zhejiang', true, 'Full province'],
+    ['jiangsu', 'Suzhou, Nanjing & Jiangsu', true, 'Full province'],
+    ['guangxi', 'Guilin, Yangshuo & Guangxi (12 cities)', true, 'Guilin, Nanning, Liuzhou, Beihai, etc.'],
+    ['hunan', 'Zhangjiajie, Changsha & Hunan', true, 'Full province'],
+    ['yunnan', 'Kunming, Lijiang, Dali & Yunnan (9 areas)', true, 'Kunming, Lijiang, Dali, Xishuangbanna, etc.'],
+    ['fujian', 'Xiamen & Fujian', true, 'Full province'],
+    ['hainan', 'Hainan (Sanya / Haikou)', true, 'Full province'],
+    ['shanxi', 'Datong & Taiyuan (Shanxi)', true, 'Taiyuan & Datong only'],
+    ['heilongjiang', 'Harbin (Heilongjiang)', true, 'Harbin administrative area only'],
+    ['tibet', 'Tibet (Lhasa)', false, 'Not allowed under 240h transit (requires regular China visa + Tibet Travel Permit)'],
+    ['xinjiang', 'Xinjiang (Urumqi / Kashgar)', false, 'Not allowed under 240h transit (requires regular visa or 30-day national waiver)'],
+    ['gansu_qinghai', 'Gansu / Qinghai / Inner Mongolia / Jilin / Ningxia', false, 'Outside the 24 permitted 240h transit provincial areas']
+  ];
+
+  function parseIsoDate(value) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(value || ''))) return null;
+    const [y, m, d] = value.split('-').map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d));
+    if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== m - 1 || dt.getUTCDate() !== d) return null;
+    return dt;
+  }
+
+  function formatUtcDate(date) {
+    return new Intl.DateTimeFormat('en-US', {
+      weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC'
+    }).format(date);
+  }
+
+  function compute240Window(arrivalStr, departureStr) {
+    const arr = parseIsoDate(arrivalStr);
+    const dep = parseIsoDate(departureStr);
+    if (!arr || !dep) return { valid: false, reason: 'missing_dates' };
+    const msDay = 86400000;
+    const diffDays = Math.round((dep.getTime() - arr.getTime()) / msDay);
+    const clockStart = new Date(arr.getTime() + msDay);
+    const deadline = new Date(arr.getTime() + 10 * msDay);
+    if (diffDays < 0) {
+      return { valid: false, reason: 'reversed', diffDays, clockStartLabel: formatUtcDate(clockStart), deadlineLabel: formatUtcDate(deadline) };
+    }
+    return {
+      valid: diffDays <= 10,
+      reason: diffDays <= 10 ? 'ok' : 'over_limit',
+      diffDays,
+      overBy: Math.max(0, diffDays - 10),
+      clockStartLabel: formatUtcDate(clockStart),
+      deadlineLabel: formatUtcDate(deadline)
+    };
+  }
+
+  function assessTransit240({
+    passport, origin, onward, entryPort, exitPort,
+    arrivalDate, departureDate, areas = [],
+    passportValid3m = true, confirmedTicket = true
+  }) {
+    const checks = [];
+    const fixes = [];
+    const isMainlandOrSar = ['CN', 'HK', 'MO', 'TW'].includes(passport);
+    const hasUnilateral = policy.unilateral.includes(passport);
+    const hasMutual = policy.mutual.includes(passport);
+    const has30Day = hasUnilateral || hasMutual;
+    const has240Passport = policy.transit.includes(passport);
+
+    // 1. Passport check
+    if (!passport) {
+      return { status: 'empty', headline: 'Select your passport and flight legs', summary: 'Choose your passport nationality, last stop before China, and first stop after China to run a full 6-point compliance audit.', checks: [], fixes: [], window: null };
+    }
+    if (isMainlandOrSar) {
+      return { status: 'warn', headline: 'Confirm special entry document rules', summary: 'Mainland China, Hong Kong SAR, Macao SAR and Taiwan passport/document holders do not use foreign transit waivers. Confirm the Home Return Permit or Mainland Travel Permit rules that apply to you.', checks: [], fixes: [], window: null };
+    }
+    checks.push({
+      id: 'passport',
+      label: 'Passport eligibility (57-country list)',
+      pass: has240Passport,
+      detail: has240Passport
+        ? passportName(passport) + ' is on China’s official 57-country 240-hour visa-free transit list.' + (has30Day ? ' Bonus: your passport ALSO qualifies for 30-day nationwide visa-free entry!' : '')
+        : passportName(passport) + ' is NOT on the 57-country 240-hour transit list.' + (has30Day ? ' However, your passport qualifies for 30-day nationwide visa-free entry!' : ' Check 24-hour airside transit or apply for a Chinese tourist (L) visa.')
+    });
+    if (!has240Passport && !has30Day) {
+      fixes.push('Your passport cannot use the 240-hour transit waiver. Apply for a standard Chinese visa before flying, or check whether a 24-hour direct airside transit applies.');
+    }
+
+    // 2. Third-country / region rule (A -> Mainland China -> B, A != B)
+    const originValid = Boolean(origin) && origin !== 'CN';
+    const onwardValid = Boolean(onward) && onward !== 'CN';
+    const thirdCountryPass = originValid && onwardValid && origin !== onward;
+    let routeDetail = '';
+    if (!origin || !onward) {
+      routeDetail = 'Select both the country/region immediately before China and immediately after China.';
+    } else if (origin === 'CN' || onward === 'CN') {
+      routeDetail = 'Both Leg A (before China) and Leg B (after China) must be outside Mainland China. Hong Kong, Macao and Taiwan count as valid separate regions.';
+      fixes.push('Pick your international point immediately outside Mainland China for both Leg A and Leg B (Hong Kong, Macao, and Taiwan count).');
+    } else if (origin === onward) {
+      routeDetail = passportName(origin) + ' → Mainland China → ' + passportName(onward) + ' is a same-country round trip. It FAILS the 240-hour transit rule and airlines will deny boarding without a visa.';
+      fixes.push('Change either your inbound layover or your outbound flight so Leg A and Leg B differ — for example, fly out via Hong Kong, Tokyo, Seoul, Taipei, or Singapore before heading home.');
+    } else {
+      const sarNote = (['HK', 'MO', 'TW'].includes(origin) || ['HK', 'MO', 'TW'].includes(onward))
+        ? ' Hong Kong SAR, Macao SAR and Taiwan count as valid separate third regions.'
+        : '';
+      routeDetail = passportName(origin) + ' → Mainland China → ' + passportName(onward) + ' satisfies the A ≠ B third-country/region rule.' + sarNote;
+    }
+    checks.push({ id: 'route', label: 'A → China → B third-country rule', pass: thirdCountryPass, detail: routeDetail });
+
+    // 3. 240-hour midnight clock calculation
+    const win = compute240Window(arrivalDate, departureDate);
+    let timeDetail = '';
+    if (win.reason === 'missing_dates') {
+      timeDetail = 'Enter both your mainland arrival date and departure date to verify the 240-hour clock.';
+    } else if (win.reason === 'reversed') {
+      timeDetail = 'Your departure date is earlier than your arrival date. Fix your travel dates.';
+      fixes.push('Set your departure date on or after your arrival date.');
+    } else if (win.valid) {
+      timeDetail = 'Within limit (' + win.diffDays + (win.diffDays === 1 ? ' day' : ' days') + '). Clock starts 00:00 on ' + win.clockStartLabel + '; you must clear exit immigration by 23:59 on ' + win.deadlineLabel + '.';
+    } else {
+      timeDetail = 'Exceeds 240 hours by ' + win.overBy + (win.overBy === 1 ? ' day' : ' days') + ' (' + win.diffDays + ' days total). Latest legal exit for this arrival date is 23:59 on ' + win.deadlineLabel + '.';
+      fixes.push('Move your outbound flight to ' + win.deadlineLabel + ' (23:59) or earlier to fit inside 240 hours.');
+    }
+    checks.push({ id: 'duration', label: '240-hour stay limit (midnight clock)', pass: win.valid, detail: timeDetail });
+
+    // 4. Entry & Exit ports
+    const entryObj = transitPorts.find(p => p[0] === entryPort) || transitPorts[0];
+    const exitObj = transitPorts.find(p => p[0] === exitPort) || transitPorts[0];
+    const portsPass = Boolean(entryObj[3] && exitObj[3]);
+    const crossPort = entryObj[0] !== exitObj[0];
+    checks.push({
+      id: 'ports',
+      label: 'Designated entry & exit ports (65 NIA ports)',
+      pass: portsPass,
+      detail: portsPass
+        ? (crossPort
+            ? 'Both ' + entryObj[1] + ' (entry) and ' + exitObj[1] + ' (exit) are designated 240h ports. Cross-province open-jaw travel between permitted areas is allowed.'
+            : entryObj[1] + ' is an official designated 240-hour transit port.')
+        : 'At least one selected port is outside China’s 65 designated 240h ports. You must enter AND exit through approved ports.'
+    });
+    if (!portsPass) {
+      fixes.push('Fly into and out of one of the 65 official NIA ports (such as PEK, PKX, PVG, SHA, CAN, SZX, TFU, CKG, XIY, HGH, KWL, or KMG).');
+    }
+
+    // 5. Permitted travel areas
+    const selectedAreaObjs = areas.map(id => transitAreas.find(a => a[0] === id)).filter(Boolean);
+    const blockedAreas = selectedAreaObjs.filter(a => !a[2]);
+    const restrictedCityNotes = selectedAreaObjs.filter(a => a[2] && ['sichuan', 'guangxi', 'yunnan', 'shanxi', 'heilongjiang'].includes(a[0]));
+    const areasPass = blockedAreas.length === 0;
+    let areaDetail = '';
+    if (!selectedAreaObjs.length) {
+      areaDetail = 'No provinces selected yet — stay inside China’s 24 permitted provincial-level areas (cross-province travel is allowed).';
+    } else if (areasPass) {
+      areaDetail = 'All selected destinations (' + selectedAreaObjs.map(a => a[1]).join(', ') + ') are within the 24 permitted 240h areas.' +
+        (restrictedCityNotes.length ? ' Note: stay within the approved cities in ' + restrictedCityNotes.map(a => a[1]).join(', ') + '.' : '');
+    } else {
+      areaDetail = 'Restricted region detected: ' + blockedAreas.map(a => a[1]).join(', ') + '. ' + blockedAreas[0][3] + '.';
+      fixes.push('Remove ' + blockedAreas.map(a => a[1]).join(' / ') + ' from a 240-hour transit trip, or obtain a regular Chinese visa (plus Tibet Travel Permit for Tibet) in advance.');
+    }
+    checks.push({ id: 'areas', label: 'Permitted travel areas (24 provinces)', pass: areasPass, detail: areaDetail });
+
+    // 6. Check-in documents
+    const docsPass = Boolean(passportValid3m && confirmedTicket);
+    const docIssues = [];
+    if (!passportValid3m) docIssues.push('passport needs at least 3 months validity remaining');
+    if (!confirmedTicket) docIssues.push('confirmed onward ticket with seat & date is mandatory (standby/open tickets are rejected)');
+    checks.push({
+      id: 'documents',
+      label: 'Airline check-in requirements',
+      pass: docsPass,
+      detail: docsPass
+        ? 'Passport validity (≥ 3 months) and confirmed onward ticket with date & seat both checked.'
+        : 'Missing requirement: ' + docIssues.join('; ') + '.'
+    });
+    if (!docsPass) {
+      fixes.push('Before boarding, make sure your passport has ≥ 3 months remaining validity and carry a printed/PDF confirmed onward ticket showing seat and departure date.');
+    }
+
+    // Final verdict
+    const coreFail = !has240Passport || !thirdCountryPass || !win.valid || !portsPass || !areasPass;
+    let status = 'pass';
+    let headline = 'Compliant for 240-hour visa-free transit';
+    let summary = 'All 6 compliance checks passed! Remember to fill out the temporary entry card on arrival and keep your onward ticket confirmation handy at check-in.';
+
+    if (has30Day && win.valid && win.diffDays <= 30) {
+      if (!coreFail && docsPass) {
+        status = 'pass';
+        headline = 'Compliant — and you even qualify for 30-day visa-free!';
+        summary = passportName(passport) + ' passports enjoy China’s 30-day nationwide visa-free policy (no strict third-country rule required). Your itinerary also passes every 240-hour transit check.';
+      } else if (!blockedAreas.some(a => a[0] === 'tibet')) {
+        status = 'bonus30';
+        headline = 'Good news: use 30-day visa-free instead of 240h transit!';
+        summary = 'This itinerary fails a 240-hour transit rule, BUT your ' + passportName(passport) + ' passport qualifies for China’s 30-day nationwide visa-free policy (valid through ' + policy.expiry + '). You can fly round-trip, enter any open port, and visit mainland provinces (note: Tibet still requires a Tibet Travel Permit).';
+      } else {
+        status = 'fail';
+        headline = 'Action required: Tibet needs a special permit';
+        summary = 'While ' + passportName(passport) + ' qualifies for 30-day visa-free entry to Mainland China, foreign travelers visiting Tibet (Lhasa) still must arrange a Tibet Travel Permit through a licensed agency in advance.';
+      }
+    } else if (coreFail) {
+      status = 'fail';
+      headline = 'Not compliant — high risk of boarding denial';
+      summary = 'One or more mandatory 240-hour transit rules failed below. Airlines check Timatic at departure and will refuse boarding unless you fix the route or get a Chinese visa.';
+    } else if (!docsPass) {
+      status = 'warn';
+      headline = 'Route passes, but check-in documents need attention';
+      summary = 'Your passport, A→China→B route, ports, areas and dates all qualify — resolve the document item(s) below before heading to the airport.';
+    }
+
+    return { status, headline, summary, checks, fixes, window: win, has30Day };
+  }
+
   return {
     policy, passportCodes, popular, passportName, guides, assessVisa,
+    transitHubs, transitPorts, transitAreas, compute240Window, assessTransit240,
     budgetRates, planningCnyPerUsd, estimateBudget, paymentFee, foodChoices, landmarks
   };
 })();

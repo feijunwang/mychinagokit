@@ -46,7 +46,7 @@ function countryLink(guide, prefix) {
     escape(passportName(guide.code)) + ' <span aria-hidden="true">↗</span></a>';
 }
 
-function page({ title, description, url, base, body, faqs, esim = 'airalo', ogImage = 'great-wall.webp', ogImageAlt = 'A Great Wall watchtower among misty mountains' }) {
+function page({ title, description, url, base, body, faqs, esim = 'airalo', ogImage = 'great-wall.webp', ogImageAlt = 'A Great Wall watchtower among misty mountains', extraScripts = [] }) {
   return [
     '<!doctype html>',
     '<html lang="en"><head>',
@@ -69,6 +69,7 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo', ogIm
     '<link rel="stylesheet" href="' + base + 'styles.css">',
     '<link rel="icon" href="' + base + 'favicon.svg" type="image/svg+xml">',
     '<script src="' + base + 'affiliates.js" defer></script>',
+    ...extraScripts.map(src => '<script src="' + base + src + '" defer></script>'),
     '<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">',
     '  (function () {',
     '      var script = document.createElement("script");',
@@ -84,6 +85,7 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo', ogIm
     '<header class="site-header"><div class="wrap header-inner">',
     '<a class="wordmark" href="' + base + '"><img src="' + base + 'favicon.svg" width="36" height="36" alt="">ChinaGoKit</a>',
     '<nav aria-label="Main navigation"><a href="' + base + '#visa">Travel tools</a>',
+    '<a href="' + base + '240-hour-transit-checker/">240h Checker</a>',
     '<a href="' + base + 'visa-free/">Visa guides</a>',
     '<a href="' + base + 'guides/">Guides</a>',
     '<a class="nav-accent" href="#essentials">Trip essentials ↗</a></nav>',
@@ -308,6 +310,60 @@ writePage('visa-free/index.html', page({
   url: '/visa-free/', base: '../', body: directoryBody, faqs: directoryFaq, esim: 'holafly'
 }));
 guides.forEach(countryPage);
+const transitCheckerFaq = [
+  ['How does the China 240-hour visa-free transit A → China → B rule work?', 'The country or region immediately BEFORE your flight, train or ferry enters Mainland China (Leg A) must be different from the country or region immediately AFTER you leave Mainland China (Leg B). Same-country round trips like US → Shanghai → US do not qualify and airlines will deny boarding without a visa.'],
+  ['Do Hong Kong, Macao and Taiwan count as valid third regions for 240-hour transit?', 'Yes. Under China’s National Immigration Administration (NIA) rules, Hong Kong SAR, Macao SAR and Taiwan count as separate regions from Mainland China and from other countries. For example, US → Hong Kong → Shanghai → US or US → Beijing → Hong Kong → US both satisfy the A ≠ B rule.'],
+  ['When does the 240-hour clock actually start?', 'The 240-hour countdown does NOT start the minute your plane lands. It starts at 00:00 (midnight) on the day AFTER your entry. For example, if you land in Shanghai on May 1 at 06:00, your 240 hours begin May 2 at 00:00 and you must clear exit immigration by May 11 at 23:59.'],
+  ['Can I fly into Beijing and leave from Shanghai on a 240-hour transit waiver?', 'Yes! China’s expanded 240-hour policy allows cross-province travel across 24 permitted provincial-level areas and open-jaw entry/exit through any of the 65 designated NIA ports — for instance, flying into Beijing (PEK), riding the bullet train through Xi’an to Shanghai, and flying out of Shanghai Pudong (PVG).'],
+  ['Can I visit Tibet or Xinjiang on the 240-hour visa-free transit?', 'No. Tibet (Lhasa), Xinjiang (Urumqi/Kashgar), Qinghai, Gansu, Inner Mongolia, Ningxia and Jilin are outside the 24 permitted 240-hour transit areas. Visiting Tibet also requires a Tibet Travel Permit arranged through a licensed agency plus a standard Chinese visa (or qualifying 30-day national entry + Tibet permit).']
+];
+const transitCheckerBody = [
+  '<section class="guide-hero">',
+  '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a> / 240-Hour Transit Compliance Checker</nav>',
+  '<h1>China 240-hour transit <em>compliance checker.</em></h1>',
+  '<p>Test your exact flight legs, ports, dates, and Chinese provinces against all 6 official National Immigration Administration (NIA) rules before booking tickets or heading to airport check-in.</p>',
+  '<div class="meta-row"><span>Updated <time datetime="' + policy.reviewed + '">' + checked + '</time></span><span>57 Countries · 65 Ports · 24 Provinces</span><span>100% Free Interactive Audit</span></div>',
+  '</section>',
+  '<section class="content-section" aria-label="240-hour transit compliance audit tool">',
+  '<div class="tool-panel" style="border-top: 1px solid var(--rule); border-radius: 10px;">',
+  '<div data-transit-checker></div>',
+  '<p class="fineprint">This tool screens itineraries against published NIA 240-hour transit rules as of ' + checked + '. Airlines verify Timatic at check-in and Chinese border officers make final admission decisions. <a href="tel:+8612367">NIA 24-hour hotline +86-12367</a> · <a href="' + sources.ports + '">Official NIA 65 ports &amp; 24 areas ↗</a></p>',
+  '</div></section>',
+  '<section class="content-section">',
+  '<div class="guide-body"><article class="article-prose">',
+  '<h2>Quick Cheat Sheet: Valid vs. Rejected 240-Hour Routes</h2>',
+  '<p>Most boarding denials happen because travelers confuse their <em>home country</em> with <em>Leg A / Leg B</em>. Immigration only looks at the stop <strong>immediately before</strong> entering Mainland China and the stop <strong>immediately after</strong> leaving Mainland China.</p>',
+  '<div class="guide-table-wrap"><table class="guide-table"><thead><tr><th>Example Flight Itinerary</th><th>Leg A → Leg B</th><th>Verdict</th><th>Why</th></tr></thead><tbody>',
+  '<tr><td>Los Angeles → Shanghai → Tokyo → Los Angeles</td><td>US → Japan</td><td><strong>✓ Compliant</strong></td><td>US ≠ Japan; separate onward ticket or connecting ticket works.</td></tr>',
+  '<tr><td>New York → Beijing → New York (direct round-trip)</td><td>US → US</td><td><strong>✕ Rejected</strong></td><td>Same country on both ends; airlines will deny boarding without a visa.</td></tr>',
+  '<tr><td>San Francisco → Hong Kong → Shanghai → San Francisco</td><td>Hong Kong → US</td><td><strong>✓ Compliant</strong></td><td>Last stop before Mainland China is Hong Kong SAR (HK ≠ US).</td></tr>',
+  '<tr><td>Seattle → Beijing (train to Xi’an &amp; Shanghai) → Seoul</td><td>US → South Korea</td><td><strong>✓ Compliant</strong></td><td>Cross-province open-jaw travel across the 24 permitted areas is allowed.</td></tr>',
+  '<tr><td>London → Beijing → London (UK passport)</td><td>UK → UK</td><td><strong>★ 30-Day Free</strong></td><td>UK passports qualify for 30-day nationwide visa-free entry through ' + policy.expiry + '.</td></tr>',
+  '</tbody></table></div>',
+  '<h2>24 Permitted Provinces vs. 7 Restricted Regions</h2>',
+  '<p>Under China’s expanded 240-hour visa-free transit policy, travelers may move freely across <strong>24 provincial-level areas</strong>: Beijing, Tianjin, Hebei, Liaoning, Heilongjiang (Harbin only), Shanghai, Jiangsu, Zhejiang, Anhui, Fujian, Jiangxi, Shandong, Henan, Hubei, Hunan, Guangdong, Guangxi (12 cities incl. Guilin), Hainan, Chongqing, Sichuan (11 cities incl. Chengdu), Guizhou, Yunnan (9 areas incl. Kunming/Lijiang/Dali), Shaanxi (Xi’an), and Shanxi (Taiyuan/Datong).</p>',
+  '<div class="callout warn"><p><strong>Do NOT include these 7 regions on a 240-hour transit trip:</strong> Tibet (Xizang), Xinjiang, Qinghai, Gansu, Inner Mongolia, Ningxia, and Jilin are outside the 240-hour permitted area. Staying within approved cities/provinces is mandatory.</p></div>',
+  '<h2>Airport Check-In Survival Checklist</h2>',
+  '<ul><li><strong>Passport validity:</strong> At least 3 months remaining from arrival date (6 months recommended by many airlines).</li><li><strong>Confirmed onward ticket:</strong> Must show your name, confirmed seat, and departure date to Leg B within 240 hours (standby/open tickets are rejected). Print a PDF copy!</li><li><strong>Allow extra check-in time:</strong> Arrive 3 hours early at departure; tell the desk agent clearly: <em>“I am traveling under China’s 240-hour Visa-Free Transit (TWOV) policy.”</em></li><li><strong>Full step-by-step walkthrough:</strong> Read our <a href="../guides/us-240-hour-transit-china/">US 240-Hour Visa-Free Transit Guide</a> or <a href="../guides/10-day-china-itinerary-240-hour-transit/">10-Day China 240h Itinerary</a>.</li></ul>',
+  '</article>',
+  sourcePanel([
+    ['NIA 240-hour transit official rules', sources.transit],
+    ['65 designated ports & 24 areas', sources.ports],
+    ['30-day unilateral waiver (through 2028)', sources.extension],
+    ['56 passport visa guides', '../visa-free/'],
+    ['US 240h transit step-by-step guide', '../guides/us-240-hour-transit-china/']
+  ]),
+  '</div></section>'
+].join('\n');
+urls.push('/240-hour-transit-checker/');
+writePage('240-hour-transit-checker/index.html', page({
+  title: 'China 240-Hour Transit Compliance Checker (A → China → B) | ChinaGoKit',
+  description: 'Free interactive China 240-hour visa-free transit compliance checker. Audit your passport, A→China→B flights, 65 NIA ports, 24 provinces, and exact midnight exit deadline.',
+  url: '/240-hour-transit-checker/', base: '../', body: transitCheckerBody, faqs: transitCheckerFaq, esim: 'airalo',
+  ogImage: 'images/china-airport-transit.webp',
+  ogImageAlt: 'Sculptural modern Chinese international airport terminal bathed in warm morning light',
+  extraScripts: ['data.js', 'transit-tool.js']
+}));
 urls.push('/guides/');
 writePage('guides/index.html', page({
   title: 'China Travel Guides 2026–2027: eSIM, 240h Transit & Alipay | ChinaGoKit',
@@ -334,7 +390,7 @@ index = replaceBlock(index, 'home-faq', faqDetails(homeFaq));
 index = replaceBlock(index, 'home-faq-json', faqJson(homeFaq));
 writePage('index.html', index);
 
-const totalPages = 58 + 1 + seoArticles.length;
+const totalPages = 58 + 2 + seoArticles.length;
 assert.equal(new Set(urls).size, totalPages);
 writePage('sitemap.xml', [
   '<?xml version="1.0" encoding="UTF-8"?>',

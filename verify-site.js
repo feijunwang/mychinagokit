@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const { existsSync, readFileSync, readdirSync } = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
-const { assessVisa, estimateBudget, guides, paymentFee } = require('./data.js');
+const { assessVisa, assessTransit240, compute240Window, estimateBudget, guides, paymentFee } = require('./data.js');
 const { seoArticles } = require('./guides-content.js');
 
 const root = __dirname;
@@ -17,6 +17,7 @@ const expected = [
   '/',
   '/visa-free/',
   ...guides.map(guide => '/visa-free/' + guide.slug + '/'),
+  '/240-hour-transit-checker/',
   '/guides/',
   ...seoArticles.map(article => '/guides/' + article.slug + '/')
 ];
@@ -73,5 +74,19 @@ assert.equal(assessVisa('FR', 7, 'return', 'restricted'), 'restricted');
 assert.deepEqual(estimateBudget(3, 3, 'mid', 2).items.map(([, amount]) => amount), [3120, 1440, 2280, 495, 720, 255]);
 assert.equal(estimateBudget(3, 3, 'mid', 2).total, 8310);
 assert.deepEqual([0, 199.99, 200, 200.01, 250, 1000].map(paymentFee), [0, 0, 0, 6, 7.5, 30]);
+
+// 240-hour transit compliance engine tests
+assert.equal(compute240Window('2027-05-01', '2027-05-11').valid, true);
+assert.equal(compute240Window('2027-05-01', '2027-05-12').valid, false);
+assert.equal(compute240Window('2027-05-01', '2027-05-12').overBy, 1);
+assert.equal(compute240Window('2027-05-10', '2027-05-05').reason, 'reversed');
+assert.equal(assessTransit240({ passport: 'US', origin: 'US', onward: 'JP', entryPort: 'PVG', exitPort: 'PVG', arrivalDate: '2027-05-01', departureDate: '2027-05-09', areas: ['shanghai'] }).status, 'pass');
+assert.equal(assessTransit240({ passport: 'US', origin: 'US', onward: 'US', entryPort: 'PEK', exitPort: 'PEK', arrivalDate: '2027-05-01', departureDate: '2027-05-08', areas: ['beijing'] }).status, 'fail');
+assert.equal(assessTransit240({ passport: 'US', origin: 'HK', onward: 'US', entryPort: 'PVG', exitPort: 'PVG', arrivalDate: '2027-05-01', departureDate: '2027-05-10', areas: ['shanghai', 'jiangsu'] }).status, 'pass');
+assert.equal(assessTransit240({ passport: 'US', origin: 'US', onward: 'KR', entryPort: 'PEK', exitPort: 'PVG', arrivalDate: '2027-05-01', departureDate: '2027-05-11', areas: ['beijing', 'shaanxi', 'shanghai'] }).status, 'pass');
+assert.equal(assessTransit240({ passport: 'US', origin: 'US', onward: 'JP', entryPort: 'PEK', exitPort: 'PEK', arrivalDate: '2027-05-01', departureDate: '2027-05-08', areas: ['beijing', 'tibet'] }).status, 'fail');
+assert.equal(assessTransit240({ passport: 'US', origin: 'US', onward: 'JP', entryPort: 'OTHER_NON_PORT', exitPort: 'PVG', arrivalDate: '2027-05-01', departureDate: '2027-05-08', areas: ['shanghai'] }).status, 'fail');
+assert.equal(assessTransit240({ passport: 'US', origin: 'US', onward: 'JP', entryPort: 'PVG', exitPort: 'PVG', arrivalDate: '2027-05-01', departureDate: '2027-05-08', areas: ['shanghai'], confirmedTicket: false }).status, 'warn');
+assert.equal(assessTransit240({ passport: 'GB', origin: 'GB', onward: 'GB', entryPort: 'PEK', exitPort: 'PEK', arrivalDate: '2027-05-01', departureDate: '2027-05-10', areas: ['beijing'] }).status, 'bonus30');
 
 console.log('Checked ' + rootScripts.length + ' JS files, ' + totalPages + ' unique pages, local links, FAQ schema, policy cases, budget and both sides of the ¥200 threshold.');

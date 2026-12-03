@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="data.js" defer></script>
   <script src="affiliates.js" defer></script>
+  <script src="transit-tool.js" defer></script>
   <script src="app.js" defer></script>
   <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
     (function () {
@@ -41,6 +42,7 @@
     <a class="wordmark" href="./"><img src="favicon.svg" width="36" height="36" alt="">ChinaGoKit</a>
     <nav aria-label="Main navigation">
       <a href="#visa">Travel tools</a>
+      <a href="240-hour-transit-checker/">240h Checker</a>
       <a href="visa-free/">Visa guides</a>
       <a href="guides/">Guides</a>
       <a class="nav-accent" href="#essentials">Trip essentials <span aria-hidden="true">↗</span></a>
@@ -68,6 +70,7 @@
     </div>
     <nav class="tool-tabs" aria-label="Travel tools" role="tablist">
       <a href="#visa" id="tab-visa" role="tab" aria-selected="true" aria-controls="visa"><span aria-hidden="true">↗</span> Visa checker</a>
+      <a href="#transit" id="tab-transit" role="tab" aria-selected="false" aria-controls="transit" tabindex="-1"><span aria-hidden="true">✈</span> 240h Transit</a>
       <a href="#cards" id="tab-cards" role="tab" aria-selected="false" aria-controls="cards" tabindex="-1"><span aria-hidden="true">文</span> Chinese cards</a>
       <a href="#budget" id="tab-budget" role="tab" aria-selected="false" aria-controls="budget" tabindex="-1"><span aria-hidden="true">¥</span> Budget &amp; fees</a>
     </nav>
@@ -106,6 +109,15 @@
         </div>
       </div>
       <p class="fineprint">This is general travel information. Your airline and Chinese border authorities can confirm your specific itinerary. <a href="tel:+8612367">NIA 24-hour hotline +86-12367</a> · <a href="visa-free/">Official sources and country guides</a></p>
+    </section>
+
+    <section class="tool-panel" id="transit" role="tabpanel" aria-labelledby="tab-transit" tabindex="0" hidden>
+      <div class="tool-heading">
+        <h3>China 240-Hour Transit Compliance Checker (A → China → B)</h3>
+        <p>Audit your exact flight legs, 65 designated ports, 24 permitted provinces, and exact midnight-clock exit deadline before airlines check Timatic.</p>
+      </div>
+      <div data-transit-checker></div>
+      <p class="fineprint">Want a direct shareable link or full rules cheat sheet? Open the standalone <a href="240-hour-transit-checker/">240-Hour Transit Compliance Checker page ↗</a> · Confirm final boarding rules with your airline and <a href="tel:+8612367">NIA +86-12367</a>.</p>
     </section>
 
     <section class="tool-panel" id="cards" role="tabpanel" aria-labelledby="tab-cards" tabindex="0" hidden>
