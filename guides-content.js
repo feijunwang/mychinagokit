@@ -103,6 +103,7 @@ const seoArticles = [
     <p>Check device compatibility and install over home Wi-Fi so Alipay, maps and ride-hailing work the moment you clear immigration.</p>
     <div class="button-row">
       <a class="button primary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Check Airalo China eSIM ↗</a>
+      <a class="button secondary" data-aff-link="esimSaily" href="https://saily.tp.st/HGumFPmD">Check Saily eSIM (by NordVPN) ↗</a>
       <a class="button secondary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Check Yesim Unlimited eSIM ↗</a>
     </div>
   </div>
@@ -2297,9 +2298,9 @@ const seoArticles = [
     <h4>Pre-book English airport transfers or stay connected at arrivals</h4>
     <p>If landing after midnight with family or large luggage, pre-arranged English pickup removes every bit of guesswork.</p>
     <div class="button-row">
-      <a class="button primary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Install China eSIM Before Flying ↗</a>
+      <a class="button primary" data-aff-link="welcomePickups" href="https://tp.st/chh4q7k3">Book English Airport Pickup (Welcome Pickups) ↗</a>
+      <a class="button secondary" data-aff-link="esimSaily" href="https://saily.tp.st/HGumFPmD">Install Saily China eSIM ↗</a>
       <a class="button secondary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Check Airport Transfers on Klook ↗</a>
-      <a class="button secondary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Book Connecting Bullet Trains ↗</a>
     </div>
   </div>
 

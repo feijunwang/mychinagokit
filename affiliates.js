@@ -33,6 +33,24 @@ const affiliates = {
     name: 'Klook China Attractions',
     url: 'https://klook.tp.st/ozrgeXGw',
     sponsored: true
+  },
+  // 5. Saily 中国免翻墙 eSIM（NordVPN 旗下，15% 佣金 ✅ 已开通！）
+  esimSaily: {
+    name: 'Saily China eSIM (by NordVPN)',
+    url: 'https://saily.tp.st/HGumFPmD',
+    sponsored: true
+  },
+  // 6. Welcome Pickups 英文举牌接机（8%–9% 佣金，45天 Cookie ✅ 已开通！）
+  welcomePickups: {
+    name: 'Welcome Pickups Airport Transfers',
+    url: 'https://tp.st/chh4q7k3',
+    sponsored: true
+  },
+  // 7. Aviasales 国际中转机票比价（40% 收益分成 ✅ 已开通！）
+  aviasalesFlights: {
+    name: 'Aviasales Multi-City Flights',
+    url: 'https://aviasales.tp.st/voKho7o0',
+    sponsored: true
   }
 };
 

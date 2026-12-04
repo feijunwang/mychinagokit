@@ -338,9 +338,10 @@
       ctaBox.append(el('p', 'Keep Google & WhatsApp working without a VPN, book intercity bullet trains, and reserve top sights ahead:', 'fineprint'));
       const ctaRow = el('div', undefined, 'button-row');
       ctaRow.append(
-        affLink('esimAiralo', 'https://www.airalo.com/china-esim', 'Airalo China eSIM ↗', 'button primary'),
-        affLink('esimHolafly', 'https://yesim.app/', 'Yesim Unlimited eSIM ↗', 'button secondary'),
-        affLink('tripTrains', 'https://www.trip.com/trains/china/', 'China Trains ↗', 'button secondary'),
+        affLink('aviasalesFlights', 'https://www.aviasales.com/', 'Compare Transit Flights ↗', 'button primary'),
+        affLink('esimAiralo', 'https://www.airalo.com/china-esim', 'Airalo eSIM ↗', 'button secondary'),
+        affLink('esimSaily', 'https://saily.com/esim-china/', 'Saily eSIM (NordVPN) ↗', 'button secondary'),
+        affLink('esimHolafly', 'https://yesim.app/', 'Yesim Unlimited ↗', 'button secondary'),
         affLink('klookTours', 'https://www.klook.com/', 'Klook Tickets ↗', 'button secondary')
       );
       ctaBox.append(ctaRow);

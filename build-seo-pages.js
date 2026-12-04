@@ -46,7 +46,7 @@ function countryLink(guide, prefix) {
     escape(passportName(guide.code)) + ' <span aria-hidden="true">↗</span></a>';
 }
 
-const assetVer = '20261204a';
+const assetVer = '20261204b';
 function page({ title, description, url, base, body, faqs, esim = 'airalo', ogImage = 'great-wall.webp', ogImageAlt = 'A Great Wall watchtower among misty mountains', extraScripts = [] }) {
   return [
     '<!doctype html>',

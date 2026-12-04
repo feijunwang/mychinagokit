@@ -191,8 +191,9 @@
 
       ctas.replaceChildren(
         affiliateLink('esimAiralo', 'https://www.airalo.com/china-esim', 'Airalo China eSIM →', !incompatible && !unlimited),
+        affiliateLink('esimSaily', 'https://saily.com/esim-china/', 'Saily eSIM (by NordVPN) →', false),
         affiliateLink('esimHolafly', 'https://yesim.app/', 'Yesim Unlimited eSIM →', !incompatible && unlimited),
-        affiliateLink('tripTrains', 'https://www.trip.com/trains/china/', 'China Trains →', incompatible),
+        affiliateLink('welcomePickups', 'https://www.welcomepickups.com/', 'Airport Pickup →', incompatible),
         affiliateLink('klookTours', 'https://www.klook.com/', 'Klook Tickets →', false)
       );
     }
