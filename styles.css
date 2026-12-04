@@ -303,6 +303,26 @@ input[type="range"] { display: block; width: 100%; margin: .5rem 0 .15rem; accen
 .itinerary-cta { margin-top: 1.4rem; background: #f6efe3; border-left: 4px solid var(--red); }
 .itinerary-cta .button-row { margin-top: .65rem; }
 
+/* China Ready Score & eSIM Recommender */
+[data-ready-checker] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; align-items: start; }
+.tool-card { background: var(--white); border: 1px solid var(--gold-line); border-top: 3px solid var(--red); border-radius: 8px; padding: 1.25rem; display: grid; gap: .75rem; }
+.tool-card h2 { font-size: clamp(1.35rem, 2.2vw, 1.75rem); }
+.ready-score-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+.ready-score-value { font: 700 clamp(2rem, 4vw, 2.75rem)/1 var(--serif); color: var(--red-dark); }
+.status-badge { padding: .28rem .65rem; border-radius: 999px; font-size: .8rem; font-weight: 700; background: #f5ede0; color: var(--ink); border: 1px solid var(--gold-line); }
+.status-badge[data-tone="positive"] { background: var(--jade-wash); color: var(--jade); border-color: #b7d7c7; }
+.status-badge[data-tone="warn"] { background: var(--gold-wash); color: var(--gold-ink); border-color: #e4bf6a; }
+.ready-bar { height: 10px; border-radius: 999px; background: #ece3d5; overflow: hidden; border: 1px solid var(--rule); }
+.ready-bar-fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--red), var(--gold), var(--jade)); transition: width .25s ease; }
+.ready-checklist { display: grid; gap: .45rem; }
+.ready-check-item { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding: .5rem .6rem; border: 1px solid var(--rule); border-radius: 6px; background: #faf6ee; }
+.ready-check-item label { display: flex; align-items: center; gap: .5rem; font-size: .86rem; cursor: pointer; }
+.ready-item-link { white-space: nowrap; font-size: .78rem; }
+.ready-reset { justify-self: start; padding: .42rem .75rem; min-height: 36px; font-size: .8rem; }
+.ready-fields { display: grid; gap: .75rem; }
+.ready-fields .field { display: block; font-size: .86rem; font-weight: 700; }
+.ready-affiliates { margin-top: .5rem; }
+
 .result-card > * + * { margin-top: .54rem; }
 .result-card > a { display: inline-block; margin-right: .7rem; }
 .text-link { font-size: .85rem; font-weight: 720; }
@@ -475,7 +495,7 @@ input[type="radio"], input[type="checkbox"] { accent-color: var(--jade); margin:
 @media (max-width: 760px) {
   .hero { gap: 1.3rem; padding-block: 1.95rem 2.3rem; }
   .hero h1 { font-size: clamp(3rem, 8vw, 5rem); }
-  .tool-split, .guide-body, .itinerary-planner-grid, .itinerary-day-grid { grid-template-columns: minmax(0, 1fr); }
+  .tool-split, .guide-body, .itinerary-planner-grid, .itinerary-day-grid, [data-ready-checker] { grid-template-columns: minmax(0, 1fr); }
   .guide-cards-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 560px) {

@@ -2019,7 +2019,7 @@ const seoArticles = [
     <li><strong>Dream Ice and Snow Pavilion (梦幻冰雪馆):</strong> A separate, climate-controlled <em>indoor</em> ice hall designed for year-round viewing or warming up. Treat it as an optional backup on brutally windy days—never as a substitute for the main outdoor evening ticket.</li>
   </ul>
   <div class="callout warn">
-    <strong>Verify seasonal opening dates:</strong> Outdoor opening typically lands around mid-December (often around December 17, depending on Songhua River ice harvesting temperatures). Always confirm the current season’s official opening calendar before locking non-refundable flights.
+    <strong>December 2026 official ticket update:</strong> For the 28th Harbin Ice and Snow World season, park authorities announced on December 4, 2026 that standard adult admission remains <strong>¥328</strong>, with official presale opening <strong>December 6 at 09:00 Beijing time</strong> for visit dates starting <strong>December 24 onward</strong>. The exact mid-December opening day is announced separately based on Songhua River ice conditions—always verify before booking non-refundable flights.
   </div>
 
   <h2 id="klook-vs-trip">2. Klook vs. Trip.com: Booking Tickets &amp; Warm Hotels</h2>
@@ -2601,6 +2601,254 @@ const seoArticles = [
 
   <h2 id="route-tips">4. Seamless Hong Kong ↔ Shenzhen ↔ Guangzhou Connections</h2>
   <p>Remember that <strong>Hong Kong SAR counts as a separate third region</strong> for China’s 240-hour visa-free transit policy! Combining a flight into Guangzhou or Shanghai with an exit via Hong Kong West Kowloon High-Speed Rail or ferry is one of the smartest ways to structure a business-and-culture trip (<a href="../../240-hour-transit-checker/">audit your exact itinerary here</a>).</p>
+</article>`
+  },
+  {
+    slug: 'foshan-furniture-zhongshan-lighting-guangdong-guide',
+    category: 'Trade & Specialty Hubs',
+    readTime: '8 min read',
+    esim: 'holafly',
+    heroImage: 'images/china-cafe-pay.webp',
+    heroAlt: 'Warm sunlit modern Chinese interior design space with refined architectural furnishings',
+    heroCaption: 'Guangdong Design & Manufacturing Belt · Foshan Furniture Malls, Zhongshan Guzhen Lighting & Dongguan Studios',
+    title: 'Foshan Furniture, Zhongshan Guzhen Lighting & Dongguan Guide (2027)',
+    metaTitle: 'Foshan Furniture, Zhongshan Lighting & Dongguan Guide (2027) | ChinaGoKit',
+    description: 'How international interior designers, home builders and buyers visit Foshan Louvre Furniture Mall, Zhongshan Guzhen Lighting Capital and Dongguan factories from Guangzhou or Hong Kong.',
+    heroHeadline: 'Foshan Furniture &amp; <em>Zhongshan Lighting Guide.</em>',
+    heroSummary: 'Just 30–60 minutes from Guangzhou South sits Foshan’s Lecong furniture corridor and Zhongshan’s Guzhen lighting capital—how to reach them cleanly without getting lost on last-mile transfers.',
+    ctaPrimary: { label: 'Check Business Visa-Free Entry ↓', href: '../../#visa' },
+    ctaSecondary: { label: 'Book Guangdong Trains ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    toc: [
+      ['#foshan-furniture', 'Foshan Lecong & Louvre Furniture Exhibition Center'],
+      ['#zhongshan-lighting', 'Zhongshan Guzhen: China’s Lighting Capital (get off at Guzhen Station!)'],
+      ['#dongguan-toys', 'Dongguan designer toys & manufacturing visits'],
+      ['#gba-logistics', 'Guangzhou / Hong Kong base & shipping tips']
+    ],
+    sources: [
+      ['Guangzhou Canton Fair & Shenzhen Huaqiangbei Guide', '../guangzhou-canton-fair-shenzhen-huaqiangbei-jingdezhen/'],
+      ['ChinaGoKit Offline Chinese Taxi Card Tool', '../../#cards'],
+      ['China High-Speed Train Guide for Foreigners', '../china-high-speed-train-foreigners/']
+    ],
+    faqs: [
+      ['How do foreigners get from Guangzhou to Foshan Louvre Furniture Mall?', 'Per Louvre Furniture Exhibition Center’s transport guidance, driving takes roughly 30 minutes from Foshan West Railway Station, ~45 minutes from Guangzhou South Railway Station, and ~60 minutes from Guangzhou Baiyun Airport (there is no direct subway to the Lecong furniture strip, so Didi/taxi or official shuttle is best).'],
+      ['Which train station should I use for Zhongshan Guzhen Lighting Market?', 'Book your intercity train directly to Guzhen Station (古镇站), NOT Zhongshan North Station—Guzhen Station puts you right beside the lighting malls (Star Alliance, Huayi Plaza and Lihe Lighting Expo) instead of an extra cross-town taxi ride.'],
+      ['Can I walk into Dongguan designer-toy or electronics factories without an appointment?', 'No—most Dongguan factories and studios require advance appointments through suppliers or sourcing agents. Plan visits at least 1–2 weeks ahead and verify factory addresses in Chinese before booking Didi rides.'],
+      ['Can overseas homeowners buy furniture for a single villa or apartment in Foshan?', 'Yes! Foshan’s Louvre Mall and surrounding Lecong showrooms serve both retail villa buyers and hotel developers, and local freight forwarders handle consolidation and sea shipping (confirm voltage specs for lighting and customs duties in your home country).']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="foshan-furniture">1. Foshan Lecong &amp; Louvre International Furniture Exhibition Center</h2>
+  <p>Running for miles along Foshan’s Lecong corridor, <strong>Foshan (佛山)</strong> is China’s undisputed capital of furniture, ceramics and home building materials. The centerpiece <strong>Louvre International Furniture Exhibition Center (罗浮宫国际家具博览中心)</strong> blends museum-grade architectural atriums with thousands of contemporary, Italian-inspired and modern-Chinese furniture showrooms.</p>
+  <ul>
+    <li><strong>Getting there smoothly:</strong> No subway stops directly at Lecong’s furniture strip. Expect ~30 minutes by Didi/taxi from <strong>Foshan West Station</strong>, ~45 minutes from <strong>Guangzhou South Station</strong>, or ~60 minutes from <strong>Guangzhou Baiyun Airport</strong> (official airport shuttle routes also run—check current schedules before arrival).</li>
+    <li><strong>Carry room measurements &amp; floor plans:</strong> Bring exact dimensions in centimeters, fabric preferences and photos on your tablet so showroom reps can quote lead times accurately.</li>
+  </ul>
+
+  <h2 id="zhongshan-lighting">2. Zhongshan Guzhen (古镇): The Lighting Capital of China</h2>
+  <p>South of Foshan lies <strong>Guzhen Town</strong> in Zhongshan—home to massive lighting plazas like <strong>Star Alliance Global Lighting Center (星光联盟)</strong> and <strong>Huayi Plaza</strong> covering chandeliers, architectural LEDs and smart home fixtures.</p>
+  <div class="callout positive">
+    <strong>Station pro-tip:</strong> Always book intercity trains from Guangzhou South directly to <strong>Guzhen Station (古镇站)</strong>—do NOT get off at Zhongshan North Station, which is much farther from the lighting district. And verify <strong>110V vs. 220V</strong> and UL/CE certification requirements before ordering fixtures for the US, Australia or Europe!
+  </div>
+
+  <div class="inline-cta">
+    <p class="eyebrow">GREATER BAY BUYER ESSENTIALS</p>
+    <h4>Stay online across showrooms &amp; book Guangzhou / Foshan stays</h4>
+    <p>Share showroom photos over WhatsApp/Gmail without VPN drops and save Chinese mall addresses offline for Didi drivers.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Get Unlimited Business eSIM ↗</a>
+      <a class="button secondary" data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Browse Guangzhou &amp; Foshan Hotels ↗</a>
+      <a class="button secondary" href="../../#cards">Make Offline Taxi Card ↗</a>
+    </div>
+  </div>
+
+  <h2 id="dongguan-toys">3. Dongguan: Designer Toys, Apparel &amp; Precision Manufacturing</h2>
+  <p>Between Guangzhou and Shenzhen sits <strong>Dongguan (东莞)</strong>, famous today for designer art toys (潮玩), consumer hardware and apparel workshops. Unlike walk-in wholesale malls in Yiwu or Foshan, Dongguan is factory-driven—always pre-schedule appointments with suppliers on WeChat before commuting via intercity rail or Didi.</p>
+
+  <h2 id="gba-logistics">4. Smart Base &amp; Multi-City Logistics</h2>
+  <p>Most first-time buyers base themselves in <strong>Guangzhou (Zhujiang New Town or near Guangzhou South)</strong> or <strong>Foshan Zumiao</strong>, doing easy day trips to Lecong, Guzhen and Shenzhen Huaqiangbei (<a href="../guangzhou-canton-fair-shenzhen-huaqiangbei-jingdezhen/">see our Canton Fair &amp; Huaqiangbei guide</a>).</p>
+</article>`
+  },
+  {
+    slug: 'fujian-tea-dehua-porcelain-quanzhou-guide',
+    category: 'Trade & Specialty Hubs',
+    readTime: '8 min read',
+    esim: 'airalo',
+    heroImage: 'images/china-tea-culture.webp',
+    heroAlt: 'Handcrafted Chinese porcelain tea cups and warm oolong tea service in a serene courtyard',
+    heroCaption: 'Fujian Tea, White Porcelain & Maritime Silk Road · Wuyi Mountain, Dehua & UNESCO Quanzhou',
+    title: 'Fujian Tea, Dehua White Porcelain & Quanzhou Guide (2027)',
+    metaTitle: 'Fujian Tea, Dehua Porcelain & Quanzhou UNESCO Guide (2027) | ChinaGoKit',
+    description: 'Explore Fujian’s iconic specialty crafts and Maritime Silk Road heritage by bullet train: Wuyi Mountain rock tea, Dehua Blanc de Chine white porcelain, and UNESCO Quanzhou.',
+    heroHeadline: 'Fujian Tea, Dehua Porcelain <em>&amp; Quanzhou Guide.</em>',
+    heroSummary: 'From misty Wuyi Mountain cliffside oolong teas and Dehua’s luminous white porcelain studios to Quanzhou’s UNESCO Maritime Silk Road temples and coastal footwear hubs.',
+    ctaPrimary: { label: 'Book Fujian Bullet Trains ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    ctaSecondary: { label: 'Plan a 10-Day China Route ↓', href: '../../china-itinerary-planner/' },
+    toc: [
+      ['#wuyi-tea', 'Wuyi Mountain & Anxi: rock oolong tea without tourist traps'],
+      ['#dehua-porcelain', 'Dehua: the world capital of luminous white porcelain (Blanc de Chine)'],
+      ['#quanzhou-unesco', 'Quanzhou: UNESCO Maritime Silk Road & Jinjiang/Shishi apparel hubs'],
+      ['#fujian-rail', 'Connecting Xiamen, Quanzhou, Dehua & Wuyishan by rail']
+    ],
+    sources: [
+      ['China Tea Houses, Nightlife & Shopping Guide', '../china-tea-nightlife-shopping-experiences/'],
+      ['12 Iconic UNESCO Heritage Sites in China', '../top-historic-landmarks-china-unesco/'],
+      ['ChinaGoKit 240-Hour Transit Compliance Checker', '../../240-hour-transit-checker/']
+    ],
+    faqs: [
+      ['Which high-speed train station is closest to Wuyi Mountain?', 'Book trains to Wuyishan North Station (武夷山北站) or Nanping City Station (confirm bus/Didi transfer time to the scenic resort area in Sangu Resort).'],
+      ['How do I avoid overpaying for fake "Da Hong Pao" tea in Wuyi Mountain?', 'Never buy pricey "ancient mother-tree Da Hong Pao" from street touts—the original mother bushes are protected and not commercially harvested. Taste multiple roasted oolongs (Rougui, Shuixian, blended Da Hong Pao) in calm family tea rooms and only buy what you genuinely enjoy tasting.'],
+      ['Does Dehua Porcelain Town have a railway station?', 'Yes! Dehua is connected via Dehua Railway Station (德化站) on the Xingquan railway line, making it accessible from Quanzhou and Xiamen alongside highway transfers.'],
+      ['Why is Quanzhou on the UNESCO World Heritage list?', 'Inscribed in 2021 (UNESCO #1561), Quanzhou was one of the world’s busiest medieval Maritime Silk Road ports during the Song and Yuan dynasties—preserving Kaiyuan Temple’s twin stone pagodas, one of China’s oldest mosques (Qingjing Mosque), and ancient stone bridges side by side.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="wuyi-tea">1. Wuyi Mountain (武夷山) &amp; Anxi: Oolong Tea Country</h2>
+  <p>Fujian Province is the spiritual home of roasted oolong and white teas. High in northern Fujian’s dramatic red-sandstone cliffs, <strong>Wuyi Mountain</strong> produces mineral-rich <em>Wuyi Rock Tea (岩茶)</em> such as Cinnamon (<em>Rougui</em>) and Narcissus (<em>Shuixian</em>), while southern Fujian’s <strong>Anxi</strong> produces fragrant <em>Tieguanyin</em>.</p>
+  <div class="callout warn">
+    <strong>Tea-buying tip:</strong> Skip aggressive scenic-gate tea touts claiming “rare imperial mother-tree Da Hong Pao.” Sit down at reputable family tea studios in Sangu Resort, taste before buying, and ask clearly for the price per 50g or 250g tin before committing.
+  </div>
+
+  <h2 id="dehua-porcelain">2. Dehua (德化): Capital of Luminous White Porcelain</h2>
+  <p>While Jingdezhen is famed for blue-and-white and contemporary art ceramics, Fujian’s <strong>Dehua County</strong> has produced silky, ivory-toned <strong>Blanc de Chine (中国白)</strong> white porcelain since the Song Dynasty—supplying fine teaware, figurines and export tableware worldwide. Accessible via <strong>Dehua Railway Station (德化站)</strong> or a scenic drive from Quanzhou, it is a dream stop for tea-set lovers and tabletop buyers.</p>
+
+  <h2 id="quanzhou-unesco">3. Quanzhou (泉州): UNESCO Maritime Silk Road &amp; Modern Apparel</h2>
+  <p>Designated a <strong>UNESCO World Heritage serial site in 2021</strong>, Quanzhou’s old city (West Street, Kaiyuan Temple, Qingjing Mosque and Luoyang Bridge) radiates warm Minnan red-brick charm and incredible street snacks. Just outside the historic center, neighboring <strong>Jinjiang</strong> and <strong>Shishi</strong> form one of China’s biggest sportswear, footwear and menswear manufacturing clusters, with dedicated foreign-buyer trade centers.</p>
+
+  <div class="inline-cta">
+    <p class="eyebrow">FUJIAN RAIL &amp; STAY ESSENTIALS</p>
+    <h4>Connect Xiamen, Quanzhou &amp; Wuyi Mountain smoothly</h4>
+    <p>Fujian is fully included in China’s 240-hour visa-free transit provinces (enter via Xiamen XMN or Fuzhou FOC).</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Book Fujian Bullet Trains ↗</a>
+      <a class="button secondary" data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Browse Xiamen &amp; Quanzhou Hotels ↗</a>
+      <a class="button secondary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Get China eSIM ↗</a>
+    </div>
+  </div>
+
+  <h2 id="fujian-rail">4. Easy 5-Day Fujian Rail Loop</h2>
+  <p>Fly into <strong>Xiamen (XMN)</strong> (enjoy Gulangyu Island) → 25-min bullet train to <strong>Quanzhou</strong> (2 nights for UNESCO old town + optional Dehua porcelain day trip) → high-speed rail north to <strong>Wuyishan North</strong> (2 nights for bamboo rafting on Nine-Bend Stream and cliffside tea tastings).</p>
+</article>`
+  },
+  {
+    slug: 'yunnan-coffee-dali-lijiang-shangri-la-guide',
+    category: 'Specialty & Slow Travel',
+    readTime: '9 min read',
+    esim: 'airalo',
+    heroImage: 'images/guilin-li-river.webp',
+    heroAlt: 'Misty emerald mountains and peaceful morning valley reflecting China’s southwestern natural beauty',
+    heroCaption: 'Yunnan Specialty Coffee & Highland Slow Travel · Pu’er Coffee Estates, Dali, Lijiang & Shangri-La',
+    title: 'Yunnan Coffee Estates, Dali, Lijiang & Shangri-La Guide (2027)',
+    metaTitle: 'Yunnan Coffee Farms, Dali, Lijiang & Shangri-La Guide (2027) | ChinaGoKit',
+    description: 'Discover China’s booming specialty coffee region in Pu’er and Baoshan alongside a paced bullet-train route through Dali, Lijiang and Shangri-La—with real rail times and altitude tips.',
+    heroHeadline: 'Yunnan Coffee &amp; <em>Dali–Lijiang–Shangri-La.</em>',
+    heroSummary: 'How to visit China’s highland Arabica coffee estates in Pu’er and Baoshan, ride the scenic Lijiang–Shangri-La railway, and pace southwestern Yunnan without altitude sickness or transit burnout.',
+    ctaPrimary: { label: 'Book Yunnan Bullet Trains ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    ctaSecondary: { label: 'Check 240h Yunnan Areas ↓', href: '../../240-hour-transit-checker/' },
+    toc: [
+      ['#yunnan-coffee', 'Pu’er & Baoshan: China’s specialty Arabica coffee estates'],
+      ['#dali-lijiang-shangrila', 'Dali → Lijiang → Shangri-La by high-speed train'],
+      ['#altitude-pacing', 'Pacing rule & Shangri-La altitude safety'],
+      ['#yunnan-240h', '240-hour transit area note for Yunnan']
+    ],
+    sources: [
+      ['ChinaGoKit 240-Hour Transit Compliance Checker', '../../240-hour-transit-checker/'],
+      ['China Itinerary & Budget Planner', '../../china-itinerary-planner/'],
+      ['China Safety & Everyday Health Guide', '../is-china-safe-for-tourists-2027/']
+    ],
+    faqs: [
+      ['When is the best season to visit Yunnan coffee estates in Pu’er or Baoshan?', 'Coffee cherry harvest and processing typically peak during the dry winter months (roughly November through February/March). Always contact estate roasteries in advance to reserve farm tours and cuppings—most working estates are not casual walk-in cafes.'],
+      ['How long is the train from Lijiang to Shangri-La?', 'The scenic Lijiang–Shangri-La railway takes roughly 1 hour 10 minutes to nearly 2 hours depending on the specific train service (check live timetables on Trip.com or 12306).'],
+      ['Can I squeeze Pu’er coffee estates AND Dali, Lijiang and Shangri-La into one short week?', 'No—Yunnan is huge and mountainous! Pu’er sits far south of Kunming while Dali/Lijiang/Shangri-La stretch far northwest. Give Yunnan at least 8–10 days if combining Kunming + northwest highlands, or 12+ days if also heading south to Pu’er/Xishuangbanna.'],
+      ['Is Shangri-La covered under Yunnan’s 240-hour visa-free transit areas?', 'Check carefully! Yunnan’s 240-hour permitted zone covers 9 designated prefectures/cities (including Kunming, Lijiang, Dali, Yuxi, Pu’er, Chuxiong, Honghe, Wenshan and Xishuangbanna), while Diqing (Shangri-La) is NOT always listed among the 9—use a 30-day national visa-free passport or regular visa if heading to Shangri-La.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="yunnan-coffee">1. Pu’er &amp; Baoshan: China’s Specialty Arabica Coffee Boom</h2>
+  <p>Most Western travelers know Yunnan for aged Pu’er tea, yet the province now produces over 95% of China’s Arabica coffee—and a new generation of micro-lot farms in <strong>Pu’er (普洱)</strong> and <strong>Baoshan (保山)</strong> is winning international cupping awards for washed, honey and anaerobic coffees.</p>
+  <ul>
+    <li><strong>Book estate visits ahead:</strong> Specialty estates near Pu’er (reachable via Kunming on the China–Laos Railway!) and Baoshan’s Lujiangba valley require advance WeChat or agency reservations, especially during the <strong>winter harvest season</strong>.</li>
+    <li><strong>Do not cram north and south into one weekend:</strong> Pu’er lies south of Kunming, whereas Dali and Lijiang lie northwest—pick one region per short trip or budget 10–14 days for both.</li>
+  </ul>
+
+  <h2 id="dali-lijiang-shangrila">2. The Classic Northwest Highland Rail Spine: Kunming → Dali → Lijiang → Shangri-La</h2>
+  <ul>
+    <li><strong>Kunming → Dali:</strong> ~2 hours by bullet train. Slow down beside Erhai Lake, explore Xizhou Bai villages and sample local Yunnan pour-over cafes.</li>
+    <li><strong>Dali → Lijiang:</strong> ~2 hours by rail. Base near quieter Shuhe or Baisha Old Town for snow-capped Jade Dragon Snow Mountain views.</li>
+    <li><strong>Lijiang → Shangri-La:</strong> The dramatic mountain railway connects Lijiang to <strong>Shangri-La</strong> in roughly <strong>1h 10m–2h</strong> (check live 12306/Trip.com schedules)—opening up Songzanlin Monastery and Tibetan plateau scenery.</li>
+  </ul>
+
+  <div class="callout warn">
+    <strong>Altitude &amp; 240-hour check:</strong> Shangri-La sits around 3,200+ meters—ascend gradually via Dali (1,970m) and Lijiang (2,400m), hydrate well, and avoid heavy exertion on Night 1. Also note that if you are using the <strong>240-hour visa-free transit</strong> (rather than a 30-day visa-free passport), stick strictly to Yunnan’s 9 officially listed areas (Kunming, Dali, Lijiang, Pu’er, Xishuangbanna, etc.).
+  </div>
+
+  <div class="inline-cta">
+    <p class="eyebrow">YUNNAN HIGHLAND ESSENTIALS</p>
+    <h4>Reserve Yunnan trains, boutique courtyards &amp; mountain eSIM coverage</h4>
+    <p>Book Kunming–Dali–Lijiang–Shangri-La seats ahead during holidays and keep reliable data across highland valleys.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Book Yunnan Bullet Trains ↗</a>
+      <a class="button secondary" data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Browse Dali &amp; Lijiang Stays ↗</a>
+      <a class="button secondary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Explore Yunnan Day Trips ↗</a>
+    </div>
+  </div>
+</article>`
+  },
+  {
+    slug: 'shandong-qingdao-beer-yantai-wine-weifang-guide',
+    category: 'Trade & Specialty Hubs',
+    readTime: '8 min read',
+    esim: 'airalo',
+    heroImage: 'images/china-night-safety.webp',
+    heroAlt: 'Warm evening lights along a charming historic Chinese coastal and heritage street',
+    heroCaption: 'Shandong Coastal & Craft Corridor · Qingdao Brewing Heritage, Yantai Wine Estates & Weifang Kite Makers',
+    title: 'Shandong Specialty Guide (2027): Qingdao Beer, Yantai Wine & Weifang Kites',
+    metaTitle: 'Qingdao Beer, Yantai Wine & Weifang Kite Guide (2027) | ChinaGoKit',
+    description: 'Plan a coastal Shandong trip by bullet train: Qingdao’s German heritage (plus 2026–2027 Tsingtao Beer Museum renovation alert!), Yantai Penglai wineries, and Weifang kite workshops.',
+    heroHeadline: 'Shandong Specialties: <em>Qingdao, Yantai &amp; Weifang.</em>',
+    heroSummary: 'Red-tiled seaside villas and fresh-tap beer in Qingdao, coastal vineyards in Yantai–Penglai, and master kite workshops in Weifang—all linked by fast Shandong Peninsula bullet trains.',
+    ctaPrimary: { label: 'Book Shandong Bullet Trains ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
+    ctaSecondary: { label: 'Check 240h & Visa Rules ↓', href: '../../240-hour-transit-checker/' },
+    toc: [
+      ['#qingdao-alert', 'Qingdao Beer & Old Town (important Dec 2026–Jun 2027 museum renovation alert!)'],
+      ['#yantai-wine', 'Yantai & Penglai: China’s historic coastal wine region'],
+      ['#weifang-kites', 'Weifang: the Kite Capital of the World & folk crafts'],
+      ['#shandong-rail', 'Easy Beijing/Shanghai → Qingdao → Yantai → Weifang loop']
+    ],
+    sources: [
+      ['China High-Speed Train Guide for Foreigners', '../china-high-speed-train-foreigners/'],
+      ['ChinaGoKit Offline Chinese Taxi Card Tool', '../../#cards'],
+      ['Chinese Food & Night Markets Guide', '../chinese-food-night-markets-guide/']
+    ],
+    faqs: [
+      ['Is the Tsingtao Beer Museum open in winter 2026–2027?', 'Important update: per the museum’s November 15, 2026 announcement, the main Tsingtao Beer Museum closed for renovation starting December 1, 2026, with partial reopening projected around February 21, 2027 and full reopening slated for late June 2027. During renovation, the 1903 Bakery & gift shop on Dengzhou Road remain open, and the Tailiu Road "ChunSheng Draft Tour" operates by online reservation (confirm via hotline 400-169-1903 before visiting).'],
+      ['Is Yantai really a serious wine destination?', 'Yes! Yantai (home to Changyu Pioneer Wine Museum founded in 1892) and nearby Penglai sit on a breezy maritime peninsula producing acclaimed Chinese Cabernet, Marselan and Riesling—with château tastings easily paired with coastal seafood.'],
+      ['When is the Weifang International Kite Festival held?', 'It is traditionally held each spring (typically mid-April; the 43rd festival took place in April 2026). Confirm official 2027 spring dates before booking—and year-round you can visit the Weifang World Kite Museum and Yangjiabu folk woodblock-print & kite workshops.'],
+      ['Can I visit Shandong on China’s 240-hour visa-free transit?', 'Yes! Qingdao Jiaodong Airport (TAO) is a designated 240-hour transit port and Shandong Province is one of the 24 permitted 240-hour areas (verify your A → Mainland China → B flights with our checker first).']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <h2 id="qingdao-alert">1. Qingdao (青岛): Red-Roofed Seafront &amp; Brewing Culture</h2>
+  <p>Just 3–4 hours south of Beijing by high-speed train, <strong>Qingdao</strong> mixes breezy Yellow Sea beaches, early-1900s European-style villas in the <strong>Badaguan</strong> district, Zhanqiao Pier, and China’s most famous brewing heritage—where locals still buy freshly poured unpasteurized draft beer in clear plastic bags on summer evenings.</p>
+  <div class="callout warn">
+    <strong>2026–2027 Tsingtao Beer Museum Renovation Alert:</strong> The historic main <strong>Tsingtao Beer Museum</strong> closed for major renovation starting <strong>December 1, 2026</strong>, with partial reopening projected around <strong>February 21, 2027</strong> and full reopening expected in <strong>late June 2027</strong>. Meanwhile, the Dengzhou Road 1903 Bakery &amp; creative shop remain open, and Tsingtao’s Tailiu Road <em>Pure Draft Tour (纯生之旅)</em> accepts advance online bookings—always check status before heading over!
+  </div>
+
+  <h2 id="yantai-wine">2. Yantai &amp; Penglai (烟台 / 蓬莱): China’s Coastal Wine Country</h2>
+  <p>Ride the peninsula bullet train ~1.5 hours northeast of Qingdao to <strong>Yantai</strong>, birthplace of China’s modern wine industry in 1892. Tour the historic underground wine cellars of the <strong>Changyu Wine Culture Museum</strong>, then venture toward <strong>Penglai</strong>’s rolling coastal estates (including international boutique wineries) for tastings paired with fresh Bohai Bay scallops and sea urchin.</p>
+
+  <h2 id="weifang-kites">3. Weifang (潍坊): Kite Capital of the World &amp; Folk Art</h2>
+  <p>Just ~1 hour inland from Qingdao by bullet train sits <strong>Weifang</strong>, celebrated globally for intricate bamboo-and-silk kites. Even outside the annual spring International Kite Festival (typically April—confirm 2027 dates ahead), visitors can tour the <strong>Weifang World Kite Museum</strong> and <strong>Yangjiabu Folk Art Village</strong> to watch master artisans carve New Year woodblock prints and hand-paint giant dragon kites.</p>
+
+  <div class="inline-cta">
+    <p class="eyebrow">SHANDONG COASTAL RAIL &amp; STAYS</p>
+    <h4>Link Beijing, Qingdao, Weifang &amp; Yantai effortlessly</h4>
+    <p>Book fast Shandong Peninsula trains and seafront hotels before summer beach peaks.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="tripTrains" href="https://www.trip.com/trains/china/">Book Shandong Bullet Trains ↗</a>
+      <a class="button secondary" data-aff-link="tripHotels" href="https://www.trip.com/hotels/">Browse Qingdao &amp; Yantai Hotels ↗</a>
+      <a class="button secondary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Get China eSIM ↗</a>
+    </div>
+  </div>
 </article>`
   }
 ];

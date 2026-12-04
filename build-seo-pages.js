@@ -46,7 +46,7 @@ function countryLink(guide, prefix) {
     escape(passportName(guide.code)) + ' <span aria-hidden="true">↗</span></a>';
 }
 
-const assetVer = '20261203c';
+const assetVer = '20261204a';
 function page({ title, description, url, base, body, faqs, esim = 'airalo', ogImage = 'great-wall.webp', ogImageAlt = 'A Great Wall watchtower among misty mountains', extraScripts = [] }) {
   return [
     '<!doctype html>',
@@ -88,6 +88,7 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo', ogIm
     '<nav aria-label="Main navigation"><a href="' + base + '#visa">Travel tools</a>',
     '<a href="' + base + '240-hour-transit-checker/">240h Checker</a>',
     '<a href="' + base + 'china-itinerary-planner/">Itinerary</a>',
+    '<a href="' + base + 'china-ready-esim-checker/">Ready &amp; eSIM</a>',
     '<a href="' + base + 'visa-free/">Visa guides</a>',
     '<a href="' + base + 'guides/">Guides</a>',
     '<a class="nav-accent" href="#essentials">Trip essentials ↗</a></nav>',
@@ -394,6 +395,32 @@ writePage('china-itinerary-planner/index.html', page({
   ogImageAlt: 'Guilin Li River emerald karst mountains reflected at dawn with a traditional bamboo raft near Xingping',
   extraScripts: ['data.js', 'itinerary-tool.js']
 }));
+const readyCheckerFaq = [
+  ['How do I know if my phone supports a China travel eSIM?', 'Most carrier-unlocked iPhones (XR/XS and newer bought outside Mainland China), unlocked Google Pixel 4–9 and Samsung Galaxy S20–S25/Z models support eSIM. However, iPhones purchased in Mainland China (and many Hong Kong dual-physical-SIM models) do NOT support eSIM—always verify in Settings → Cellular/Mobile Service before buying.'],
+  ['Will a China travel eSIM let me use Google, WhatsApp and Instagram without a VPN?', 'Yes—international roaming eSIMs (such as Airalo and Yesim) route your cellular data through offshore gateways like Hong Kong or Singapore, so Western apps work natively on mobile data. Note that hotel or café Wi-Fi is still subject to local mainland filters unless you also have a backup VPN installed before arrival.'],
+  ['When should I install my China eSIM and link Alipay?', 'Complete BOTH at home 24–48 hours before flying while you still have unrestricted Wi-Fi and SMS access for bank 2FA codes. Do not wait until landing at a Chinese airport.'],
+  ['Is this China Ready Score checklist free and saved privately?', 'Yes—100% free with no account required. Your checklist progress is stored locally in your own browser so you can come back before departure and finish every item.']
+];
+const readyCheckerBody = [
+  '<section class="guide-hero">',
+  '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a> / China Ready Score &amp; eSIM Checker</nav>',
+  '<h1>China ready score <em>&amp; eSIM checker.</em></h1>',
+  '<p>Score your pre-flight preparation in 60 seconds, check whether your phone actually supports a no-VPN China eSIM, and pick the right data plan before boarding.</p>',
+  '<div class="meta-row"><span>Updated <time datetime="' + policy.reviewed + '">' + checked + '</time></span><span>8-Point Pre-Flight Audit · Phone eSIM Check</span><span>100% Free Interactive Tool</span></div>',
+  '</section>',
+  '<section class="content-section" aria-label="China Ready Score and eSIM compatibility tool">',
+  '<div data-ready-checker></div>',
+  '</section>'
+].join('\n');
+urls.push('/china-ready-esim-checker/');
+writePage('china-ready-esim-checker/index.html', page({
+  title: 'China Trip Ready Score & eSIM Compatibility Checker (2027) | ChinaGoKit',
+  description: 'Free interactive China pre-departure checklist (Ready Score 0–100%) and phone eSIM compatibility recommender. Check iPhone, Samsung and Pixel eSIM support and compare Airalo vs Yesim.',
+  url: '/china-ready-esim-checker/', base: '../', body: readyCheckerBody, faqs: readyCheckerFaq, esim: 'airalo',
+  ogImage: 'images/china-cafe-pay.webp',
+  ogImageAlt: 'Modern Chinese cafe counter representing seamless mobile payments and travel connectivity',
+  extraScripts: ['ready-tool.js']
+}));
 urls.push('/guides/');
 writePage('guides/index.html', page({
   title: 'China Travel Guides 2026–2027: eSIM, 240h Transit & Alipay | ChinaGoKit',
@@ -420,7 +447,7 @@ index = replaceBlock(index, 'home-faq', faqDetails(homeFaq));
 index = replaceBlock(index, 'home-faq-json', faqJson(homeFaq));
 writePage('index.html', index);
 
-const totalPages = 58 + 3 + seoArticles.length;
+const totalPages = 58 + 4 + seoArticles.length;
 assert.equal(new Set(urls).size, totalPages);
 writePage('sitemap.xml', [
   '<?xml version="1.0" encoding="UTF-8"?>',

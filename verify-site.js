@@ -19,6 +19,7 @@ const expected = [
   ...guides.map(guide => '/visa-free/' + guide.slug + '/'),
   '/240-hour-transit-checker/',
   '/china-itinerary-planner/',
+  '/china-ready-esim-checker/',
   '/guides/',
   ...seoArticles.map(article => '/guides/' + article.slug + '/')
 ];
