@@ -141,7 +141,8 @@ function writePage(relativePath, content) {
 const directoryFaq = [
   ['How do I read the China visa-free country lists?', 'Match the country that issued your ordinary passport. Lists can overlap. Nationwide waivers may cover round trips, while 240-hour transit requires different countries or regions immediately before and after mainland China.'],
   ['How many countries are eligible for 240-hour visa-free transit?', 'The National Immigration Administration lists 57 nationalities, 65 designated ports and permitted areas across 24 provincial-level areas. Kyrgyzstan and Vietnam joined on August 20, 2026.'],
-  ['Can Hainan visa-free visitors travel to other parts of mainland China?', 'The Hainan-only 30-day waiver limits your stay to Hainan. For onward travel to other mainland provinces, check whether you qualify independently for a national waiver or need a visa.']
+  ['Can Hainan visa-free visitors travel to other parts of mainland China?', 'The Hainan-only 30-day waiver limits your stay to Hainan. For onward travel to other mainland provinces, check whether you qualify independently for a national waiver or need a visa.'],
+  ['Has China extended its 30-day visa-free policy until 2028?', 'Yes. Per China’s Ministry of Foreign Affairs announcement on December 1, 2026, the 30-day unilateral visa-free policy covering 49 countries has been extended through December 31, 2028 for tourism, business, family visits, exchange and transit.']
 ];
 const directoryBody = [
   '<section class="guide-hero">',
@@ -185,6 +186,13 @@ function countryPage(guide, index) {
       transit ? 'Yes, if you have an ordinary passport and a confirmed onward booking to a different country or region, and you use designated ports and stay in approved areas. The 240-hour clock starts at midnight following entry.' :
         'This nationality is outside the official 57-country list for 240-hour transit. A separate 24-hour transit rule may apply for qualifying onward itineraries.']
   ];
+  if (code === 'MY') {
+    faqs.push(['Malaysia to China visa: do Malaysians need a visa for China in 2027–2028?', 'Ordinary Malaysian passport holders can use the bilateral 30-day visa-free arrangement for qualifying visits to China. Before travel, confirm your passport validity and check that your planned stay, including any cumulative-stay limits under the agreement, remains eligible.']);
+  } else if (code === 'ID') {
+    faqs.push(['Visa China Indonesia: do Indonesian citizens get 30 days visa-free or 240-hour transit?', 'Indonesian citizens are not currently covered by China’s nationwide 30-day unilateral or bilateral visa-free lists. However, eligible Indonesian passport holders can use the 240-hour visa-free transit policy available to 57 nationalities when their route, port and onward ticket qualify, or the separate 30-day Hainan visa-free policy for a qualifying Hainan-only trip.']);
+  } else if (code === 'PH') {
+    faqs.push(['Philippines to China visa: is China visa-free for Philippine passports in 2027?', 'Philippine passport holders are not currently covered by mainland China’s nationwide 30-day visa-free policy or the 240-hour visa-free transit list, so they need an appropriate visa for a mainland China visit. A qualifying Hainan-only itinerary may use Hainan’s separate 30-day visa-free policy.']);
+  }
   const applicable = [
     ...(unilateral ? [['Unilateral visa waiver FAQ', sources.unilateral], ['December 2026 renewal', sources.extension]] : []),
     ...(mutual ? [['Country-by-country agreements', sources.agreements]] : []),
@@ -399,7 +407,8 @@ const readyCheckerFaq = [
   ['How do I know if my phone supports a China travel eSIM?', 'Most carrier-unlocked iPhones (XR/XS and newer bought outside Mainland China), unlocked Google Pixel 4–9 and Samsung Galaxy S20–S25/Z models support eSIM. However, iPhones purchased in Mainland China (and many Hong Kong dual-physical-SIM models) do NOT support eSIM—always verify in Settings → Cellular/Mobile Service before buying.'],
   ['Will a China travel eSIM let me use Google, WhatsApp and Instagram without a VPN?', 'Yes—international roaming eSIMs (such as Airalo and Yesim) route your cellular data through offshore gateways like Hong Kong or Singapore, so Western apps work natively on mobile data. Note that hotel or café Wi-Fi is still subject to local mainland filters unless you also have a backup VPN installed before arrival.'],
   ['When should I install my China eSIM and link Alipay?', 'Complete BOTH at home 24–48 hours before flying while you still have unrestricted Wi-Fi and SMS access for bank 2FA codes. Do not wait until landing at a Chinese airport.'],
-  ['Is this China Ready Score checklist free and saved privately?', 'Yes—100% free with no account required. Your checklist progress is stored locally in your own browser so you can come back before departure and finish every item.']
+  ['Is this China Ready Score checklist free and saved privately?', 'Yes—100% free with no account required. Your checklist progress is stored locally in your own browser so you can come back before departure and finish every item.'],
+  ['Does Airalo, Yesim or Saily work in China without a VPN?', 'International roaming eSIM plans from Airalo, Yesim and Saily route cellular data through offshore gateways outside mainland China’s firewall, allowing Western apps like Google, WhatsApp and Instagram to work on mobile data without a separate VPN. Always confirm your chosen plan specifies mainland China coverage and remember that hotel Wi-Fi still needs a backup VPN.']
 ];
 const readyCheckerBody = [
   '<section class="guide-hero">',
