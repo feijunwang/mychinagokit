@@ -192,6 +192,8 @@ function countryPage(guide, index) {
     faqs.push(['Visa China Indonesia: do Indonesian citizens get 30 days visa-free or 240-hour transit?', 'Indonesian citizens are not currently covered by China’s nationwide 30-day unilateral or bilateral visa-free lists. However, eligible Indonesian passport holders can use the 240-hour visa-free transit policy available to 57 nationalities when their route, port and onward ticket qualify, or the separate 30-day Hainan visa-free policy for a qualifying Hainan-only trip.']);
   } else if (code === 'PH') {
     faqs.push(['Philippines to China visa: is China visa-free for Philippine passports in 2027?', 'Philippine passport holders are not currently covered by mainland China’s nationwide 30-day visa-free policy or the 240-hour visa-free transit list, so they need an appropriate visa for a mainland China visit. A qualifying Hainan-only itinerary may use Hainan’s separate 30-day visa-free policy.']);
+  } else if (code === 'RU') {
+    faqs.push(['Visa requirements for Russian citizens traveling to China in 2026–2027: do Russians need a visa?', 'Check whether your exact travel dates fall under China’s active unilateral 30-day visa-free trial (extended through December 31, 2028 per the December 1, 2026 MFA notice for eligible listed nationalities) or Russia’s 57-country 240-hour visa-free transit and 30-day Hainan options. Always verify your ordinary passport validity (6+ months recommended) and confirm direct/transit routing with your airline before departure.']);
   }
   const applicable = [
     ...(unilateral ? [['Unilateral visa waiver FAQ', sources.unilateral], ['December 2026 renewal', sources.extension]] : []),

@@ -13,13 +13,13 @@ const seoArticles = [
     heroImage: 'images/shanghai-bund.webp',
     heroAlt: 'Shanghai Pudong skyline and Oriental Pearl Tower glowing at twilight across the Huangpu River from the Bund',
     heroCaption: 'Shanghai Pudong Skyline · Seamless 5G Connectivity Across China',
-    title: 'Best China eSIM in 2027 (No VPN Needed)',
-    metaTitle: 'Best China eSIM in 2027 (No VPN Needed) | ChinaGoKit',
-    description: 'Compare the best China eSIMs for 2027 that work with Google, WhatsApp, Instagram and Maps without a separate VPN. Airalo vs Holafly setup checklist.',
-    heroHeadline: 'Best China eSIM in <em>2027 (No VPN Needed).</em>',
-    heroSummary: 'How foreign roaming eSIMs keep Google, WhatsApp, Instagram and Gmail working the second your plane lands in China—and how to choose between Airalo and Holafly.',
-    ctaPrimary: { label: 'Check China eSIM plans ↗', href: 'https://www.airalo.com/china-esim', affKey: 'esimAiralo' },
-    ctaSecondary: { label: 'Estimate full trip budget', href: '../../#budget' },
+    title: 'Best China eSIM (2026–2027): No VPN Needed — Airalo vs Yesim vs Saily',
+    metaTitle: 'Best China eSIM (2026–2027): No VPN Needed — Airalo vs Yesim vs Saily | ChinaGoKit',
+    description: 'Tested 2026–2027 China eSIMs that work with Google, WhatsApp, Instagram & Gmail without a VPN. Compare Airalo, Yesim Unlimited & Saily in 30 seconds.',
+    heroHeadline: 'Best China eSIM in <em>2026–2027 (No VPN Needed).</em>',
+    heroSummary: 'Land in Beijing or Shanghai with Google, WhatsApp, Instagram, Gmail and Alipay working immediately on mobile data—no separate VPN required. Compare Airalo, Yesim Unlimited and Saily below.',
+    ctaPrimary: { label: 'Check Airalo China eSIM ↗', href: 'https://airalo.tp.st/vNSWjCXP', affKey: 'esimAiralo' },
+    ctaSecondary: { label: 'Check if your phone supports eSIM', href: '../../china-ready-esim-checker/' },
     toc: [
       ['#why-esim', 'Why an international eSIM beats local SIMs'],
       ['#comparison', 'Airalo vs. Holafly vs. Local SIM (2027)'],
@@ -41,6 +41,17 @@ const seoArticles = [
     ],
     articleHtml: `
 <article class="article-prose">
+  <div class="inline-cta">
+    <p class="eyebrow">3-SECOND CHINA eSIM PICKER · NO VPN NEEDED ON MOBILE DATA</p>
+    <h4>Pick your China eSIM before boarding (Google, WhatsApp &amp; Alipay ready)</h4>
+    <p>All three route data offshore so Western apps work natively on 4G/5G without a VPN. Not sure if your iPhone or Android supports eSIM? <a href="../../china-ready-esim-checker/">Run our free 30-second eSIM Phone Checker</a> first.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Airalo (Best Fixed-GB Value) ↗</a>
+      <a class="button secondary" data-aff-link="esimHolafly" href="https://yesim.tp.st/8498ahMB">Yesim (Unlimited Data Plans) ↗</a>
+      <a class="button secondary" data-aff-link="esimSaily" href="https://saily.tp.st/HGumFPmD">Saily (By NordVPN Security) ↗</a>
+    </div>
+  </div>
+
   <h2 id="why-esim">Why an international eSIM is the easiest way to stay online in China</h2>
   <p>If you buy a local Chinese SIM card at Beijing Capital or Shanghai Pudong Airport—or connect to hotel Wi-Fi—your internet traffic stays inside mainland China’s network filters. That means Google Maps, Gmail, WhatsApp, Instagram, YouTube, iMessage search features and ChatGPT are blocked unless you maintain a separate VPN that happens to work that week.</p>
   <p>An international <strong>travel eSIM</strong> solves this cleanly because of how mobile roaming works. Even though your phone connects to local 4G/5G towers (such as China Mobile or China Unicom), your data is routed back through an offshore gateway—usually Hong Kong or Singapore. As a result, your normal Western apps work immediately when you taxi to the gate, <em>and</em> essential Chinese apps like Alipay, WeChat, Didi and Amap work at the exact same time.</p>
@@ -257,9 +268,9 @@ const seoArticles = [
     heroImage: 'images/china-cafe-pay.webp',
     heroAlt: 'Warm sunlit modern Chinese artisan cafe and bakery counter with porcelain pour-over coffee and steamed pastry',
     heroCaption: 'Cashless Everyday China · Cafes, Street Food & Zero-Fee QR Scans Under ¥200',
-    title: 'Alipay & WeChat Pay for Foreigners 2027: Avoid the 3% Fee',
-    metaTitle: 'Alipay & WeChat Pay for Foreigners 2027: Avoid the 3% Fee | ChinaGoKit',
-    description: 'How foreigners set up Alipay and WeChat Pay with Visa/Mastercard in 2027, understand the ¥200 fee cliff, and legally avoid the 3% international card surcharge.',
+    title: 'How to Avoid Alipay & WeChat Pay 3% Foreign Card Fee (2026–2027)',
+    metaTitle: 'How to Avoid Alipay & WeChat Pay 3% Fee (2026–2027) + Free Calculator | ChinaGoKit',
+    description: 'Step-by-step 2026–2027 guide to Alipay & WeChat Pay for foreigners: understand the ¥200 fee cliff, legally avoid the 3% surcharge, and test your exact fee free.',
     heroHeadline: 'Alipay &amp; WeChat Pay in 2027: <em>Avoid the 3% Fee.</em>',
     heroSummary: 'China runs on QR codes—even for $1 dumplings and subway rides. Here is how to link your foreign Visa or Mastercard before departure and avoid losing 3% to 6% on big purchases.',
     ctaPrimary: { label: 'Simulate your 3% fee now ↗', href: '../../#budget' },
@@ -280,7 +291,8 @@ const seoArticles = [
       ['When do Alipay and WeChat Pay charge the 3% foreign card fee?', 'For a single QR transaction of ¥200 RMB or less (around US$28), both Alipay and WeChat Pay waive the standard 3% international card service fee. If a single transaction is ¥200.01 or higher, the 3% fee applies to the ENTIRE purchase amount—not just the portion above ¥200.'],
       ['Can I ask a Chinese restaurant or shop to split my bill under ¥200?', 'Yes! Splitting a ¥360 dinner into two ¥180 QR scans is completely normal and staff in tourist cities are very used to it. Show them the polite Chinese phrase "你好，请问可以分两笔扫吗？" (Hello, may we scan this in two payments?).'],
       ['Which is better for foreigners: Alipay or WeChat Pay?', 'Set up BOTH before you board, but use Alipay as your daily primary app. Alipay has a cleaner English interface, built-in Didi ride-hailing, and a Transport QR tab for city subways and buses. Keep WeChat Pay ready because some small street vendors and restaurant table-ordering menus only run inside WeChat.'],
-      ['Does linking a Wise, Revolut or no-FX credit card remove the 3% Alipay fee?', 'Using a zero-FX card (like Wise, Revolut, Capital One or Chase Sapphire) eliminates your HOME BANK’s 2%–3% foreign transaction fee, which saves a lot of money. However, the Alipay/WeChat 3% platform surcharge on single scans over ¥200 still applies—unless you keep scans ≤ ¥200 or pay directly via platforms like Trip.com.']
+      ['Does linking a Wise, Revolut or no-FX credit card remove the 3% Alipay fee?', 'Using a zero-FX card (like Wise, Revolut, Capital One or Chase Sapphire) eliminates your HOME BANK’s 2%–3% foreign transaction fee, which saves a lot of money. However, the Alipay/WeChat 3% platform surcharge on single scans over ¥200 still applies—unless you keep scans ≤ ¥200 or pay directly via platforms like Trip.com.'],
+      ['Does one Alipay metro QR code work across every Chinese city?', 'No—Alipay metro transit codes are activated per city (for example, switching from Beijing to Shanghai or Chengdu requires tapping Alipay → Transport and activating that city’s local metro card). Also, tourist/prepaid wallet modes can occasionally fail at subway turnstiles, so keep a linked foreign card active, ensure you have reliable mobile data via a no-VPN China eSIM, and treat station ticket machines or staffed counters as a quick backup.']
     ],
     articleHtml: `
 <article class="article-prose">
@@ -390,9 +402,9 @@ const seoArticles = [
     heroImage: 'images/china-transport.webp',
     heroAlt: 'Modern Chinese high-speed bullet train gliding across a viaduct over misty green hills at morning light',
     heroCaption: 'China High-Speed Rail · 350 km/h Across Mountains & Cities',
-    title: 'China High-Speed Train Guide for Foreigners (2027)',
-    metaTitle: 'China High-Speed Train Guide for Foreigners (2027) | ChinaGoKit',
-    description: 'How foreigners book China bullet trains in 2027 without a Chinese ID: 15-day booking window, passport-only e-tickets, 12306 vs Trip.com, luggage and station timing.',
+    title: 'China High-Speed Train & 12306 Schedule in English (2026–2027 Guide)',
+    metaTitle: '12306 Train Schedule in English & China Railway Guide (2026–2027) | ChinaGoKit',
+    description: 'Check China Railway 12306 train schedules in English, compare 12306 vs Trip.com for foreign passports, master the 15-day ticket release window, and board paperless.',
     heroHeadline: 'China High-Speed Trains for <em>Foreigners (2027).</em>',
     heroSummary: 'How to book 350 km/h bullet trains with a foreign passport, skip paper tickets completely, choose the right seat class, and breeze through mega-stations like Beijing South and Shanghai Hongqiao.',
     ctaPrimary: { label: 'Check China train routes & fares ↗', href: 'https://www.trip.com/trains/china/', affKey: 'tripTrains' },
@@ -405,6 +417,7 @@ const seoArticles = [
       ['#station-tips', 'Station security, luggage & timing checklist']
     ],
     sources: [
+      ['Best No-VPN China eSIM Guide (Airalo vs Yesim vs Saily)', '../best-china-esim/'],
       ['Alipay & WeChat Pay 3% Fee Guide', '../alipay-wechat-pay-foreigners/'],
       ['10-Day 240h Transit China Itinerary', '../10-day-china-itinerary-240-hour-transit/'],
       ['ChinaGoKit Offline Taxi & Station Cards', '../../#cards']
@@ -1669,7 +1682,8 @@ const seoArticles = [
       ['How do foreigners pay for the Chinese metro without buying paper tickets every ride?', 'Open Alipay, tap "Transport" on the home screen, select your current city (e.g., Beijing or Shanghai), and activate the free virtual metro QR card in two taps. Scan the QR code entering and exiting the turnstile—fares (usually ¥2–¥8) charge your linked foreign card with 0% Alipay fee because they are far under ¥200!'],
       ['Do I need a Chinese phone number to use Didi (China’s Uber)?', 'No! Open the built-in "Didi Travel" mini-program directly inside Alipay. The interface is in English, you can type destinations in English (or paste Chinese), chat messages with drivers auto-translate, and payment deducts automatically from your linked foreign card.'],
       ['Why is there a bag X-ray security scanner at every Chinese subway station?', 'Every mainland Chinese subway entrance runs a quick airport-style bag X-ray check for public safety. It takes only 5 to 10 seconds—just place backpacks and purses on the conveyor belt, walk through, and keep moving (bottled water may occasionally get a quick 1-second sensor test).'],
-      ['China taxi app: why doesn’t DiDi Rider work in mainland China?', 'The international “DiDi Rider” app does NOT work inside mainland China. For hassle-free rides with English destination search, auto-translated driver chat and foreign card payment, use the built-in “DiDi Travel” mini-program inside Alipay or the separate “DiDi China: Ride Hailing” (滴滴出行) app.']
+      ['China taxi app: why doesn’t DiDi Rider work in mainland China?', 'The international “DiDi Rider” app does NOT work inside mainland China. For hassle-free rides with English destination search, auto-translated driver chat and foreign card payment, use the built-in “DiDi Travel” mini-program inside Alipay or the separate “DiDi China: Ride Hailing” (滴滴出行) app.'],
+      ['Why doesn’t my Alipay metro QR code work when I arrive in a new Chinese city?', 'Alipay metro transit codes are city-specific—you must tap Alipay → Transport and switch to your current city (e.g., Beijing, Shanghai, Chengdu) to activate its local metro QR card. If a tourist/prepaid wallet fails at a turnstile, switch to your linked foreign card or use the English ticket machine / staffed counter as a Plan B, and keep mobile data active with a no-VPN China eSIM so QR codes load smoothly.']
     ],
     articleHtml: `
 <article class="article-prose">
@@ -2014,7 +2028,8 @@ const seoArticles = [
       ['Why does Klook sometimes list Harbin tickets before Trip.com?', 'Authorized international ticket inventory frequently goes live on Klook earlier during pre-opening weeks (around mid-December), while Trip.com often syncs once the park confirms its exact seasonal opening calendar. Always verify that your ticket states main park admission and passport entry rules.'],
       ['Can I visit Shanghai, Beijing and Harbin in one week?', 'For most travelers—especially with older parents or kids—combining all three in 7 days is exhausting. Pick either Beijing + Harbin (giving Harbin at least 2–3 full nights) or Shanghai + Beijing without rushing to Heilongjiang for a single night.'],
       ['What shoes should travelers from warm climates bring to Harbin and winter Beijing?', 'Both waterproof insulation AND serious slip-resistant grip matter more than pure snow depth. Hard-packed ice on Harbin sidewalks and Great Wall steps can be treacherous in smooth sneakers.'],
-      ['Can I visit Harbin under China’s 240-hour visa-free transit?', 'Harbin Taiping Airport (HRB) is a designated 240-hour transit port and Harbin’s administrative area is included in the 24 permitted areas—provided your passport and A → Mainland China → B flights pass all transit rules. Check our 240-Hour Transit Checker before booking.']
+      ['Can I visit Harbin under China’s 240-hour visa-free transit?', 'Harbin Taiping Airport (HRB) is a designated 240-hour transit port and Harbin’s administrative area is included in the 24 permitted areas—provided your passport and A → Mainland China → B flights pass all transit rules. Check our 240-Hour Transit Checker before booking.'],
+      ['Is the Harbin Ice Harvesting Festival the same as Ice and Snow World?', 'No—the 7th Harbin Ice Harvesting Festival (December 7, 2026 on the Songhua River) is the ceremonial opening harvest of the season’s “first ice,” NOT the paid Ice and Snow World theme park. For illuminated sculptures, compare all three main venues: Harbin Ice and Snow World (standard adult ticket ¥328), 39th Sun Island Snow Sculpture Expo (standard ¥198, concession ¥128; boarding-pass discounts may apply—verify on-site), and the 53rd Zhaolin Park Ice Lantern Garden Party (opening December 30, 2026 with FREE admission).']
     ],
     articleHtml: `
 <article class="article-prose">
