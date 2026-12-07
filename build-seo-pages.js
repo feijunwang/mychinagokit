@@ -46,7 +46,7 @@ function countryLink(guide, prefix) {
     escape(passportName(guide.code)) + ' <span aria-hidden="true">↗</span></a>';
 }
 
-const assetVer = '20261207a';
+const assetVer = '20261207b';
 function inferEssentialsTheme(url) {
   if (/esim/.test(url)) return 'esim';
   if (/visa-free|240-hour|transit/.test(url)) return 'visa';

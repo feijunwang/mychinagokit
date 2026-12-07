@@ -1046,6 +1046,7 @@ const seoArticles = [
     <p>Compare ticket-included Forbidden City tours, all-in Mutianyu shuttles (with cable car/toboggan), and English-guided Terracotta Army passes—paid in your home currency with zero 3% Alipay QR fee.</p>
     <div class="button-row">
       <a class="button primary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Browse China Tickets on Klook ↗</a>
+      <a class="button secondary" data-aff-link="kkdayTours" href="https://kkday.tp.st/wYp9JmQX">Compare Tickets on KKday ↗</a>
       <a class="button secondary" href="../10-day-china-itinerary-240-hour-transit/">See 10-Day Route Plan</a>
     </div>
   </div>
@@ -2357,8 +2358,8 @@ const seoArticles = [
     <p>If landing after midnight with family or large luggage, pre-arranged English pickup removes every bit of guesswork.</p>
     <div class="button-row">
       <a class="button primary" data-aff-link="welcomePickups" href="https://tp.st/chh4q7k3">Book English Airport Pickup (Welcome Pickups) ↗</a>
+      <a class="button secondary" data-aff-link="radicalStorage" href="https://radicalstorage.tp.st/fPXYSbGI">Drop Luggage Downtown (Radical Storage) ↗</a>
       <a class="button secondary" data-aff-link="esimSaily" href="https://saily.tp.st/HGumFPmD">Install Saily China eSIM ↗</a>
-      <a class="button secondary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Check Airport Transfers on Klook ↗</a>
     </div>
   </div>
 

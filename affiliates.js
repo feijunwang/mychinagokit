@@ -51,6 +51,18 @@ const affiliates = {
     name: 'Aviasales Multi-City Flights',
     url: 'https://aviasales.tp.st/voKho7o0',
     sponsored: true
+  },
+  // 8. KKday 亚洲/中国景点门票与一日游（1%–3% 佣金，Klook 优质备份 ✅ 已开通！）
+  kkdayTours: {
+    name: 'KKday China Tours & Tickets',
+    url: 'https://kkday.tp.st/wYp9JmQX',
+    sponsored: true
+  },
+  // 9. Radical Storage 全球/亚洲行李寄存（8%–10% 佣金，适合中转与退房寄存 ✅ 已开通！）
+  radicalStorage: {
+    name: 'Radical Storage Luggage Drop',
+    url: 'https://radicalstorage.tp.st/fPXYSbGI',
+    sponsored: true
   }
 };
 
@@ -69,7 +81,7 @@ const themeCards = {
   airport: (airalo) => [
     [airalo ? 'esimAiralo' : 'esimHolafly', 'No-VPN eSIM', 'Stay connected right at baggage claim for Didi, Amap and Alipay QR codes.', 'Explore China eSIMs'],
     ['welcomePickups', 'Airport Transfers', 'Skip late-night taxi queues with a fixed-price English meet & greet transfer.', 'Book airport pickup'],
-    ['klookTours', 'Passes & Tickets', 'Book airport express tickets, high-speed rail passes and attraction entry in English.', 'Explore on Klook']
+    ['radicalStorage', 'Luggage Storage', 'Drop suitcases near transit hubs or downtown hotels on long layovers and late flights.', 'Find luggage storage']
   ],
   tours: (airalo) => [
     ['klookTours', 'Attractions & Tours', 'Skip-the-line tickets for Great Wall, Forbidden City, Terracotta Warriors & Harbin.', 'Explore experiences'],
