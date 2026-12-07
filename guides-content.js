@@ -180,6 +180,16 @@ const seoArticles = [
     <strong>The #1 mistake that gets Americans denied boarding:</strong> Booking a round-trip ticket like <em>LAX → Shanghai → LAX</em> or <em>JFK → Beijing → JFK</em>. That is a round trip, NOT a transit. You must leave mainland China for a different country or region than the one you arrived from.
   </div>
 
+  <div class="inline-cta">
+    <p class="eyebrow">FREE INTERACTIVE AUDIT · CHECK POLICY FIRST, THEN BOOK</p>
+    <h4>Verify your exact A → China → B flights before paying for tickets</h4>
+    <p>Enter your passport, arrival airport, cities and onward flight to get an instant 6-point 240-hour compliance verdict and exact midnight-clock exit deadline.</p>
+    <div class="button-row">
+      <a class="button primary" href="../../240-hour-transit-checker/">Run Free 240-Hour Transit Checker ↗</a>
+      <a class="button secondary" data-aff-link="aviasalesFlights" href="https://aviasales.tp.st/voKho7o0">Compare Multi-City Transit Flights ↗</a>
+    </div>
+  </div>
+
   <h2 id="golden-rule">The Golden Rule: Country A → Mainland China → Country B</h2>
   <p>Chinese immigration only checks two points: the <strong>last country or region immediately before</strong> you enter mainland China, and the <strong>first country or region immediately after</strong> you leave mainland China. Those two places MUST be different. Crucially, <strong>Hong Kong, Macao and Taiwan count as separate regions</strong>.</p>
 
@@ -299,6 +309,16 @@ const seoArticles = [
   <h2 id="cashless">China in 2027: 99% QR codes, 1% backup cash</h2>
   <p>From Michelin-starred Peking duck restaurants to a grandmother selling ¥8 scallion pancakes on a street corner, almost every payment in mainland China happens by scanning an <strong>Alipay</strong> or <strong>WeChat Pay</strong> QR code. Physical Visa and Mastercard terminals are rare outside international 5-star hotels.</p>
   <p>The good news: you no longer need a Chinese bank account or a Chinese phone number. Both Alipay and WeChat Pay officially accept foreign Visa, Mastercard, JCB, Discover and Diners Club cards. The catch? If you do not understand the <strong>¥200 RMB fee cliff</strong>, you can quietly pay an extra 3%—or even 6% when stacked with bank FX fees—on hotels, bullet trains and group dinners.</p>
+
+  <div class="inline-cta">
+    <p class="eyebrow">FREE INTERACTIVE CALCULATOR · INSTANT ¥200 THRESHOLD CHECK</p>
+    <h4>Calculate your exact Alipay / WeChat Pay 3% fee before paying</h4>
+    <p>Enter any purchase amount in RMB to see whether the 3% foreign card fee triggers and how much you save by splitting bills under ¥200.</p>
+    <div class="button-row">
+      <a class="button primary" href="../../#budget">Open Free 3% Fee &amp; Budget Calculator ↗</a>
+      <a class="button secondary" href="../best-china-esim/">Get a No-VPN China eSIM for Smooth QR Scans ↗</a>
+    </div>
+  </div>
 
   <h2 id="setup-home">Set up both apps BEFORE you leave home</h2>
   <p>Do not wait until you land in China to verify your account, because bank 3D-Secure SMS codes often fail to arrive if your home SIM is off.</p>
@@ -553,8 +573,25 @@ const seoArticles = [
   <h2 id="route-logic">Why this 10-day route is built for the 240-hour transit rule</h2>
   <p>Whether you hold a 30-day visa-free passport (extended through December 31, 2028 for 49 countries) or a US passport using the <strong>240-hour (10-day) Visa-Free Transit (TWOV)</strong> policy, the classic <strong>Beijing → Xi’an → Shanghai</strong> triangle delivers China’s ancient imperial history, 2,200-year-old Terracotta Army, and futuristic skyline in one smooth rail-connected loop.</p>
   <div class="callout positive">
-    <strong>Compliant 240h flight structure (for US &amp; transit travelers):</strong> Fly <em>Home (e.g., LAX/JFK/LHR) → Beijing (PEK or PKX)</em>, take high-speed trains to Xi’an and Shanghai, and fly out <em>Shanghai (PVG) → Tokyo, Seoul, Hong Kong, Macao or Taipei</em> (then home). Because your exit region differs from your entry country, you qualify for 10 full days visa-free. Double-check your exact flights with our <a href="../../#visa">Visa-Free &amp; 240-Hour Transit Checker</a>.
+    <strong>Compliant 240h flight structure (for US &amp; transit travelers):</strong> Fly <em>Home (e.g., LAX/JFK/LHR) → Beijing (PEK or PKX)</em>, take high-speed trains to Xi’an and Shanghai, and fly out <em>Shanghai (PVG) → Tokyo, Seoul, Hong Kong, Macao or Taipei</em> (then home). Because your exit region differs from your entry country, you qualify for 10 full days visa-free. Double-check your exact flights with our <a href="../../240-hour-transit-checker/">240-Hour Transit Compliance Checker</a>.
   </div>
+
+  <figure class="guide-banner" style="padding:18px;background:#faf4e8;border:1px solid #d9c4a3;border-radius:12px;">
+    <svg viewBox="0 0 820 175" width="100%" role="img" aria-label="10-Day China 240-Hour Transit Route Diagram: Country A to Beijing, Xi'an, Shanghai, and Exit to Country B" style="display:block;max-width:820px;margin:0 auto;">
+      <rect width="820" height="175" rx="10" fill="#faf4e8"/>
+      <line x1="85" y1="82" x2="735" y2="82" stroke="#b83b2a" stroke-width="3" stroke-dasharray="7 5"/>
+      <circle cx="85" cy="82" r="14" fill="#6b5c49"/><text x="85" y="54" text-anchor="middle" font-size="13" font-weight="700" fill="#4a3d2d">Country A</text><text x="85" y="115" text-anchor="middle" font-size="11" fill="#6b5c49">US / UK / EU</text>
+      <text x="175" y="70" text-anchor="middle" font-size="11" fill="#8b2e22">Direct Flight</text>
+      <circle cx="265" cy="82" r="16" fill="#b83b2a"/><text x="265" y="50" text-anchor="middle" font-size="14" font-weight="700" fill="#231c15">1. Beijing (3–4N)</text><text x="265" y="115" text-anchor="middle" font-size="11" fill="#4a3d2d">Great Wall · Forbidden City</text>
+      <text x="360" y="70" text-anchor="middle" font-size="11" fill="#8b2e22">4.5h G-Train</text>
+      <circle cx="455" cy="82" r="16" fill="#b83b2a"/><text x="455" y="50" text-anchor="middle" font-size="14" font-weight="700" fill="#231c15">2. Xi’an (2N)</text><text x="455" y="115" text-anchor="middle" font-size="11" fill="#4a3d2d">Terracotta · City Wall</text>
+      <text x="545" y="70" text-anchor="middle" font-size="11" fill="#8b2e22">6h Rail / 2.5h Fly</text>
+      <circle cx="625" cy="82" r="16" fill="#b83b2a"/><text x="625" y="50" text-anchor="middle" font-size="14" font-weight="700" fill="#231c15">3. Shanghai (3N)</text><text x="625" y="115" text-anchor="middle" font-size="11" fill="#4a3d2d">Bund · Water Town</text>
+      <circle cx="745" cy="82" r="14" fill="#1e6b52"/><text x="745" y="54" text-anchor="middle" font-size="13" font-weight="700" fill="#1e6b52">Region B</text><text x="745" y="115" text-anchor="middle" font-size="11" fill="#1e6b52">HK / Tokyo / Seoul</text>
+      <text x="410" y="155" text-anchor="middle" font-size="12" font-weight="600" fill="#4a3d2d">Golden Rule: Entry Country A ≠ Exit Region B · Clock starts 00:00 next day (≤ 240 hours)</text>
+    </svg>
+    <figcaption><span class="photo-dot" aria-hidden="true"></span> Classic 10-Day China 240-Hour Transit Loop · Beijing → Xi’an → Shanghai</figcaption>
+  </figure>
 
   <h2 id="days-1-4">Days 1–4: Beijing — Imperial palaces &amp; the Great Wall</h2>
   <ul>

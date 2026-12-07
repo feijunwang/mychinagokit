@@ -54,14 +54,34 @@ const affiliates = {
   }
 };
 
-// 自动渲染全站底部「Before You Land 3 Essentials」变现卡片
+// 自动渲染全站底部「Before You Land 3 Essentials」按页面主题匹配的高转化变现卡片
+const themeCards = {
+  esim: () => [
+    ['esimAiralo', 'Fixed-GB Value', 'Popular 1 GB–20 GB China roaming eSIMs. Works with Google, WhatsApp & Alipay without a VPN.', 'Compare Airalo plans'],
+    ['esimHolafly', 'Unlimited Data', 'Unlimited daily & multi-day China eSIMs for heavy maps, video calls and photo uploads.', 'Explore Yesim Unlimited'],
+    ['esimSaily', 'By NordVPN', 'Simple fixed-GB China eSIM backed by Nord Security with built-in web protection.', 'Check Saily plans']
+  ],
+  visa: (airalo) => [
+    ['aviasalesFlights', 'Multi-City Flights', 'Compare A → Mainland China → B onward flights required for 240-hour visa-free transit.', 'Compare flights'],
+    [airalo ? 'esimAiralo' : 'esimHolafly', 'No-VPN eSIM', 'Install before departure so maps, translation and Alipay work the moment you land.', 'Explore China eSIMs'],
+    ['welcomePickups', 'Airport Transfers', 'Pre-booked English-speaking meet & greet driver at Beijing, Shanghai and major hubs.', 'Book airport pickup']
+  ],
+  airport: (airalo) => [
+    [airalo ? 'esimAiralo' : 'esimHolafly', 'No-VPN eSIM', 'Stay connected right at baggage claim for Didi, Amap and Alipay QR codes.', 'Explore China eSIMs'],
+    ['welcomePickups', 'Airport Transfers', 'Skip late-night taxi queues with a fixed-price English meet & greet transfer.', 'Book airport pickup'],
+    ['klookTours', 'Passes & Tickets', 'Book airport express tickets, high-speed rail passes and attraction entry in English.', 'Explore on Klook']
+  ],
+  tours: (airalo) => [
+    ['klookTours', 'Attractions & Tours', 'Skip-the-line tickets for Great Wall, Forbidden City, Terracotta Warriors & Harbin.', 'Explore experiences'],
+    [airalo ? 'esimAiralo' : 'esimHolafly', 'No-VPN eSIM', 'Keep Google, WhatsApp, Instagram and Alipay working seamlessly across China.', 'Explore China eSIMs'],
+    ['welcomePickups', 'Airport Transfers', 'Reliable English airport pickup when arriving with luggage or family.', 'Book airport pickup']
+  ]
+};
+
 for (const section of document.querySelectorAll('[data-affiliates]')) {
   const airalo = section.dataset.esim !== 'holafly';
-  const entries = [
-    [airalo ? 'esimAiralo' : 'esimHolafly', 'Connectivity', 'Set up mobile data for maps, messages and translations.', 'Explore eSIMs'],
-    ['tripTrains', 'Rail & stays', 'Compare intercity rail routes and book accommodation ahead.', 'Explore trains'],
-    ['klookTours', 'Attractions', 'Find tickets, guided visits and day trips around China.', 'Explore experiences']
-  ];
+  const theme = section.dataset.theme && themeCards[section.dataset.theme] ? section.dataset.theme : 'tours';
+  const entries = themeCards[theme](airalo);
   for (const [key, category, description, action] of entries) {
     const entry = affiliates[key];
     const card = document.createElement('article');

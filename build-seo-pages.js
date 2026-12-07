@@ -46,8 +46,15 @@ function countryLink(guide, prefix) {
     escape(passportName(guide.code)) + ' <span aria-hidden="true">↗</span></a>';
 }
 
-const assetVer = '20261204b';
-function page({ title, description, url, base, body, faqs, esim = 'airalo', ogImage = 'great-wall.webp', ogImageAlt = 'A Great Wall watchtower among misty mountains', extraScripts = [] }) {
+const assetVer = '20261207a';
+function inferEssentialsTheme(url) {
+  if (/esim/.test(url)) return 'esim';
+  if (/visa-free|240-hour|transit/.test(url)) return 'visa';
+  if (/airport|transport|train|apps|power-bank|alipay/.test(url)) return 'airport';
+  return 'tours';
+}
+function page({ title, description, url, base, body, faqs, esim = 'airalo', ogImage = 'great-wall.webp', ogImageAlt = 'A Great Wall watchtower among misty mountains', theme, extraScripts = [] }) {
+  const resolvedTheme = theme || inferEssentialsTheme(url);
   return [
     '<!doctype html>',
     '<html lang="en"><head>',
@@ -100,7 +107,7 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo', ogIm
     '</section>',
     '<section class="essentials content-section" id="essentials" aria-labelledby="essentials-title">',
     '<div class="section-heading"><h2 id="essentials-title"><span class="zh-kicker" lang="zh-Hans">丝路必备</span> Before You Land <em>3 Essentials</em></h2></div>',
-    '<div class="partner-grid" data-affiliates data-esim="' + esim + '"></div><p class="fineprint"></p>',
+    '<div class="partner-grid" data-affiliates data-esim="' + esim + '" data-theme="' + resolvedTheme + '"></div><p class="fineprint"></p>',
     '</section></main>',
     '<footer class="site-footer"><div class="wrap footer-inner">',
     '<a class="wordmark" href="' + base + '"><img src="' + base + 'favicon.svg?v=' + assetVer + '" width="29" height="29" alt="">ChinaGoKit <span class="zh-seal outline" lang="zh-Hans">中国行囊</span></a>',
@@ -268,7 +275,7 @@ function guideArticlePage(article) {
     '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../">Guides</a> / ' + escape(article.category) + '</nav>',
     '<h1>' + article.heroHeadline + '</h1>',
     '<p>' + escape(article.heroSummary) + '</p>',
-    '<div class="meta-row"><span>Updated <time datetime="' + policy.reviewed + '">' + checked + '</time></span><span>' + escape(article.readTime) + '</span><span>ChinaGoKit Editorial</span></div>',
+    '<div class="meta-row"><span>Policy &amp; Info Checked <time datetime="' + policy.reviewed + '">' + checked + '</time></span><span>' + escape(article.readTime) + '</span><span>ChinaGoKit Editorial · Check Policy First, Then Book</span></div>',
     '<div class="button-row">',
     '<a class="button primary"' + primaryAttr + ' href="' + article.ctaPrimary.href + '">' + escape(article.ctaPrimary.label) + '</a>',
     '<a class="button secondary"' + secondaryAttr + ' href="' + article.ctaSecondary.href + '">' + escape(article.ctaSecondary.label) + '</a>',
