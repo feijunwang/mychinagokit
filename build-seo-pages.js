@@ -201,6 +201,8 @@ function countryPage(guide, index) {
     faqs.push(['Philippines to China visa: is China visa-free for Philippine passports in 2027?', 'Philippine passport holders are not currently covered by mainland China’s nationwide 30-day visa-free policy or the 240-hour visa-free transit list, so they need an appropriate visa for a mainland China visit. A qualifying Hainan-only itinerary may use Hainan’s separate 30-day visa-free policy.']);
   } else if (code === 'RU') {
     faqs.push(['Visa requirements for Russian citizens traveling to China in 2026–2027: do Russians need a visa?', 'Check whether your exact travel dates fall under China’s active unilateral 30-day visa-free trial (extended through December 31, 2028 per the December 1, 2026 MFA notice for eligible listed nationalities) or Russia’s 57-country 240-hour visa-free transit and 30-day Hainan options. Always verify your ordinary passport validity (6+ months recommended) and confirm direct/transit routing with your airline before departure.']);
+  } else if (code === 'KR') {
+    faqs.push(['What new Korea-to-China flights launched in December 2026 under the 30-day visa-free policy?', 'Alongside China’s extended 30-day unilateral visa-free policy for South Korean ordinary passport holders (through December 31, 2028), Air Premia launched nonstop Incheon ↔ Ningbo flights on December 6, 2026 (~2 hours by high-speed rail to Shanghai), and Parata Air launches Yangyang ↔ Shanghai Pudong on December 21, 2026.']);
   }
   const applicable = [
     ...(unilateral ? [['Unilateral visa waiver FAQ', sources.unilateral], ['December 2026 renewal', sources.extension]] : []),
