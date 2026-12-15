@@ -2049,11 +2049,11 @@ const seoArticles = [
     heroImage: 'images/china-night-safety.webp',
     heroAlt: 'Warmly glowing lanterns along a traditional Chinese evening street welcoming winter travelers',
     heroCaption: 'Northern China Winter Nights · Plan Harbin Ice and Snow World Tickets & Cold Gear Smartly',
-    title: 'Harbin Ice and Snow World 2026–2027: Tickets, Cold & Beijing Add-On Guide',
-    metaTitle: 'Harbin Ice and Snow World 2026–2027 Tickets, Cold & Itinerary | ChinaGoKit',
-    description: 'Plan Harbin Ice and Snow World for winter 2026–2027: Klook vs Trip.com ticket differences, Admission vs Dream Ice Pavilion, sub-zero packing, and whether to pair with Beijing.',
-    heroHeadline: 'Harbin Ice &amp; Snow World <em>2026–2027 Guide.</em>',
-    heroSummary: 'How to avoid buying the wrong indoor pavilion ticket instead of main night admission, survive −20°C cold without losing phone battery, and decide if Harbin fits your winter China route.',
+    title: 'Harbin Ice and Snow World 2026–2027: Opens Dec 16 (¥298–¥328 Tickets & Guide)',
+    metaTitle: 'Harbin Ice and Snow World Opens Dec 16, 2026: ¥298–¥328 Tickets & Guide | ChinaGoKit',
+    description: 'Official 2026–2027 update: 28th Harbin Ice and Snow World opens Dec 16 at 10:00 AM (¥298 Dec 16–23, ¥328 from Dec 24). Foreign passport ticket booking, Klook vs KKday & −20°C tips.',
+    heroHeadline: 'Harbin Ice &amp; Snow World <em>Opens Dec 16, 2026.</em>',
+    heroSummary: 'Confirmed official opening at 10:00 AM on December 16, 2026—with ¥298 early-week tickets (Dec 16–23) and ¥328 standard tickets from Dec 24. How foreigners book with a passport, avoid the indoor pavilion trap, and survive −20°C.',
     ctaPrimary: { label: 'Check Harbin tickets on Klook ↗', href: 'https://klook.tp.st/ozrgeXGw', affKey: 'klookTours' },
     ctaSecondary: { label: 'Build a winter itinerary', href: '../../china-itinerary-planner/' },
     toc: [
@@ -2068,6 +2068,7 @@ const seoArticles = [
       ['China Safety Guide (Winter Footing & Scams)', '../is-china-safe-for-tourists-2027/']
     ],
     faqs: [
+      ['Can I visit Harbin Ice and Snow World before December 24, 2026?', 'Yes! Park authorities officially announced on December 14, 2026 that the 28th Harbin Ice and Snow World opens at 10:00 AM on December 16, 2026—8 days earlier than many overseas guides expected. Promotional adult admission is ¥298 for December 16–23 and returns to ¥328 from December 24 onward. Important: tickets bought in the December 6 presale are strictly valid for December 24 and later, so if you visit December 16–23 you must buy a ticket explicitly dated for those days. Foreign passport holders can buy online via Trip.com, Klook, KKday or official Chinese platforms, or in person at the park ticket hall/self-service kiosks with a physical passport.'],
       ['What is the difference between Harbin Ice and Snow World Admission and Dream Ice and Snow Pavilion?', 'Standard Admission is the main outdoor night park with towering illuminated ice castles, slides and evening light shows. Dream Ice and Snow Pavilion (梦幻冰雪馆) is typically a separate indoor attraction—buying only the indoor pavilion ticket will NOT get you into the main outdoor evening park.'],
       ['Why does Klook sometimes list Harbin tickets before Trip.com?', 'Authorized international ticket inventory frequently goes live on Klook earlier during pre-opening weeks (around mid-December), while Trip.com often syncs once the park confirms its exact seasonal opening calendar. Always verify that your ticket states main park admission and passport entry rules.'],
       ['Can I visit Shanghai, Beijing and Harbin in one week?', 'For most travelers—especially with older parents or kids—combining all three in 7 days is exhausting. Pick either Beijing + Harbin (giving Harbin at least 2–3 full nights) or Shanghai + Beijing without rushing to Heilongjiang for a single night.'],
@@ -2084,8 +2085,8 @@ const seoArticles = [
     <li><strong>Harbin Ice and Snow World Admission (冰雪大世界大门票):</strong> This is the iconic outdoor winter wonderland—massive illuminated ice palaces, snow sculptures and evening shows. Plan to enter around 14:30–15:30 so you see the crystal carvings in late afternoon light and stay as thousands of LEDs switch on at dusk (around 16:00 in mid-winter).</li>
     <li><strong>Dream Ice and Snow Pavilion (梦幻冰雪馆):</strong> A separate, climate-controlled <em>indoor</em> ice hall designed for year-round viewing or warming up. Treat it as an optional backup on brutally windy days—never as a substitute for the main outdoor evening ticket.</li>
   </ul>
-  <div class="callout warn">
-    <strong>December 2026 official ticket update:</strong> For the 28th Harbin Ice and Snow World season, park authorities announced on December 4, 2026 that standard adult admission remains <strong>¥328</strong>, with official presale opening <strong>December 6 at 09:00 Beijing time</strong> for visit dates starting <strong>December 24 onward</strong>. The exact mid-December opening day is announced separately based on Songhua River ice conditions—always verify before booking non-refundable flights.
+  <div class="callout positive">
+    <strong>Official Opening Confirmed (Updated December 15, 2026):</strong> The 28th Harbin Ice and Snow World officially opens at <strong>10:00 AM on December 16, 2026</strong> (8 days earlier than older overseas estimates!). Standard adult admission is a promotional <strong>¥298 from December 16–23</strong> and returns to <strong>¥328 from December 24 onward</strong>. Note: December 6 presale tickets are valid <em>only</em> from December 24 onward—always match your ticket’s exact entry date. Foreign passport holders can buy online via <a data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Klook ↗</a>, <a data-aff-link="kkdayTours" href="https://kkday.tp.st/wYp9JmQX">KKday ↗</a>, Trip.com or official mini-programs, or at the park ticket hall / self-service kiosks with a physical passport (verify daily closing hours on arrival).
   </div>
 
   <h2 id="klook-vs-trip">2. Klook vs. Trip.com: Booking Tickets &amp; Warm Hotels</h2>
