@@ -49,7 +49,7 @@ function countryLink(guide, prefix) {
 const assetVer = '20261207b';
 function inferEssentialsTheme(url) {
   if (/esim/.test(url)) return 'esim';
-  if (/visa-free|240-hour|transit/.test(url)) return 'visa';
+  if (/visa-free|240-hour|transit|hainan/.test(url)) return 'visa';
   if (/airport|transport|train|apps|power-bank|alipay/.test(url)) return 'airport';
   return 'tours';
 }
@@ -127,7 +127,7 @@ const policies = [
   [policy.unilateral, '30-day unilateral visa-free entry', '50 ordinary-passport nationalities. The extension through ' + policy.expiry + ' covers 49 countries. Brunei follows a separate arrangement with no published end date.', sources.unilateral],
   [policy.mutual, '30-day bilateral visa exemption', '29 ordinary-passport agreements or arrangements on the official national list. Passport conditions and cumulative stay limits can vary by country.', sources.mutual],
   [policy.transit, '240-hour visa-free transit', '57 nationalities across 65 designated ports in 24 provincial-level areas. Confirm your onward ticket and the permitted areas for your journey.', sources.transit],
-  [policy.hainan, '30-day Hainan-only entry', '61 nationalities. This regional policy applies to eligible trips entering Hainan from outside mainland China and staying within Hainan.', sources.hainan]
+  [policy.hainan, '30-day Hainan-only entry (81 countries)', 'Expanded from 61 to 81 nationalities effective December 18, 2026 (108 combined with nationwide waivers; 20 newly added countries include Laos, Nepal, Jordan, Moldova, Jamaica, Tanzania, Zambia, Timor-Leste, Tunisia, Bolivia and Papua New Guinea). From February 1, 2027, eligible travelers may also transit via Guangzhou Baiyun Airport (CAN) within 24 hours to/from Hainan. The 61 verified codes below are indexed in our interactive table; always check the full official NIA Announcement No. 9 list.', sources.hainan]
 ];
 
 function policyGroup([codes, title, description, url]) {
@@ -149,7 +149,8 @@ const directoryFaq = [
   ['How do I read the China visa-free country lists?', 'Match the country that issued your ordinary passport. Lists can overlap. Nationwide waivers may cover round trips, while 240-hour transit requires different countries or regions immediately before and after mainland China.'],
   ['How many countries are eligible for 240-hour visa-free transit?', 'The National Immigration Administration lists 57 nationalities, 65 designated ports and permitted areas across 24 provincial-level areas. Kyrgyzstan and Vietnam joined on August 20, 2026.'],
   ['Can Hainan visa-free visitors travel to other parts of mainland China?', 'The Hainan-only 30-day waiver limits your stay to Hainan. For onward travel to other mainland provinces, check whether you qualify independently for a national waiver or need a visa.'],
-  ['Has China extended its 30-day visa-free policy until 2028?', 'Yes. Per China’s Ministry of Foreign Affairs announcement on December 1, 2026, the 30-day unilateral visa-free policy covering 49 countries has been extended through December 31, 2028 for tourism, business, family visits, exchange and transit.']
+  ['Has China extended its 30-day visa-free policy until 2028?', 'Yes. Per China’s Ministry of Foreign Affairs announcement on December 1, 2026, the 30-day unilateral visa-free policy covering 49 countries has been extended through December 31, 2028 for tourism, business, family visits, exchange and transit.'],
+  ['Did Hainan expand its 30-day visa-free list to 81 countries on December 18, 2026?', 'Yes! Under National Immigration Administration Announcement No. 9 (effective December 18, 2026), Hainan expanded its 30-day regional visa-free policy from 61 to 81 countries (108 total combined with nationwide waivers), adding 20 countries including Laos, Nepal, Jordan, Moldova, Jamaica, Tanzania and Zambia. Starting February 1, 2027, eligible 81-country travelers can also transit via Guangzhou Baiyun Airport (CAN) within 24 hours to enter and exit Hainan visa-free.']
 ];
 const directoryBody = [
   '<section class="guide-hero">',
@@ -337,7 +338,8 @@ const transitCheckerFaq = [
   ['Do Hong Kong, Macao and Taiwan count as valid third regions for 240-hour transit?', 'Yes. Under China’s National Immigration Administration (NIA) rules, Hong Kong SAR, Macao SAR and Taiwan count as separate regions from Mainland China and from other countries. For example, US → Hong Kong → Shanghai → US or US → Beijing → Hong Kong → US both satisfy the A ≠ B rule.'],
   ['When does the 240-hour clock actually start?', 'The 240-hour countdown does NOT start the minute your plane lands. It starts at 00:00 (midnight) on the day AFTER your entry. For example, if you land in Shanghai on May 1 at 06:00, your 240 hours begin May 2 at 00:00 and you must clear exit immigration by May 11 at 23:59.'],
   ['Can I fly into Beijing and leave from Shanghai on a 240-hour transit waiver?', 'Yes! China’s expanded 240-hour policy allows cross-province travel across 24 permitted provincial-level areas and open-jaw entry/exit through any of the 65 designated NIA ports — for instance, flying into Beijing (PEK), riding the bullet train through Xi’an to Shanghai, and flying out of Shanghai Pudong (PVG).'],
-  ['Can I visit Tibet or Xinjiang on the 240-hour visa-free transit?', 'No. Tibet (Lhasa), Xinjiang (Urumqi/Kashgar), Qinghai, Gansu, Inner Mongolia, Ningxia and Jilin are outside the 24 permitted 240-hour transit areas. Visiting Tibet also requires a Tibet Travel Permit arranged through a licensed agency plus a standard Chinese visa (or qualifying 30-day national entry + Tibet permit).']
+  ['Can I visit Tibet or Xinjiang on the 240-hour visa-free transit?', 'No. Tibet (Lhasa), Xinjiang (Urumqi/Kashgar), Qinghai, Gansu, Inner Mongolia, Ningxia and Jilin are outside the 24 permitted 240-hour transit areas. Visiting Tibet also requires a Tibet Travel Permit arranged through a licensed agency plus a standard Chinese visa (or qualifying 30-day national entry + Tibet permit).'],
+  ['What is the difference between 240-hour transit and flying via Guangzhou (CAN) to Hainan visa-free?', 'The 240-hour (10-day) transit waiver covers 57 countries across 24 mainland provinces on an A → China → B route. Separately, starting February 1, 2027 under NIA Announcement No. 9, citizens of the 81 Hainan 30-day visa-free countries may fly into Guangzhou Baiyun Airport (CAN), stay within Guangzhou during a 24-hour transfer, and connect domestically to Haikou or Sanya for up to 30 days in Hainan (and return via CAN within 24 hours).']
 ];
 const transitCheckerBody = [
   '<section class="guide-hero">',

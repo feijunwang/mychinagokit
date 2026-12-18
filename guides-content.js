@@ -2318,7 +2318,9 @@ const seoArticles = [
       ['Do Chinese airlines give free transit hotels on 12–24 hour layovers?', 'Several major carriers (such as China Southern, Air China and China Eastern) offer complimentary transit hotels on qualifying fare classes and connecting routes, but eligibility depends strictly on your ticket code and immigration clearance. Confirm directly with the airline before departure rather than assuming it is automatic.'],
       ['How does the Guangzhou or Shenzhen ferry to Hong Kong Airport (HKIA) SkyPier work?', 'SkyPier ferries let passengers on participating airlines check in at mainland ferry ports and arrive directly airside at Hong Kong Airport without clearing Hong Kong immigration. Verify your exact airline participates and confirm baggage check-in cutoffs well in advance.'],
       ['Does Beijing Daxing Airport (PKX) offer a free wildlife park ticket on a 6-hour layover?', 'Beijing Daxing International Airport (PKX) launched a December 2026 transit perk (running through December 31, 2026) offering eligible layover passengers with a 6+ hour connection a complimentary Beijing Wildlife Park ticket, subject to daily quota, airline/ticket eligibility and official airport counter verification on arrival.'],
-      ['Can Beijing Daxing (PKX) layover passengers also get a free Temple of Heaven ticket and airport bus?', 'Yes! From December 4, 2026 through January 31, 2027, eligible PKX transit passengers (8+ hour layover recommended) can claim a complimentary Temple of Heaven Park entry ticket plus a one-way airport bus voucher to Temple of Heaven at the Tongcheng Service Center (Terminal 2F East Exit, 09:00–24:00) with their passport and both boarding passes, subject to daily quota.']
+      ['Can Beijing Daxing (PKX) layover passengers also get a free Temple of Heaven ticket and airport bus?', 'Yes! From December 4, 2026 through January 31, 2027, eligible PKX transit passengers (8+ hour layover recommended) can claim a complimentary Temple of Heaven Park entry ticket plus a one-way airport bus voucher to Temple of Heaven at the Tongcheng Service Center (Terminal 2F East Exit, 09:00–24:00) with their passport and both boarding passes, subject to daily quota.'],
+      ['Can I fly to Hainan visa-free via Guangzhou Baiyun Airport (CAN) in 2027?', 'Starting February 1, 2027, citizens of the 81 countries eligible for Hainan’s 30-day visa-free policy can arrive internationally at Guangzhou Baiyun Airport (CAN) and transfer within 24 hours onto a domestic flight to Haikou or Sanya (returning via CAN within 24 hours as well; transit activity stays within Guangzhou).'],
+      ['Is there a direct Shanghai Pudong (PVG) to Macao flight for 240-hour transit exits?', 'Yes—starting December 19, 2026, China Eastern operates a daily C919 flight between Shanghai Pudong (PVG) and Macao (MU2007 departing 12:50, arriving 15:30; return 16:30–18:55). Because Macao counts as a separate third region, it works cleanly as an exit leg for China’s 240-hour visa-free transit.']
     ],
     articleHtml: `
 <article class="article-prose">
@@ -2918,6 +2920,85 @@ const seoArticles = [
       <a class="button secondary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Get China eSIM ↗</a>
     </div>
   </div>
+</article>`
+  },
+  {
+    slug: 'hainan-visa-free-travel-guide',
+    category: 'Visas & Entry Rules',
+    readTime: '7 min read',
+    esim: 'airalo',
+    heroImage: 'images/guilin-li-river.webp',
+    heroAlt: 'Lush tropical southern Chinese coastal and mountain landscape welcoming international travelers',
+    heroCaption: 'Hainan Free Trade Port · 81 Countries Visa-Free for 30 Days (Effective Dec 18, 2026)',
+    title: 'Hainan 30-Day Visa-Free Guide (2026–2027): 81 Countries & Guangzhou Transit',
+    metaTitle: 'Hainan 30-Day Visa-Free 81 Countries (Dec 18, 2026) + Guangzhou CAN Transit | ChinaGoKit',
+    description: 'Effective Dec 18, 2026: Hainan expands 30-day visa-free entry from 61 to 81 countries (108 combined). Plus Feb 1, 2027 Guangzhou (CAN) 24h transit & digital Service Code.',
+    heroHeadline: 'Hainan 30-Day Visa-Free: <em>Now 81 Countries.</em>',
+    heroSummary: 'Effective December 18, 2026, China’s National Immigration Administration expanded Hainan’s 30-day visa-free policy to 81 countries—and opened 24-hour Guangzhou Baiyun Airport (CAN) visa-free connections starting February 1, 2027.',
+    ctaPrimary: { label: 'Compare flights to Sanya / Haikou ↗', href: 'https://aviasales.tp.st/voKho7o0', affKey: 'aviasalesFlights' },
+    ctaSecondary: { label: 'Check 240-Hour Mainland Transit', href: '../../240-hour-transit-checker/' },
+    toc: [
+      ['#hainan-81', 'What changed on December 18, 2026 (61 → 81 countries)'],
+      ['#guangzhou-transit', 'Feb 1, 2027: Fly via Guangzhou Baiyun (CAN) visa-free'],
+      ['#service-code', 'Hainan Entry-Exit Document Service Code'],
+      ['#sanya-haikou-tips', 'Sanya & Haikou practical tips (eSIM, hotels & transfers)']
+    ],
+    sources: [
+      ['Official NIA 2026 Announcement No. 9', 'https://www.nia.gov.cn/n741440/n741542/c1832135/content.html'],
+      ['China Visa-Free Directory (All Lists)', '../../visa-free/'],
+      ['China Airport Transfers & VAT Refund Guide', '../china-airport-transfer-luggage-vat-refund/'],
+      ['Best No-VPN China eSIM Guide', '../best-china-esim/']
+    ],
+    faqs: [
+      ['How many countries are eligible for Hainan’s 30-day visa-free policy as of December 18, 2026?', '81 countries under Hainan’s regional 30-day visa-free framework (expanded from 61 by adding 20 countries including Laos, Nepal, Jordan, Moldova, Jamaica, Tanzania, Zambia, Timor-Leste, Tunisia, Bolivia and Papua New Guinea). Combined with China’s nationwide visa-free policies, citizens of 108 countries in total can enter Hainan visa-free.'],
+      ['Can I fly to Hainan via Guangzhou Baiyun Airport (CAN) without a visa?', 'Yes—starting February 1, 2027, eligible travelers from the 81 Hainan visa-free countries can enter internationally at Guangzhou Baiyun Airport (CAN), transfer within 24 hours onto a domestic flight to Haikou (HAK) or Sanya (SYX) for up to 30 days in Hainan, and exit back via CAN within 24 hours (transit stays are limited to Guangzhou city).'],
+      ['What is the Hainan Entry-Exit Document Service Code?', 'Piloting from February 1, 2027, foreign visitors entering Hainan can voluntarily receive an entry slip containing a digital Service Code (出入境证件服务码). Presented alongside your physical passport, it speeds up identity verification at hotels, local SIM counters, scenic spots and offshore duty-free shops.'],
+      ['Can I leave Hainan to visit Beijing or Shanghai on the Hainan-only waiver?', 'No—the Hainan regional 30-day waiver limits your stay strictly to Hainan Province (aside from the 24-hour Guangzhou Baiyun airport transit rule starting February 1, 2027). To visit Beijing, Shanghai or other mainland provinces, you must separately qualify for a nationwide 30-day waiver, the 240-hour transit policy, or a standard Chinese visa.']
+    ],
+    articleHtml: `
+<article class="article-prose">
+  <div class="callout positive">
+    <strong>Effective December 18, 2026 (NIA Announcement No. 9):</strong> China’s National Immigration Administration rolled out <strong>6 major Hainan Free Trade Port entry upgrades</strong>—expanding Hainan’s 30-day visa-free list from <strong>61 to 81 countries</strong> immediately, and adding <strong>24-hour Guangzhou Baiyun (CAN) transit</strong> plus a digital <strong>Service Code</strong> starting <strong>February 1, 2027</strong>.
+  </div>
+
+  <h2 id="hainan-81">1. What changed on December 18, 2026 (61 → 81 countries)</h2>
+  <p>The first 4 measures took effect immediately on <strong>December 18, 2026</strong>:</p>
+  <ul>
+    <li><strong>20 newly added countries (now 81 total):</strong> Ordinary passport holders from 20 additional nations—including <strong>Laos, Nepal, Jordan, Moldova, Jamaica, Tanzania, Zambia, Timor-Leste, Tunisia, Bolivia and Papua New Guinea</strong>—join Hainan’s 30-day visa-free policy. Combined with China’s nationwide visa-free policies, <strong>108 countries</strong> can now visit Hainan visa-free.</li>
+    <li><strong>Covered purposes:</strong> Tourism, business, family visits, exhibitions, medical treatment and sporting events (work, study and journalism still require prior visas).</li>
+    <li><strong>Medical stays up to 180 days:</strong> Patients visiting Boao Lecheng International Medical Tourism Pilot Zone or designated international medical departments (plus up to 2 companions) can extend their stay up to <strong>180 days</strong>.</li>
+    <li><strong>Fast-track e-passport exit gates:</strong> Foreign travelers carrying biometric e-passports who already registered biometrics upon entering any Chinese port can use automated fast-track lanes when departing Hainan.</li>
+  </ul>
+  <p><em>Always confirm your exact nationality against the <a href="https://www.nia.gov.cn/n741440/n741542/c1832135/content.html" target="_blank" rel="noopener">official NIA Announcement No. 9</a> and your airline’s Timatic check before flying.</em></p>
+
+  <h2 id="guangzhou-transit">2. Starting Feb 1, 2027: Fly via Guangzhou (CAN) visa-free</h2>
+  <p>Previously, reaching Sanya or Haikou on the Hainan-only waiver meant booking pricier, limited direct international flights straight into the island. Starting <strong>February 1, 2027</strong>, Measure #5 unlocks a huge shortcut:</p>
+  <ul>
+    <li>Fly internationally into <strong>Guangzhou Baiyun International Airport (CAN)</strong>.</li>
+    <li>Connect within <strong>24 hours</strong> onto a domestic flight to <strong>Haikou Meilan (HAK)</strong> or <strong>Sanya Phoenix (SYX)</strong> and stay in Hainan visa-free for up to <strong>30 days</strong>.</li>
+    <li>Return internationally via <strong>Guangzhou Baiyun (CAN)</strong> within 24 hours (during both transfers, stay strictly within Guangzhou).</li>
+  </ul>
+
+  <div class="inline-cta">
+    <p class="eyebrow">PLAN YOUR HAINAN &amp; SANYA TRIP</p>
+    <h4>Compare cheaper routes via Guangzhou &amp; stay connected from landing</h4>
+    <p>Install a no-VPN China eSIM before boarding so Alipay, Google Maps and WhatsApp work immediately in both Guangzhou and Sanya.</p>
+    <div class="button-row">
+      <a class="button primary" data-aff-link="aviasalesFlights" href="https://aviasales.tp.st/voKho7o0">Compare Flights (Aviasales) ↗</a>
+      <a class="button secondary" data-aff-link="esimAiralo" href="https://airalo.tp.st/vNSWjCXP">Get Airalo China eSIM ↗</a>
+      <a class="button secondary" data-aff-link="klookTours" href="https://klook.tp.st/ozrgeXGw">Sanya &amp; Haikou Tickets (Klook) ↗</a>
+    </div>
+  </div>
+
+  <h2 id="service-code">3. Hainan Entry-Exit Document Service Code (Feb 1, 2027 pilot)</h2>
+  <p>From <strong>February 1, 2027</strong>, arriving foreign travelers can voluntarily pick up an entry slip printed with a <strong>Hainan Entry-Exit Document Service Code (出入境证件服务码)</strong>. Shown alongside your physical passport, it streamlines identity verification when checking into hotels, buying local SIM cards, booking attraction tickets, and shopping at Hainan’s offshore duty-free malls.</p>
+
+  <h2 id="sanya-haikou-tips">4. Quick Sanya &amp; Haikou practical tips</h2>
+  <ul>
+    <li><strong>Skip SIM queues:</strong> Even with the new Service Code, an offshore roaming eSIM (<a href="../best-china-esim/">Airalo, Yesim or Saily</a>) keeps Google, WhatsApp and Instagram working without a VPN.</li>
+    <li><strong>Payments under ¥200:</strong> Link your Visa or Mastercard to Alipay and WeChat Pay before flying (<a href="../alipay-wechat-pay-foreigners/">read our 3% fee guide</a>).</li>
+    <li><strong>Airport transfers:</strong> Pre-book an English-speaking pickup via <a data-aff-link="welcomePickups" href="https://tp.st/chh4q7k3">Welcome Pickups ↗</a> if landing late at night in Guangzhou, Haikou or Sanya.</li>
+  </ul>
 </article>`
   }
 ];
