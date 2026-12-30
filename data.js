@@ -3,11 +3,12 @@
 const ChinaGoData = (() => {
   const policy = {
     reviewed: '2026-12-02',
+    hainanReviewed: '2026-12-30',
     expiry: 'December 31, 2028',
     unilateral: 'AD AR AU AT BH BE BR BN BG CA CL HR CY DK EE FI FR DE GR HU IS IE IT JP KW LV LI LU MT MC ME NL NZ MK NO OM PE PL PT RO RU SA SK SI KR ES SE CH GB UY'.split(' '),
     mutual: 'AL AG AM AZ BS BB BY BA DM EC FJ GE GD KZ MY MV MU QA WS SM RS SC SG SB SR TH TO AE UZ'.split(' '),
     transit: 'AL AT BY BE BA BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LT LU MT MC ME NL MK NO PL PT RO RU RS SK SI ES SE CH UA GB CA US AR BR CL MX AU NZ BN ID JP KG QA SG KR AE VN'.split(' '),
-    hainan: 'AL AR AU AT BY BE BA BR BN BG CA CL HR CY CZ DK EE FI FR DE GR HU IS ID IE IT JP KZ KG LV LT LU MY MT MX MC ME NL NZ MK NO PH PL PT QA KR RO RU RS SG SK SI ES SE CH TH UA AE GB US VN'.split(' '),
+    hainan: 'AL AR AU AT BY BE BA BR BN BG CA CL HR CY CZ DK EE FI FR DE GR HU IS ID IE IT JP KZ KG LV LT LU MY MT MX MC ME NL NZ MK NO PH PL PT QA KR RO RU RS SG SK SI ES SE CH TH UA AE GB US VN MD LA TL NP JO PG CK FM VU NU NR KI TT NI BO GY JM TN TZ ZM'.split(' '),
     sources: {
       unilateral: 'https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/',
       extension: 'https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/202612/t20261201_12070867.html',
@@ -15,13 +16,14 @@ const ChinaGoData = (() => {
       agreements: 'https://cs.mfa.gov.cn/lh/lhqz_149493/list/202607/t20260713_11981384.html',
       transit: 'https://en.nia.gov.cn/n147418/n147463/c183412/content.html',
       ports: 'https://en.nia.gov.cn/n147418/n147468/c187308/content.html',
-      hainan: 'https://en.nia.gov.cn/n147418/n147463/c180637/content.html',
+      hainan: 'https://en.nia.gov.cn/n147418/n147468/c243794/content.html',
+      hainanAnnouncement: 'https://brisbane.china-consulate.gov.cn/eng/lsfw/202612/t20261222_12084303.htm',
       hotline: 'https://en.nia.gov.cn/n147418/n147468/c194788/content.html',
       payment: 'https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260921/c2c94d06a0454c8fa05386b80d0ae865.html'
     }
   };
 
-  const passportCodes = 'AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI CV KH CM CA CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI KP KR KW KG LA LV LB LS LR LY LI LT LU MO MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG MK NO OM PK PW PS PA PG PY PE PH PL PT QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VA VE VN YE ZM ZW XK'.split(' ');
+  const passportCodes = 'AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI CV KH CM CA CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI KP KR KW KG LA LV LB LS LR LY LI LT LU MO MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG MK NO OM PK PW PS PA PG PY PE PH PL PT QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VA VE VN YE ZM ZW XK CK NU'.split(' ');
   const popular = 'US GB CA AU DE FR JP KR SG MY TH VN ID IN PH MX BR'.split(' ');
   const regions = new Intl.DisplayNames(['en'], { type: 'region' });
   const passportName = code => ({
@@ -76,7 +78,7 @@ const ChinaGoData = (() => {
     ['OM', 'omani', 'Muscat', 'Guangzhou', 'Hong Kong'],
     ['PK', 'pakistani', 'Islamabad', 'Beijing', 'Tokyo'],
     ['BD', 'bangladeshi', 'Dhaka', 'Guangzhou', 'Hong Kong'],
-    ['NP', 'nepali', 'Kathmandu', 'Chengdu', 'Tokyo'],
+    ['NP', 'nepali', 'Kathmandu', 'Sanya', 'Kathmandu'],
     ['ZA', 'south-african', 'Johannesburg', 'Beijing', 'Hong Kong'],
     ['IL', 'israeli', 'Tel Aviv', 'Shanghai', 'Seoul'],
     ['AR', 'argentinian', 'Buenos Aires', 'Shanghai', 'Tokyo'],

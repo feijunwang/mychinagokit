@@ -2934,7 +2934,7 @@ const seoArticles = [
     metaTitle: 'Hainan 30-Day Visa-Free 81 Countries (Dec 18, 2026) + Guangzhou CAN Transit | ChinaGoKit',
     description: 'Effective Dec 18, 2026: Hainan expands 30-day visa-free entry from 61 to 81 countries (108 combined). Plus Feb 1, 2027 Guangzhou (CAN) 24h transit & digital Service Code.',
     heroHeadline: 'Hainan 30-Day Visa-Free: <em>Now 81 Countries.</em>',
-    heroSummary: 'Effective December 18, 2026, China’s National Immigration Administration expanded Hainan’s 30-day visa-free policy to 81 countries—and opened 24-hour Guangzhou Baiyun Airport (CAN) visa-free connections starting February 1, 2027.',
+    heroSummary: 'Effective December 18, 2026, China’s National Immigration Administration expanded Hainan’s 30-day visa-free policy to 81 countries—and announced 24-hour Guangzhou Baiyun Airport (CAN) visa-free connections starting February 1, 2027.',
     ctaPrimary: { label: 'Compare flights to Sanya / Haikou ↗', href: 'https://aviasales.tp.st/voKho7o0', affKey: 'aviasalesFlights' },
     ctaSecondary: { label: 'Check 240-Hour Mainland Transit', href: '../../240-hour-transit-checker/' },
     toc: [
@@ -2944,14 +2944,15 @@ const seoArticles = [
       ['#sanya-haikou-tips', 'Sanya & Haikou practical tips (eSIM, hotels & transfers)']
     ],
     sources: [
-      ['Official NIA 2026 Announcement No. 9', 'https://www.nia.gov.cn/n741440/n741542/c1832135/content.html'],
+      ['Official NIA 2026 Announcement No. 9', 'https://brisbane.china-consulate.gov.cn/eng/lsfw/202612/t20261222_12084303.htm'],
+      ['Official list of 81 eligible nationalities', 'https://en.nia.gov.cn/n147418/n147468/c243794/content.html'],
       ['China Visa-Free Directory (All Lists)', '../../visa-free/'],
       ['China Airport Transfers & VAT Refund Guide', '../china-airport-transfer-luggage-vat-refund/'],
       ['Best No-VPN China eSIM Guide', '../best-china-esim/']
     ],
     faqs: [
       ['How many countries are eligible for Hainan’s 30-day visa-free policy as of December 18, 2026?', '81 countries under Hainan’s regional 30-day visa-free framework (expanded from 61 by adding 20 countries including Laos, Nepal, Jordan, Moldova, Jamaica, Tanzania, Zambia, Timor-Leste, Tunisia, Bolivia and Papua New Guinea). Combined with China’s nationwide visa-free policies, citizens of 108 countries in total can enter Hainan visa-free.'],
-      ['Can I fly to Hainan via Guangzhou Baiyun Airport (CAN) without a visa?', 'Yes—starting February 1, 2027, eligible travelers from the 81 Hainan visa-free countries can enter internationally at Guangzhou Baiyun Airport (CAN), transfer within 24 hours onto a domestic flight to Haikou (HAK) or Sanya (SYX) for up to 30 days in Hainan, and exit back via CAN within 24 hours (transit stays are limited to Guangzhou city).'],
+      ['Can I fly to Hainan via Guangzhou Baiyun Airport (CAN) without a visa?', 'Yes—starting February 1, 2027, eligible travelers from the 81 Hainan visa-free countries can enter internationally at Guangzhou Baiyun Airport (CAN), transfer within 24 hours onto a domestic flight to Haikou (HAK) or Sanya (SYX) for up to 30 days in Hainan, and depart internationally directly from an open Hainan port or via CAN within 24 hours (transit stays are limited to Guangzhou city).'],
       ['What is the Hainan Entry-Exit Document Service Code?', 'Piloting from February 1, 2027, foreign visitors entering Hainan can voluntarily receive an entry slip containing a digital Service Code (出入境证件服务码). Presented alongside your physical passport, it speeds up identity verification at hotels, local SIM counters, scenic spots and offshore duty-free shops.'],
       ['Can I leave Hainan to visit Beijing or Shanghai on the Hainan-only waiver?', 'No—the Hainan regional 30-day waiver limits your stay strictly to Hainan Province (aside from the 24-hour Guangzhou Baiyun airport transit rule starting February 1, 2027). To visit Beijing, Shanghai or other mainland provinces, you must separately qualify for a nationwide 30-day waiver, the 240-hour transit policy, or a standard Chinese visa.']
     ],
@@ -2969,14 +2970,14 @@ const seoArticles = [
     <li><strong>Medical stays up to 180 days:</strong> Patients visiting Boao Lecheng International Medical Tourism Pilot Zone or designated international medical departments (plus up to 2 companions) can extend their stay up to <strong>180 days</strong>.</li>
     <li><strong>Fast-track e-passport exit gates:</strong> Foreign travelers carrying biometric e-passports who already registered biometrics upon entering any Chinese port can use automated fast-track lanes when departing Hainan.</li>
   </ul>
-  <p><em>Always confirm your exact nationality against the <a href="https://www.nia.gov.cn/n741440/n741542/c1832135/content.html" target="_blank" rel="noopener">official NIA Announcement No. 9</a> and your airline’s Timatic check before flying.</em></p>
+  <p><em>Always confirm your exact nationality against the <a href="https://brisbane.china-consulate.gov.cn/eng/lsfw/202612/t20261222_12084303.htm" target="_blank" rel="noopener">official NIA Announcement No. 9</a> and your airline’s Timatic check before flying.</em></p>
 
   <h2 id="guangzhou-transit">2. Starting Feb 1, 2027: Fly via Guangzhou (CAN) visa-free</h2>
   <p>Previously, reaching Sanya or Haikou on the Hainan-only waiver meant booking pricier, limited direct international flights straight into the island. Starting <strong>February 1, 2027</strong>, Measure #5 unlocks a huge shortcut:</p>
   <ul>
     <li>Fly internationally into <strong>Guangzhou Baiyun International Airport (CAN)</strong>.</li>
     <li>Connect within <strong>24 hours</strong> onto a domestic flight to <strong>Haikou Meilan (HAK)</strong> or <strong>Sanya Phoenix (SYX)</strong> and stay in Hainan visa-free for up to <strong>30 days</strong>.</li>
-    <li>Return internationally via <strong>Guangzhou Baiyun (CAN)</strong> within 24 hours (during both transfers, stay strictly within Guangzhou).</li>
+    <li>Depart directly from an open Hainan port internationally, or connect via <strong>Guangzhou Baiyun (CAN)</strong> and exit China within 24 hours. During any Guangzhou transfer, stay within Guangzhou Municipality.</li>
   </ul>
 
   <div class="inline-cta">

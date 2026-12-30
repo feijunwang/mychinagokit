@@ -13,6 +13,7 @@ const byCode = new Map(guides.map(guide => [guide.code, guide]));
 const checked = new Intl.DateTimeFormat('en-US', {
   dateStyle: 'long', timeZone: 'UTC'
 }).format(new Date(policy.reviewed));
+const hainanChecked = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(policy.hainanReviewed));
 const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[char]));
@@ -77,7 +78,7 @@ function page({ title, description, url, base, body, faqs, esim = 'airalo', ogIm
     '<link rel="stylesheet" href="' + base + 'styles.css?v=' + assetVer + '">',
     '<link rel="icon" href="' + base + 'favicon.svg?v=' + assetVer + '" type="image/svg+xml">',
     '<script src="' + base + 'affiliates.js?v=' + assetVer + '" defer></script>',
-    ...extraScripts.map(src => '<script src="' + base + src + '?v=' + assetVer + '" defer></script>'),
+    ...extraScripts.map(src => '<script src="' + base + src + '?v=' + (src === 'data.js' ? '20261230hainan' : assetVer) + '" defer></script>'),
     '<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">',
     '  (function () {',
     '      var script = document.createElement("script");',
@@ -127,7 +128,7 @@ const policies = [
   [policy.unilateral, '30-day unilateral visa-free entry', '50 ordinary-passport nationalities. The extension through ' + policy.expiry + ' covers 49 countries. Brunei follows a separate arrangement with no published end date.', sources.unilateral],
   [policy.mutual, '30-day bilateral visa exemption', '29 ordinary-passport agreements or arrangements on the official national list. Passport conditions and cumulative stay limits can vary by country.', sources.mutual],
   [policy.transit, '240-hour visa-free transit', '57 nationalities across 65 designated ports in 24 provincial-level areas. Confirm your onward ticket and the permitted areas for your journey.', sources.transit],
-  [policy.hainan, '30-day Hainan-only entry (81 countries)', 'Expanded from 61 to 81 nationalities effective December 18, 2026 (108 combined with nationwide waivers; 20 newly added countries include Laos, Nepal, Jordan, Moldova, Jamaica, Tanzania, Zambia, Timor-Leste, Tunisia, Bolivia and Papua New Guinea). From February 1, 2027, eligible travelers may also transit via Guangzhou Baiyun Airport (CAN) within 24 hours to/from Hainan. The 61 verified codes below are indexed in our interactive table; always check the full official NIA Announcement No. 9 list.', sources.hainan]
+  [policy.hainan, '30-day Hainan-only entry (81 countries)', 'Expanded from 61 to 81 nationalities effective December 18, 2026 (108 combined with nationwide waivers; 20 newly added countries include Laos, Nepal, Jordan, Moldova, Jamaica, Tanzania, Zambia, Timor-Leste, Tunisia, Bolivia and Papua New Guinea). From February 1, 2027, eligible travelers may also transit via Guangzhou Baiyun Airport (CAN) within 24 hours to/from Hainan. All 81 nationalities below are included in the interactive checker. Direct international travel to and from an open Hainan port remains available; the Guangzhou connection is optional.', sources.hainan]
 ];
 
 function policyGroup([codes, title, description, url]) {
@@ -150,13 +151,13 @@ const directoryFaq = [
   ['How many countries are eligible for 240-hour visa-free transit?', 'The National Immigration Administration lists 57 nationalities, 65 designated ports and permitted areas across 24 provincial-level areas. Kyrgyzstan and Vietnam joined on August 20, 2026.'],
   ['Can Hainan visa-free visitors travel to other parts of mainland China?', 'The Hainan-only 30-day waiver limits your stay to Hainan. For onward travel to other mainland provinces, check whether you qualify independently for a national waiver or need a visa.'],
   ['Has China extended its 30-day visa-free policy until 2028?', 'Yes. Per China’s Ministry of Foreign Affairs announcement on December 1, 2026, the 30-day unilateral visa-free policy covering 49 countries has been extended through December 31, 2028 for tourism, business, family visits, exchange and transit.'],
-  ['Did Hainan expand its 30-day visa-free list to 81 countries on December 18, 2026?', 'Yes! Under National Immigration Administration Announcement No. 9 (effective December 18, 2026), Hainan expanded its 30-day regional visa-free policy from 61 to 81 countries (108 total combined with nationwide waivers), adding 20 countries including Laos, Nepal, Jordan, Moldova, Jamaica, Tanzania and Zambia. Starting February 1, 2027, eligible 81-country travelers can also transit via Guangzhou Baiyun Airport (CAN) within 24 hours to enter and exit Hainan visa-free.']
+  ['Did Hainan expand its 30-day visa-free list to 81 countries on December 18, 2026?', 'Yes! Under National Immigration Administration Announcement No. 9 (effective December 18, 2026), Hainan expanded its 30-day regional visa-free policy from 61 to 81 countries (108 total combined with nationwide waivers), adding 20 countries including Laos, Nepal, Jordan, Moldova, Jamaica, Tanzania and Zambia. Starting February 1, 2027, eligible Hainan travelers may connect via Guangzhou Baiyun Airport (CAN) within 24 hours; on departure, they can exit directly from an open Hainan port or connect via CAN and exit within 24 hours.']
 ];
 const directoryBody = [
   '<section class="guide-hero">',
   '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a> / Visa guides</nav>',
   '<h1>China visa-free <em>country directory.</em></h1>',
-  '<p>Find your passport under the national waivers, 240-hour transit policy and Hainan-only entry rules. Policy checked ' + checked + '.</p>',
+  '<p>Find your passport under the national waivers, 240-hour transit policy and Hainan-only entry rules. Policy checked ' + checked + '; Hainan update checked ' + hainanChecked + '.</p>',
   '<div class="button-row"><a class="button primary" href="../#visa">Check your itinerary ↓</a></div></section>',
   ...policies.map(policyGroup),
   '<section class="content-section"><div class="section-heading"><h2>All 56 passport guides</h2></div><div class="country-grid">',
@@ -185,7 +186,7 @@ function countryPage(guide, index) {
   const route = national ? from + ' → ' + gateway + ' → ' + from : from + ' → ' + gateway + ' → ' + onward;
   const routeNote = national ? 'A same-country return is possible under the nationwide short-visit waiver.' :
     transit ? 'The last place before mainland China and the first place afterward must be in different countries or regions. Check ports, seats and permitted travel areas. Hong Kong, Macao and Taiwan count as separate regions.' :
-      hainan ? 'This example enters Hainan from outside mainland China and leaves for another region. Your stay must remain within Hainan under this waiver.' :
+      hainan ? 'This illustrative route uses direct Hainan entry and international departure; a same-country return is permitted. Your stay must remain within Hainan under this waiver.' :
         'This route illustrates a mainland visit to plan with the appropriate visa. Confirm any airside transit exception separately.';
   const faqs = [
     ['Do travelers with a passport from ' + country + ' need a visa for China?', waiverText],
@@ -278,7 +279,7 @@ function guideArticlePage(article) {
     '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../">Guides</a> / ' + escape(article.category) + '</nav>',
     '<h1>' + article.heroHeadline + '</h1>',
     '<p>' + escape(article.heroSummary) + '</p>',
-    '<div class="meta-row"><span>Policy &amp; Info Checked <time datetime="' + policy.reviewed + '">' + checked + '</time></span><span>' + escape(article.readTime) + '</span><span>ChinaGoKit Editorial · Check Policy First, Then Book</span></div>',
+    '<div class="meta-row"><span>Policy &amp; Info Checked <time datetime="' + (article.slug === 'hainan-visa-free-travel-guide' ? policy.hainanReviewed : policy.reviewed) + '">' + (article.slug === 'hainan-visa-free-travel-guide' ? hainanChecked : checked) + '</time></span><span>' + escape(article.readTime) + '</span><span>ChinaGoKit Editorial · Check Policy First, Then Book</span></div>',
     '<div class="button-row">',
     '<a class="button primary"' + primaryAttr + ' href="' + article.ctaPrimary.href + '">' + escape(article.ctaPrimary.label) + '</a>',
     '<a class="button secondary"' + secondaryAttr + ' href="' + article.ctaSecondary.href + '">' + escape(article.ctaSecondary.label) + '</a>',
@@ -288,7 +289,7 @@ function guideArticlePage(article) {
     article.articleHtml.trim(),
     '<aside><h3>In this guide</h3><ol class="toc-list">' + tocItems + '</ol>' +
       '<h3>Official sources &amp; tools</h3><ul class="source-list">' + sourceItems + '</ul>' +
-      '<p class="fineprint">Checked <time datetime="' + policy.reviewed + '">' + checked + '</time>. Confirm airline and border rules before travel.</p></aside>',
+      '<p class="fineprint">Checked <time datetime="' + (article.slug === 'hainan-visa-free-travel-guide' ? policy.hainanReviewed : policy.reviewed) + '">' + (article.slug === 'hainan-visa-free-travel-guide' ? hainanChecked : checked) + '</time>. Confirm airline and border rules before travel.</p></aside>',
     '</div>',
     '<section class="content-section"><div class="section-heading"><h2>More China travel guides</h2><a class="text-link" href="../">All guides ↗</a></div>',
     '<div class="guide-cards-grid">' + related + '</div></section>'
@@ -323,7 +324,7 @@ const guidesHubBody = [
 assert.equal(guides.length, 56);
 assert.equal(new Set(guides.map(guide => guide.slug)).size, guides.length);
 assert.equal(byCode.size, guides.length);
-for (const [key, count] of Object.entries({ unilateral: 50, mutual: 29, transit: 57, hainan: 61 })) {
+for (const [key, count] of Object.entries({ unilateral: 50, mutual: 29, transit: 57, hainan: 81 })) {
   assert.equal(policy[key].length, count, key);
   assert.equal(new Set(policy[key]).size, count, key + ' has duplicate passports');
 }
@@ -339,7 +340,7 @@ const transitCheckerFaq = [
   ['When does the 240-hour clock actually start?', 'The 240-hour countdown does NOT start the minute your plane lands. It starts at 00:00 (midnight) on the day AFTER your entry. For example, if you land in Shanghai on May 1 at 06:00, your 240 hours begin May 2 at 00:00 and you must clear exit immigration by May 11 at 23:59.'],
   ['Can I fly into Beijing and leave from Shanghai on a 240-hour transit waiver?', 'Yes! China’s expanded 240-hour policy allows cross-province travel across 24 permitted provincial-level areas and open-jaw entry/exit through any of the 65 designated NIA ports — for instance, flying into Beijing (PEK), riding the bullet train through Xi’an to Shanghai, and flying out of Shanghai Pudong (PVG).'],
   ['Can I visit Tibet or Xinjiang on the 240-hour visa-free transit?', 'No. Tibet (Lhasa), Xinjiang (Urumqi/Kashgar), Qinghai, Gansu, Inner Mongolia, Ningxia and Jilin are outside the 24 permitted 240-hour transit areas. Visiting Tibet also requires a Tibet Travel Permit arranged through a licensed agency plus a standard Chinese visa (or qualifying 30-day national entry + Tibet permit).'],
-  ['What is the difference between 240-hour transit and flying via Guangzhou (CAN) to Hainan visa-free?', 'The 240-hour (10-day) transit waiver covers 57 countries across 24 mainland provinces on an A → China → B route. Separately, starting February 1, 2027 under NIA Announcement No. 9, citizens of the 81 Hainan 30-day visa-free countries may fly into Guangzhou Baiyun Airport (CAN), stay within Guangzhou during a 24-hour transfer, and connect domestically to Haikou or Sanya for up to 30 days in Hainan (and return via CAN within 24 hours).']
+  ['What is the difference between 240-hour transit and flying via Guangzhou (CAN) to Hainan visa-free?', 'The 240-hour (10-day) transit waiver covers 57 countries across 24 mainland provinces on an A → China → B route. Separately, starting February 1, 2027 under NIA Announcement No. 9, citizens of the 81 Hainan 30-day visa-free countries may fly into Guangzhou Baiyun Airport (CAN), stay within Guangzhou during a 24-hour transfer, and connect domestically to Haikou or Sanya for up to 30 days in Hainan (on departure, exit directly from an open Hainan port or via CAN within 24 hours).']
 ];
 const transitCheckerBody = [
   '<section class="guide-hero">',
@@ -469,12 +470,17 @@ index = replaceBlock(index, 'home-faq', faqDetails(homeFaq));
 index = replaceBlock(index, 'home-faq-json', faqJson(homeFaq));
 writePage('index.html', index);
 
+const hainanUpdatedPaths = new Set([
+  '/', '/visa-free/', '/guides/', '/guides/hainan-visa-free-travel-guide/',
+  '/240-hour-transit-checker/', '/china-itinerary-planner/',
+  ...guides.filter(guide => policy.hainan.includes(guide.code)).map(guide => '/visa-free/' + guide.slug + '/')
+]);
 const totalPages = 58 + 4 + seoArticles.length;
 assert.equal(new Set(urls).size, totalPages);
 writePage('sitemap.xml', [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  ...urls.map(url => '  <url><loc>' + origin + url + '</loc><lastmod>' + policy.reviewed + '</lastmod></url>'),
+  ...urls.map(url => '  <url><loc>' + origin + url + '</loc><lastmod>' + (hainanUpdatedPaths.has(url) ? policy.hainanReviewed : policy.reviewed) + '</lastmod></url>'),
   '</urlset>\n'
 ].join('\n'));
 writePage('robots.txt', 'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n');

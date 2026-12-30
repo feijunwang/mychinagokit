@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const { existsSync, readFileSync, readdirSync } = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
-const { assessVisa, assessTransit240, compute240Window, buildChinaItinerary, estimateBudget, guides, paymentFee } = require('./data.js');
+const { assessVisa, assessTransit240, compute240Window, buildChinaItinerary, estimateBudget, guides, paymentFee, policy, passportCodes, passportName } = require('./data.js');
 const { seoArticles } = require('./guides-content.js');
 
 const root = __dirname;
@@ -68,6 +68,35 @@ assert.equal(assessVisa('US', 11, 'transit', 'visit'), 'visa');
 assert.equal(assessVisa('GB', 30, 'return', 'visit'), 'unilateral');
 assert.equal(assessVisa('CA', 31, 'return', 'visit'), 'visa');
 assert.equal(assessVisa('SG', 30, 'return', 'visit'), 'mutual');
+// NIA Announcement No. 9, effective 2026-12-18: exact official 81-country Hainan cohort.
+const officialHainan = 'AT BE CZ DK EE FI FR DE GR HU IS IT LV LT LU MT NL PL PT SK SI ES SE CH MC RU GB IE CY BG RO UA RS HR BA ME MK AL BY NO MD KR JP SG MY TH KZ PH ID BN AE QA VN KG LA TL NP JO US CA MX BR AR CL TT NI BO GY JM AU NZ PG CK FM VU NU NR KI TN TZ ZM'.split(' ');
+assert.equal(officialHainan.length, 81);
+assert.deepEqual([...policy.hainan].sort(), [...officialHainan].sort());
+assert.equal(new Set([...policy.hainan, ...policy.unilateral, ...policy.mutual]).size, 108);
+assert.equal(policy.sources.hainan, 'https://en.nia.gov.cn/n147418/n147468/c243794/content.html');
+const addedHainan = 'MD LA TL NP JO PG CK FM VU NU NR KI TT NI BO GY JM TN TZ ZM'.split(' ');
+for (const code of addedHainan) {
+  assert(passportCodes.includes(code), code + ' is missing from the passport picker');
+  for (const days of [1, 7, 30]) assert.equal(assessVisa(code, days, 'hainan', 'visit'), 'hainan', code);
+  assert.equal(assessVisa(code, 31, 'hainan', 'visit'), 'visa', code);
+  assert.equal(assessVisa(code, 7, 'hainan', 'restricted'), 'restricted', code);
+  assert.equal(assessVisa(code, 7, 'return', 'visit'), 'visa', code);
+  assert.equal(assessVisa(code, 7, 'transit', 'visit'), 'visa', code);
+  assert(!policy.unilateral.includes(code) && !policy.mutual.includes(code) && !policy.transit.includes(code), code);
+}
+assert.equal(passportName('CK'), 'Cook Islands');
+assert.equal(passportName('NU'), 'Niue');
+const hainanDirectory = read('visa-free/index.html').split('30-day Hainan-only entry (81 countries)')[1].split('</section>')[0];
+assert.equal((hainanDirectory.match(/<(?:a|span)(?: |[>])/g) || []).length, 82); // official source plus 81 entries
+assert(hainanDirectory.includes('All 81 nationalities'));
+assert(!hainanDirectory.includes('61 verified codes'));
+const hainanGuide = read('guides/hainan-visa-free-travel-guide/index.html');
+assert(hainanGuide.includes('February 1, 2027'));
+assert(hainanGuide.includes('Depart directly from an open Hainan port internationally, or connect via'));
+assert(hainanGuide.includes('depart internationally directly from an open Hainan port or via CAN within 24 hours'));
+assert(read('visa-free/nepali-citizens/index.html').includes('Kathmandu → Sanya → Kathmandu'));
+assert(read('index.html').includes('data.js?v=20261230hainan'));
+assert(read('index.html').includes('Hainan update checked'));
 assert.equal(assessVisa('VN', 30, 'hainan', 'visit'), 'hainan');
 assert.equal(assessVisa('PH', 30, 'hainan', 'visit'), 'hainan');
 assert.equal(assessVisa('PH', 7, 'transit', 'visit'), 'visa');
